@@ -1,0 +1,8 @@
+"""Shared collaborators used across the application."""
+
+
+class ModelAuditor:
+    """Shared collaborator."""
+
+    def ping(self):
+        return 0

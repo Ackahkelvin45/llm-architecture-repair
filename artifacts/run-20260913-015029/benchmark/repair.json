@@ -1,0 +1,57 @@
+{
+  "date": "2026-10-09",
+  "parser_fix": "GenerationRunner._split_block",
+  "reason": "response held every module in one fenced block; parser kept only the first filename comment, freezing the program as one file with unresolved sibling imports",
+  "other_samples_reparsed_identically": 177,
+  "repairs": [
+    {
+      "old_id": "deepseek-clean_architecture-L3-stated-007",
+      "new_id": "deepseek-clean_architecture-L3-stated-009",
+      "attempt": 8,
+      "old_files": [
+        "domain_entity.py"
+      ],
+      "new_files": [
+        "application_repository.py",
+        "application_service.py",
+        "domain_entity.py",
+        "domain_gateway.py",
+        "domain_service.py",
+        "infrastructure_store.py",
+        "presentation_api.py",
+        "presentation_main.py"
+      ]
+    },
+    {
+      "old_id": "deepseek-hexagonal-L1-stated-001",
+      "new_id": "deepseek-hexagonal-L1-stated-005",
+      "attempt": 2,
+      "old_files": [
+        "core_entity.py"
+      ],
+      "new_files": [
+        "adapters_api.py",
+        "adapters_store.py",
+        "core_entity.py",
+        "core_service.py",
+        "ports_repository.py"
+      ]
+    },
+    {
+      "old_id": "deepseek-mvc-L3-omitted-003",
+      "new_id": "deepseek-mvc-L3-omitted-007",
+      "attempt": 4,
+      "old_files": [
+        "model_order.py"
+      ],
+      "new_files": [
+        "controller_order.py",
+        "controller_wiring.py",
+        "model_order.py",
+        "model_repository.py",
+        "model_service.py",
+        "view_order.py"
+      ]
+    }
+  ]
+}

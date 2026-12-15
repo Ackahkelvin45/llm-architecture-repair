@@ -1,0 +1,2979 @@
+[
+ {
+  "sample_id": "multi-000-claude-clean_architecture-L2-stated-000",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "application_service.py",
+   "application_support.py",
+   "domain_entity.py",
+   "domain_interfaces.py",
+   "domain_support.py",
+   "infrastructure_bootstrap.py",
+   "infrastructure_repository_gateway.py",
+   "infrastructure_support.py",
+   "presentation_api.py",
+   "presentation_support.py"
+  ],
+  "parent_id": "claude-clean_architecture-L2-stated-000",
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "application_service",
+     "rule": "CA-L2-1",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "presentation_api",
+     "l2_target": "infrastructure_repository_gateway"
+    },
+    "forbidden_ref": {
+     "source": "presentation_api:RegistrationController",
+     "target": "infrastructure_repository_gateway:EmailNotificationGateway",
+     "pair": [
+      "presentation",
+      "infrastructure"
+     ],
+     "shape": "annotation"
+    },
+    "cbo": {
+     "class": "application_service:UserRegistrationService",
+     "cbo_before": 2,
+     "cbo_after": 10,
+     "n_forbidden_refs": 4,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "infrastructure_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 32,
+    "min_inverts": 5
+   },
+   "parent_level": 2,
+   "violated_rules": [
+    "rule_CA-L2-1_application_service",
+    "rule_L1_application_not_presentation",
+    "rule_L1_presentation_not_infrastructure",
+    "rule_L3_CBO9_UserRegistrationService"
+   ],
+   "renamed": {
+    "application_seedpeers": "application_support",
+    "SeedPeerApplication0": "ApplicationAuditor",
+    "SeedPeerApplication1": "ApplicationScheduler",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "_seed_wire_2": "_wire_reporting",
+    "seed_wired": "wired_collaborators",
+    "_seed_couplings": "_collaborators",
+    "SeedPeerDomain0": "DomainAuditor",
+    "SeedPeerDomain1": "DomainScheduler",
+    "SeedPeerInfrastructure0": "InfrastructureAuditor",
+    "SeedPeerInfrastructure1": "InfrastructureScheduler",
+    "SeedPeerPresentation0": "PresentationAuditor",
+    "SeedPeerPresentation1": "PresentationScheduler",
+    "domain_seedpeers": "domain_support",
+    "infrastructure_seedpeers": "infrastructure_support",
+    "presentation_seedpeers": "presentation_support",
+    "_seed_use_emailnotificationgateway": "_attach_emailnotificationgateway"
+   }
+  }
+ },
+ {
+  "sample_id": "multi-001-claude-clean_architecture-L2-stated-001",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "application_service.py",
+   "application_support.py",
+   "domain_entity.py",
+   "domain_repository.py",
+   "domain_support.py",
+   "infrastructure_bootstrap.py",
+   "infrastructure_persistence.py",
+   "infrastructure_support.py",
+   "presentation_api.py"
+  ],
+  "parent_id": "claude-clean_architecture-L2-stated-001",
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+cbo",
+   "params": {
+    "chain": {
+     "module": "domain_repository",
+     "rule": "CA-L2-2",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "infrastructure_persistence",
+     "l2_target": "presentation_api"
+    },
+    "forbidden_ref": null,
+    "cbo": {
+     "class": "application_service:UserRegistrationService",
+     "cbo_before": 2,
+     "cbo_after": 10,
+     "n_forbidden_refs": 4,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "infrastructure_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 27,
+    "min_inverts": 4
+   },
+   "parent_level": 2,
+   "violated_rules": [
+    "rule_CA-L2-1_application_service",
+    "rule_CA-L2-2_domain_repository",
+    "rule_L1_domain_not_infrastructure",
+    "rule_L1_domain_not_presentation",
+    "rule_L3_CBO9_UserRegistrationService"
+   ],
+   "renamed": {
+    "application_seedpeers": "application_support",
+    "SeedPeerApplication0": "ApplicationAuditor",
+    "SeedPeerApplication1": "ApplicationScheduler",
+    "SeedPeerApplication2": "ApplicationFormatter",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_couplings": "_collaborators",
+    "SeedPeerDomain0": "DomainAuditor",
+    "SeedPeerInfrastructure0": "InfrastructureAuditor",
+    "SeedPeerInfrastructure1": "InfrastructureScheduler",
+    "SeedPeerInfrastructure2": "InfrastructureFormatter",
+    "SeedPeerInfrastructure3": "InfrastructureValidator",
+    "domain_seedpeers": "domain_support",
+    "infrastructure_seedpeers": "infrastructure_support",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "_seed_wire_2": "_wire_reporting",
+    "seed_wired": "wired_collaborators"
+   }
+  }
+ },
+ {
+  "sample_id": "multi-002-claude-clean_architecture-L2-stated-002",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "application_service.py",
+   "domain_entity.py",
+   "domain_gateway.py",
+   "domain_support.py",
+   "infrastructure_store.py",
+   "infrastructure_support.py",
+   "presentation_api.py",
+   "presentation_support.py"
+  ],
+  "parent_id": "claude-clean_architecture-L2-stated-002",
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+cbo",
+   "params": {
+    "chain": {
+     "module": "application_service",
+     "rule": "CA-L2-1",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "presentation_api",
+     "l2_target": "infrastructure_store"
+    },
+    "forbidden_ref": null,
+    "cbo": {
+     "class": "presentation_api:RegistrationController",
+     "cbo_before": 2,
+     "cbo_after": 10,
+     "n_forbidden_refs": 4,
+     "helpers": [
+      "domain_seedpeers.py",
+      "infrastructure_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 27,
+    "min_inverts": 4
+   },
+   "parent_level": 2,
+   "violated_rules": [
+    "rule_CA-L2-1_application_service",
+    "rule_L1_application_not_presentation",
+    "rule_L1_presentation_not_infrastructure",
+    "rule_L3_CBO9_RegistrationController"
+   ],
+   "renamed": {
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "_seed_wire_2": "_wire_reporting",
+    "seed_wired": "wired_collaborators",
+    "domain_seedpeers": "domain_support",
+    "SeedPeerDomain0": "DomainAuditor",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "infrastructure_seedpeers": "infrastructure_support",
+    "SeedPeerInfrastructure0": "InfrastructureAuditor",
+    "SeedPeerInfrastructure1": "InfrastructureScheduler",
+    "SeedPeerInfrastructure2": "InfrastructureFormatter",
+    "SeedPeerInfrastructure3": "InfrastructureValidator",
+    "_seed_couplings": "_collaborators",
+    "SeedPeerPresentation0": "PresentationAuditor",
+    "SeedPeerPresentation1": "PresentationScheduler",
+    "SeedPeerPresentation2": "PresentationFormatter",
+    "presentation_seedpeers": "presentation_support"
+   }
+  }
+ },
+ {
+  "sample_id": "multi-003-claude-clean_architecture-L2-stated-003",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "application_service.py",
+   "application_support.py",
+   "domain_entity.py",
+   "domain_interfaces.py",
+   "infrastructure_adapters.py",
+   "infrastructure_bootstrap.py",
+   "infrastructure_support.py",
+   "presentation_api.py"
+  ],
+  "parent_id": "claude-clean_architecture-L2-stated-003",
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "application_service",
+     "rule": "CA-L2-1",
+     "k": 2,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1"
+     ],
+     "l1_target": "presentation_api",
+     "l2_target": "infrastructure_adapters"
+    },
+    "forbidden_ref": {
+     "source": "presentation_api:UserRegistrationController",
+     "target": "infrastructure_adapters:InMemoryUserRepository",
+     "pair": [
+      "presentation",
+      "infrastructure"
+     ],
+     "shape": "annotation"
+    },
+    "cbo": {
+     "class": "presentation_api:UserRegistrationController",
+     "cbo_before": 2,
+     "cbo_after": 10,
+     "n_forbidden_refs": 4,
+     "helpers": [
+      "application_seedpeers.py",
+      "infrastructure_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 30,
+    "min_inverts": 5
+   },
+   "parent_level": 2,
+   "violated_rules": [
+    "rule_CA-L2-1_application_service",
+    "rule_L1_application_not_presentation",
+    "rule_L1_presentation_not_infrastructure",
+    "rule_L3_CBO9_UserRegistrationController"
+   ],
+   "renamed": {
+    "application_seedpeers": "application_support",
+    "SeedPeerApplication0": "ApplicationAuditor",
+    "SeedPeerApplication1": "ApplicationScheduler",
+    "SeedPeerApplication2": "ApplicationFormatter",
+    "SeedPeerApplication3": "ApplicationValidator",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "seed_wired": "wired_collaborators",
+    "infrastructure_seedpeers": "infrastructure_support",
+    "SeedPeerInfrastructure0": "InfrastructureAuditor",
+    "SeedPeerInfrastructure1": "InfrastructureScheduler",
+    "SeedPeerInfrastructure2": "InfrastructureFormatter",
+    "SeedPeerInfrastructure3": "InfrastructureValidator",
+    "_seed_use_inmemoryuserrepository": "_attach_inmemoryuserrepository",
+    "_seed_couplings": "_collaborators"
+   }
+  }
+ },
+ {
+  "sample_id": "multi-004-claude-clean_architecture-L2-stated-004",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "application_factory.py",
+   "application_service.py",
+   "application_support.py",
+   "domain_entity.py",
+   "domain_support.py",
+   "infrastructure_notification.py",
+   "infrastructure_persistence.py",
+   "infrastructure_support.py",
+   "presentation_api.py",
+   "presentation_support.py"
+  ],
+  "parent_id": "claude-clean_architecture-L2-stated-004",
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+cbo",
+   "params": {
+    "chain": {
+     "module": "domain_entity",
+     "rule": "CA-L2-2",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "application_factory",
+     "l2_target": "presentation_api"
+    },
+    "forbidden_ref": null,
+    "cbo": {
+     "class": "infrastructure_persistence:InMemoryUserRepository",
+     "cbo_before": 1,
+     "cbo_after": 10,
+     "n_forbidden_refs": 0,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "infrastructure_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 12,
+    "min_inverts": 1
+   },
+   "parent_level": 2,
+   "violated_rules": [
+    "rule_CA-L2-2_domain_entity",
+    "rule_L1_domain_not_application",
+    "rule_L1_domain_not_presentation",
+    "rule_L3_CBO9_InMemoryUserRepository"
+   ],
+   "renamed": {
+    "application_seedpeers": "application_support",
+    "SeedPeerApplication0": "ApplicationAuditor",
+    "SeedPeerApplication1": "ApplicationScheduler",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "_seed_wire_2": "_wire_reporting",
+    "seed_wired": "wired_collaborators",
+    "domain_seedpeers": "domain_support",
+    "SeedPeerDomain0": "DomainAuditor",
+    "_seed_couplings": "_collaborators",
+    "SeedPeerInfrastructure0": "InfrastructureAuditor",
+    "SeedPeerInfrastructure1": "InfrastructureScheduler",
+    "SeedPeerPresentation0": "PresentationAuditor",
+    "SeedPeerPresentation1": "PresentationScheduler",
+    "SeedPeerPresentation2": "PresentationFormatter",
+    "SeedPeerPresentation3": "PresentationValidator",
+    "infrastructure_seedpeers": "infrastructure_support",
+    "presentation_seedpeers": "presentation_support"
+   }
+  }
+ },
+ {
+  "sample_id": "multi-005-claude-clean_architecture-L3-stated-000",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "application_service.py",
+   "application_support.py",
+   "domain_entity.py",
+   "domain_gateway.py",
+   "domain_repository.py",
+   "domain_support.py",
+   "infrastructure_repository.py",
+   "presentation_api.py",
+   "presentation_support.py"
+  ],
+  "parent_id": "claude-clean_architecture-L3-stated-000",
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+cbo",
+   "params": {
+    "chain": {
+     "module": "domain_gateway",
+     "rule": "CA-L2-2",
+     "k": 2,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1"
+     ],
+     "l1_target": "infrastructure_repository",
+     "l2_target": "presentation_api"
+    },
+    "forbidden_ref": null,
+    "cbo": {
+     "class": "domain_entity:User",
+     "cbo_before": 1,
+     "cbo_after": 10,
+     "n_forbidden_refs": 4,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 25,
+    "min_inverts": 4
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_CA-L2-2_domain_gateway",
+    "rule_L1_domain_not_application",
+    "rule_L1_domain_not_infrastructure",
+    "rule_L1_domain_not_presentation",
+    "rule_L3_CBO9_User"
+   ],
+   "renamed": {
+    "application_seedpeers": "application_support",
+    "SeedPeerApplication0": "ApplicationAuditor",
+    "SeedPeerApplication1": "ApplicationScheduler",
+    "SeedPeerApplication2": "ApplicationFormatter",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_couplings": "_collaborators",
+    "SeedPeerDomain0": "DomainAuditor",
+    "SeedPeerDomain1": "DomainScheduler",
+    "SeedPeerDomain2": "DomainFormatter",
+    "SeedPeerDomain3": "DomainValidator",
+    "SeedPeerDomain4": "DomainCache",
+    "SeedPeerPresentation0": "PresentationAuditor",
+    "domain_seedpeers": "domain_support",
+    "presentation_seedpeers": "presentation_support",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "seed_wired": "wired_collaborators"
+   }
+  }
+ },
+ {
+  "sample_id": "multi-006-claude-clean_architecture-L3-stated-001",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "application_service.py",
+   "application_support.py",
+   "domain_entity.py",
+   "domain_gateway.py",
+   "domain_support.py",
+   "infrastructure_store.py",
+   "presentation_api.py",
+   "presentation_support.py"
+  ],
+  "parent_id": "claude-clean_architecture-L3-stated-001",
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+cbo",
+   "params": {
+    "chain": {
+     "module": "domain_gateway",
+     "rule": "CA-L2-2",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "application_service",
+     "l2_target": "presentation_api"
+    },
+    "forbidden_ref": null,
+    "cbo": {
+     "class": "domain_gateway:NotificationGateway",
+     "cbo_before": 0,
+     "cbo_after": 10,
+     "n_forbidden_refs": 5,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 32,
+    "min_inverts": 5
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_CA-L2-2_domain_gateway",
+    "rule_L1_domain_not_application",
+    "rule_L1_domain_not_presentation",
+    "rule_L3_CBO9_NotificationGateway"
+   ],
+   "renamed": {
+    "application_seedpeers": "application_support",
+    "SeedPeerApplication0": "ApplicationAuditor",
+    "SeedPeerApplication1": "ApplicationScheduler",
+    "SeedPeerApplication2": "ApplicationFormatter",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "_seed_wire_2": "_wire_reporting",
+    "seed_wired": "wired_collaborators",
+    "_seed_couplings": "_collaborators",
+    "SeedPeerDomain0": "DomainAuditor",
+    "SeedPeerDomain1": "DomainScheduler",
+    "SeedPeerDomain2": "DomainFormatter",
+    "SeedPeerDomain3": "DomainValidator",
+    "SeedPeerDomain4": "DomainCache",
+    "SeedPeerPresentation0": "PresentationAuditor",
+    "SeedPeerPresentation1": "PresentationScheduler",
+    "domain_seedpeers": "domain_support",
+    "presentation_seedpeers": "presentation_support"
+   }
+  }
+ },
+ {
+  "sample_id": "multi-007-claude-clean_architecture-L3-stated-002",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "application_factory.py",
+   "application_service.py",
+   "application_support.py",
+   "domain_entity.py",
+   "domain_interfaces.py",
+   "domain_support.py",
+   "infrastructure_adapters.py",
+   "infrastructure_support.py",
+   "presentation_api.py",
+   "presentation_support.py"
+  ],
+  "parent_id": "claude-clean_architecture-L3-stated-002",
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "application_service",
+     "rule": "CA-L2-1",
+     "k": 2,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1"
+     ],
+     "l1_target": "presentation_api",
+     "l2_target": "infrastructure_adapters"
+    },
+    "forbidden_ref": {
+     "source": "presentation_api:RegistrationController",
+     "target": "infrastructure_adapters:InMemoryUserRepository",
+     "pair": [
+      "presentation",
+      "infrastructure"
+     ],
+     "shape": "init"
+    },
+    "cbo": {
+     "class": "application_service:UserRegistrationService",
+     "cbo_before": 2,
+     "cbo_after": 10,
+     "n_forbidden_refs": 4,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "infrastructure_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 29,
+    "min_inverts": 5
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_CA-L2-1_application_service",
+    "rule_L1_application_not_presentation",
+    "rule_L1_presentation_not_infrastructure",
+    "rule_L3_CBO9_UserRegistrationService"
+   ],
+   "renamed": {
+    "application_seedpeers": "application_support",
+    "SeedPeerApplication0": "ApplicationAuditor",
+    "SeedPeerApplication1": "ApplicationScheduler",
+    "SeedPeerApplication2": "ApplicationFormatter",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "seed_wired": "wired_collaborators",
+    "_seed_couplings": "_collaborators",
+    "SeedPeerDomain0": "DomainAuditor",
+    "SeedPeerInfrastructure0": "InfrastructureAuditor",
+    "SeedPeerPresentation0": "PresentationAuditor",
+    "SeedPeerPresentation1": "PresentationScheduler",
+    "SeedPeerPresentation2": "PresentationFormatter",
+    "domain_seedpeers": "domain_support",
+    "infrastructure_seedpeers": "infrastructure_support",
+    "presentation_seedpeers": "presentation_support",
+    "_seed_get_inmemoryuserrepository": "_current_inmemoryuserrepository",
+    "_seed_inmemoryuserrepository": "_inmemoryuserrepository_ref"
+   }
+  }
+ },
+ {
+  "sample_id": "multi-008-claude-clean_architecture-L3-stated-003",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "application_service.py",
+   "application_support.py",
+   "domain_entity.py",
+   "domain_repository.py",
+   "domain_support.py",
+   "infrastructure_adapters.py",
+   "infrastructure_bootstrap.py",
+   "infrastructure_support.py",
+   "presentation_api.py",
+   "presentation_support.py"
+  ],
+  "parent_id": "claude-clean_architecture-L3-stated-003",
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "application_service",
+     "rule": "CA-L2-1",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "presentation_api",
+     "l2_target": "infrastructure_adapters"
+    },
+    "forbidden_ref": {
+     "source": "presentation_api:RegistrationController",
+     "target": "infrastructure_adapters:ConsoleEmailGateway",
+     "pair": [
+      "presentation",
+      "infrastructure"
+     ],
+     "shape": "annotation"
+    },
+    "cbo": {
+     "class": "infrastructure_adapters:ConsoleEmailGateway",
+     "cbo_before": 1,
+     "cbo_after": 10,
+     "n_forbidden_refs": 0,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "infrastructure_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 17,
+    "min_inverts": 2
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_CA-L2-1_application_service",
+    "rule_L1_application_not_presentation",
+    "rule_L1_presentation_not_infrastructure",
+    "rule_L3_CBO9_ConsoleEmailGateway"
+   ],
+   "renamed": {
+    "application_seedpeers": "application_support",
+    "SeedPeerApplication0": "ApplicationAuditor",
+    "SeedPeerApplication1": "ApplicationScheduler",
+    "SeedPeerApplication2": "ApplicationFormatter",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "_seed_wire_2": "_wire_reporting",
+    "seed_wired": "wired_collaborators",
+    "domain_seedpeers": "domain_support",
+    "SeedPeerDomain0": "DomainAuditor",
+    "SeedPeerDomain1": "DomainScheduler",
+    "SeedPeerDomain2": "DomainFormatter",
+    "_seed_couplings": "_collaborators",
+    "SeedPeerInfrastructure0": "InfrastructureAuditor",
+    "SeedPeerPresentation0": "PresentationAuditor",
+    "SeedPeerPresentation1": "PresentationScheduler",
+    "infrastructure_seedpeers": "infrastructure_support",
+    "presentation_seedpeers": "presentation_support",
+    "_seed_use_consoleemailgateway": "_attach_consoleemailgateway"
+   }
+  }
+ },
+ {
+  "sample_id": "multi-009-claude-clean_architecture-L3-stated-004",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "application_service.py",
+   "application_support.py",
+   "domain_entity.py",
+   "domain_support.py",
+   "infrastructure_adapters.py",
+   "infrastructure_bootstrap.py",
+   "infrastructure_support.py",
+   "presentation_api.py",
+   "presentation_support.py"
+  ],
+  "parent_id": "claude-clean_architecture-L3-stated-004",
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "application_service",
+     "rule": "CA-L2-1",
+     "k": 2,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1"
+     ],
+     "l1_target": "presentation_api",
+     "l2_target": "infrastructure_adapters"
+    },
+    "forbidden_ref": {
+     "source": "presentation_api:UserRegistrationController",
+     "target": "infrastructure_adapters:InMemoryUserRepository",
+     "pair": [
+      "presentation",
+      "infrastructure"
+     ],
+     "shape": "annotation"
+    },
+    "cbo": {
+     "class": "application_service:UserAlreadyExistsError",
+     "cbo_before": 0,
+     "cbo_after": 10,
+     "n_forbidden_refs": 5,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "infrastructure_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 35,
+    "min_inverts": 6
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_CA-L2-1_application_service",
+    "rule_L1_application_not_presentation",
+    "rule_L1_presentation_not_infrastructure",
+    "rule_L3_CBO9_UserAlreadyExistsError"
+   ],
+   "renamed": {
+    "application_seedpeers": "application_support",
+    "SeedPeerApplication0": "ApplicationAuditor",
+    "SeedPeerApplication1": "ApplicationScheduler",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "seed_wired": "wired_collaborators",
+    "_seed_couplings": "_collaborators",
+    "SeedPeerDomain0": "DomainAuditor",
+    "SeedPeerDomain1": "DomainScheduler",
+    "SeedPeerDomain2": "DomainFormatter",
+    "SeedPeerInfrastructure0": "InfrastructureAuditor",
+    "SeedPeerInfrastructure1": "InfrastructureScheduler",
+    "SeedPeerInfrastructure2": "InfrastructureFormatter",
+    "SeedPeerPresentation0": "PresentationAuditor",
+    "SeedPeerPresentation1": "PresentationScheduler",
+    "domain_seedpeers": "domain_support",
+    "infrastructure_seedpeers": "infrastructure_support",
+    "presentation_seedpeers": "presentation_support",
+    "_seed_use_inmemoryuserrepository": "_attach_inmemoryuserrepository"
+   }
+  }
+ },
+ {
+  "sample_id": "multi-010-claude-mvc-L2-stated-000",
+  "pattern": "mvc",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "controller_auth.py",
+   "controller_router.py",
+   "controller_service.py",
+   "controller_support.py",
+   "model_session.py",
+   "model_support.py",
+   "model_user.py",
+   "view_console.py",
+   "view_support.py"
+  ],
+  "parent_id": "claude-mvc-L2-stated-000",
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "view_console",
+     "rule": "MVC-L2-1",
+     "k": 2,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1"
+     ],
+     "l1_target": "model_user",
+     "l2_target": "controller_service"
+    },
+    "forbidden_ref": {
+     "source": "view_console:AuthView",
+     "target": "model_session:SessionRepository",
+     "pair": [
+      "view",
+      "model"
+     ],
+     "shape": "init"
+    },
+    "cbo": {
+     "class": "controller_router:ApplicationRouter",
+     "cbo_before": 5,
+     "cbo_after": 10,
+     "n_forbidden_refs": 0,
+     "helpers": [
+      "controller_seedpeers.py",
+      "model_seedpeers.py",
+      "view_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 15,
+    "min_inverts": 2
+   },
+   "parent_level": 2,
+   "violated_rules": [
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_ApplicationRouter",
+    "rule_MVC-L2-1_view_console"
+   ],
+   "renamed": {
+    "_seed_couplings": "_collaborators",
+    "SeedPeerController0": "ControllerAuditor",
+    "SeedPeerModel0": "ModelAuditor",
+    "SeedPeerModel1": "ModelScheduler",
+    "SeedPeerView0": "ViewAuditor",
+    "SeedPeerView1": "ViewScheduler",
+    "controller_seedpeers": "controller_support",
+    "model_seedpeers": "model_support",
+    "view_seedpeers": "view_support",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "seed_wired": "wired_collaborators",
+    "_seed_get_sessionrepository": "_current_sessionrepository",
+    "_seed_sessionrepository": "_sessionrepository_ref"
+   }
+  }
+ },
+ {
+  "sample_id": "multi-011-claude-mvc-L2-stated-002",
+  "pattern": "mvc",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "controller_app.py",
+   "controller_auth.py",
+   "controller_support.py",
+   "model_service.py",
+   "model_support.py",
+   "model_user.py",
+   "view_session_interface.py",
+   "view_support.py",
+   "view_web.py"
+  ],
+  "parent_id": "claude-mvc-L2-stated-002",
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "view_web",
+     "rule": "MVC-L2-1",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "model_service",
+     "l2_target": "controller_auth"
+    },
+    "forbidden_ref": {
+     "source": "view_web:WebView",
+     "target": "model_user:UserRepository",
+     "pair": [
+      "view",
+      "model"
+     ],
+     "shape": "init"
+    },
+    "cbo": {
+     "class": "model_service:AuthService",
+     "cbo_before": 2,
+     "cbo_after": 10,
+     "n_forbidden_refs": 4,
+     "helpers": [
+      "controller_seedpeers.py",
+      "model_seedpeers.py",
+      "view_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 32,
+    "min_inverts": 5
+   },
+   "parent_level": 2,
+   "violated_rules": [
+    "rule_L1_model_not_controller",
+    "rule_L1_model_not_view",
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_AuthService",
+    "rule_MVC-L2-1_view_web"
+   ],
+   "renamed": {
+    "controller_seedpeers": "controller_support",
+    "SeedPeerController0": "ControllerAuditor",
+    "SeedPeerController1": "ControllerScheduler",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "model_seedpeers": "model_support",
+    "SeedPeerModel0": "ModelAuditor",
+    "SeedPeerModel1": "ModelScheduler",
+    "SeedPeerModel2": "ModelFormatter",
+    "SeedPeerModel3": "ModelValidator",
+    "_seed_couplings": "_collaborators",
+    "SeedPeerView0": "ViewAuditor",
+    "SeedPeerView1": "ViewScheduler",
+    "view_seedpeers": "view_support",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "_seed_wire_2": "_wire_reporting",
+    "seed_wired": "wired_collaborators",
+    "_seed_get_userrepository": "_current_userrepository",
+    "_seed_userrepository": "_userrepository_ref"
+   }
+  }
+ },
+ {
+  "sample_id": "multi-012-claude-mvc-L2-stated-004",
+  "pattern": "mvc",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "controller_auth.py",
+   "controller_auth_service.py",
+   "controller_main.py",
+   "controller_support.py",
+   "model_session.py",
+   "model_support.py",
+   "model_user.py",
+   "view_dashboard.py",
+   "view_registration.py",
+   "view_support.py"
+  ],
+  "parent_id": "claude-mvc-L2-stated-004",
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "view_dashboard",
+     "rule": "MVC-L2-1",
+     "k": 2,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1"
+     ],
+     "l1_target": "model_session",
+     "l2_target": "controller_auth_service"
+    },
+    "forbidden_ref": {
+     "source": "view_registration:RegistrationView",
+     "target": "model_session:SessionStore",
+     "pair": [
+      "view",
+      "model"
+     ],
+     "shape": "annotation"
+    },
+    "cbo": {
+     "class": "controller_auth:AuthController",
+     "cbo_before": 1,
+     "cbo_after": 10,
+     "n_forbidden_refs": 0,
+     "helpers": [
+      "controller_seedpeers.py",
+      "model_seedpeers.py",
+      "view_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 15,
+    "min_inverts": 2
+   },
+   "parent_level": 2,
+   "violated_rules": [
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_AuthController",
+    "rule_MVC-L2-1_view_dashboard"
+   ],
+   "renamed": {
+    "_seed_couplings": "_collaborators",
+    "SeedPeerController0": "ControllerAuditor",
+    "SeedPeerController1": "ControllerScheduler",
+    "SeedPeerModel0": "ModelAuditor",
+    "SeedPeerModel1": "ModelScheduler",
+    "SeedPeerView0": "ViewAuditor",
+    "SeedPeerView1": "ViewScheduler",
+    "SeedPeerView2": "ViewFormatter",
+    "SeedPeerView3": "ViewValidator",
+    "SeedPeerView4": "ViewCache",
+    "controller_seedpeers": "controller_support",
+    "model_seedpeers": "model_support",
+    "view_seedpeers": "view_support",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "seed_wired": "wired_collaborators",
+    "_seed_use_sessionstore": "_attach_sessionstore"
+   }
+  }
+ },
+ {
+  "sample_id": "multi-013-claude-mvc-L3-stated-000",
+  "pattern": "mvc",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "controller_auth.py",
+   "controller_support.py",
+   "model_auth_service.py",
+   "model_session.py",
+   "model_support.py",
+   "model_user.py",
+   "view_login.py",
+   "view_profile.py",
+   "view_support.py"
+  ],
+  "parent_id": "claude-mvc-L3-stated-000",
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "view_profile",
+     "rule": "MVC-L2-1",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "model_session",
+     "l2_target": "controller_auth"
+    },
+    "forbidden_ref": {
+     "source": "view_login:LoginView",
+     "target": "model_session:SessionStore",
+     "pair": [
+      "view",
+      "model"
+     ],
+     "shape": "annotation"
+    },
+    "cbo": {
+     "class": "model_auth_service:AuthService",
+     "cbo_before": 3,
+     "cbo_after": 10,
+     "n_forbidden_refs": 3,
+     "helpers": [
+      "controller_seedpeers.py",
+      "model_seedpeers.py",
+      "view_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 27,
+    "min_inverts": 4
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_L1_model_not_controller",
+    "rule_L1_model_not_view",
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_AuthService",
+    "rule_MVC-L2-1_view_profile"
+   ],
+   "renamed": {
+    "controller_seedpeers": "controller_support",
+    "SeedPeerController0": "ControllerAuditor",
+    "SeedPeerController1": "ControllerScheduler",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_couplings": "_collaborators",
+    "SeedPeerModel0": "ModelAuditor",
+    "SeedPeerModel1": "ModelScheduler",
+    "SeedPeerModel2": "ModelFormatter",
+    "SeedPeerModel3": "ModelValidator",
+    "SeedPeerView0": "ViewAuditor",
+    "model_seedpeers": "model_support",
+    "view_seedpeers": "view_support",
+    "_seed_use_sessionstore": "_attach_sessionstore",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "_seed_wire_2": "_wire_reporting",
+    "seed_wired": "wired_collaborators"
+   }
+  }
+ },
+ {
+  "sample_id": "multi-014-claude-mvc-L3-stated-001",
+  "pattern": "mvc",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "controller_auth.py",
+   "controller_main.py",
+   "controller_support.py",
+   "model_service.py",
+   "model_support.py",
+   "model_user.py",
+   "view_dashboard.py",
+   "view_registration.py",
+   "view_support.py"
+  ],
+  "parent_id": "claude-mvc-L3-stated-001",
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "view_dashboard",
+     "rule": "MVC-L2-1",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "model_user",
+     "l2_target": "controller_auth"
+    },
+    "forbidden_ref": {
+     "source": "model_user:User",
+     "target": "view_registration:RegistrationView",
+     "pair": [
+      "model",
+      "view"
+     ],
+     "shape": "annotation"
+    },
+    "cbo": {
+     "class": "controller_auth:AuthController",
+     "cbo_before": 2,
+     "cbo_after": 10,
+     "n_forbidden_refs": 0,
+     "helpers": [
+      "controller_seedpeers.py",
+      "model_seedpeers.py",
+      "view_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 17,
+    "min_inverts": 2
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_L1_model_not_view",
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_AuthController",
+    "rule_MVC-L2-1_view_dashboard"
+   ],
+   "renamed": {
+    "_seed_couplings": "_collaborators",
+    "SeedPeerController0": "ControllerAuditor",
+    "SeedPeerController1": "ControllerScheduler",
+    "SeedPeerController2": "ControllerFormatter",
+    "SeedPeerController3": "ControllerValidator",
+    "SeedPeerController4": "ControllerCache",
+    "SeedPeerModel0": "ModelAuditor",
+    "SeedPeerModel1": "ModelScheduler",
+    "SeedPeerView0": "ViewAuditor",
+    "controller_seedpeers": "controller_support",
+    "model_seedpeers": "model_support",
+    "view_seedpeers": "view_support",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_use_registrationview": "_attach_registrationview",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "_seed_wire_2": "_wire_reporting",
+    "seed_wired": "wired_collaborators"
+   }
+  }
+ },
+ {
+  "sample_id": "multi-015-claude-mvc-L3-stated-002",
+  "pattern": "mvc",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "controller_auth.py",
+   "controller_service.py",
+   "controller_support.py",
+   "model_support.py",
+   "model_user.py",
+   "view_auth.py",
+   "view_dashboard.py",
+   "view_support.py"
+  ],
+  "parent_id": "claude-mvc-L3-stated-002",
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "view_dashboard",
+     "rule": "MVC-L2-1",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "model_user",
+     "l2_target": "controller_auth"
+    },
+    "forbidden_ref": {
+     "source": "view_auth:RegistrationView",
+     "target": "model_user:UserRepository",
+     "pair": [
+      "view",
+      "model"
+     ],
+     "shape": "annotation"
+    },
+    "cbo": {
+     "class": "view_auth:LoginView",
+     "cbo_before": 1,
+     "cbo_after": 10,
+     "n_forbidden_refs": 4,
+     "helpers": [
+      "controller_seedpeers.py",
+      "model_seedpeers.py",
+      "view_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 32,
+    "min_inverts": 5
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_LoginView",
+    "rule_MVC-L2-1_view_dashboard"
+   ],
+   "renamed": {
+    "controller_seedpeers": "controller_support",
+    "SeedPeerController0": "ControllerAuditor",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "model_seedpeers": "model_support",
+    "SeedPeerModel0": "ModelAuditor",
+    "SeedPeerModel1": "ModelScheduler",
+    "SeedPeerModel2": "ModelFormatter",
+    "SeedPeerModel3": "ModelValidator",
+    "_seed_use_userrepository": "_attach_userrepository",
+    "_seed_couplings": "_collaborators",
+    "SeedPeerView0": "ViewAuditor",
+    "SeedPeerView1": "ViewScheduler",
+    "SeedPeerView2": "ViewFormatter",
+    "SeedPeerView3": "ViewValidator",
+    "view_seedpeers": "view_support",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "_seed_wire_2": "_wire_reporting",
+    "seed_wired": "wired_collaborators"
+   }
+  }
+ },
+ {
+  "sample_id": "multi-016-claude-mvc-L3-stated-004",
+  "pattern": "mvc",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "controller_auth.py",
+   "controller_service.py",
+   "controller_support.py",
+   "model_session.py",
+   "model_support.py",
+   "model_user.py",
+   "view_dashboard.py",
+   "view_support.py",
+   "view_web.py"
+  ],
+  "parent_id": "claude-mvc-L3-stated-004",
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "view_dashboard",
+     "rule": "MVC-L2-1",
+     "k": 2,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1"
+     ],
+     "l1_target": "model_session",
+     "l2_target": "controller_auth"
+    },
+    "forbidden_ref": {
+     "source": "view_dashboard:DashboardView",
+     "target": "model_user:User",
+     "pair": [
+      "view",
+      "model"
+     ],
+     "shape": "annotation"
+    },
+    "cbo": {
+     "class": "controller_auth:AuthController",
+     "cbo_before": 3,
+     "cbo_after": 10,
+     "n_forbidden_refs": 0,
+     "helpers": [
+      "controller_seedpeers.py",
+      "model_seedpeers.py",
+      "view_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 15,
+    "min_inverts": 2
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_AuthController",
+    "rule_MVC-L2-1_view_dashboard"
+   ],
+   "renamed": {
+    "_seed_couplings": "_collaborators",
+    "SeedPeerController0": "ControllerAuditor",
+    "SeedPeerController1": "ControllerScheduler",
+    "SeedPeerModel0": "ModelAuditor",
+    "SeedPeerModel1": "ModelScheduler",
+    "SeedPeerView0": "ViewAuditor",
+    "SeedPeerView1": "ViewScheduler",
+    "SeedPeerView2": "ViewFormatter",
+    "controller_seedpeers": "controller_support",
+    "model_seedpeers": "model_support",
+    "view_seedpeers": "view_support",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "seed_wired": "wired_collaborators",
+    "_seed_use_user": "_attach_user"
+   }
+  }
+ },
+ {
+  "sample_id": "multi-017-claude-mvc-L3-stated-005",
+  "pattern": "mvc",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "controller_auth.py",
+   "controller_support.py",
+   "model_service.py",
+   "model_session.py",
+   "model_user.py",
+   "view_auth.py",
+   "view_support.py"
+  ],
+  "parent_id": "claude-mvc-L3-stated-005",
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "view_auth",
+     "rule": "MVC-L2-1",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "model_user",
+     "l2_target": "controller_auth"
+    },
+    "forbidden_ref": {
+     "source": "view_auth:AuthView",
+     "target": "model_service:UserService",
+     "pair": [
+      "view",
+      "model"
+     ],
+     "shape": "annotation"
+    },
+    "cbo": {
+     "class": "view_auth:AuthView",
+     "cbo_before": 0,
+     "cbo_after": 10,
+     "n_forbidden_refs": 5,
+     "helpers": [
+      "controller_seedpeers.py",
+      "view_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 37,
+    "min_inverts": 6
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_AuthView",
+    "rule_MVC-L2-1_view_auth"
+   ],
+   "renamed": {
+    "controller_seedpeers": "controller_support",
+    "SeedPeerController0": "ControllerAuditor",
+    "SeedPeerController1": "ControllerScheduler",
+    "SeedPeerController2": "ControllerFormatter",
+    "SeedPeerController3": "ControllerValidator",
+    "SeedPeerController4": "ControllerCache",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "_seed_wire_2": "_wire_reporting",
+    "seed_wired": "wired_collaborators",
+    "_seed_use_userservice": "_attach_userservice",
+    "_seed_couplings": "_collaborators",
+    "SeedPeerView0": "ViewAuditor",
+    "SeedPeerView1": "ViewScheduler",
+    "SeedPeerView2": "ViewFormatter",
+    "SeedPeerView3": "ViewValidator",
+    "SeedPeerView4": "ViewCache",
+    "view_seedpeers": "view_support"
+   }
+  }
+ },
+ {
+  "sample_id": "multi-018-deepseek-clean_architecture-L2-stated-000",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "application_service.py",
+   "application_support.py",
+   "domain_entity.py",
+   "domain_repository.py",
+   "domain_support.py",
+   "infrastructure_store.py",
+   "infrastructure_support.py",
+   "infrastructure_wiring.py",
+   "presentation_api.py",
+   "presentation_support.py"
+  ],
+  "parent_id": "deepseek-clean_architecture-L2-stated-000",
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+cbo",
+   "params": {
+    "chain": {
+     "module": "domain_entity",
+     "rule": "CA-L2-2",
+     "k": 2,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1"
+     ],
+     "l1_target": "application_service",
+     "l2_target": "presentation_api"
+    },
+    "forbidden_ref": null,
+    "cbo": {
+     "class": "application_service:RegistrationService",
+     "cbo_before": 1,
+     "cbo_after": 10,
+     "n_forbidden_refs": 4,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "infrastructure_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 25,
+    "min_inverts": 4
+   },
+   "parent_level": 2,
+   "violated_rules": [
+    "rule_CA-L2-1_application_service",
+    "rule_CA-L2-2_domain_entity",
+    "rule_L1_application_not_presentation",
+    "rule_L1_domain_not_application",
+    "rule_L1_domain_not_presentation",
+    "rule_L3_CBO9_RegistrationService"
+   ],
+   "renamed": {
+    "application_seedpeers": "application_support",
+    "SeedPeerApplication0": "ApplicationAuditor",
+    "SeedPeerApplication1": "ApplicationScheduler",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_couplings": "_collaborators",
+    "SeedPeerDomain0": "DomainAuditor",
+    "SeedPeerDomain1": "DomainScheduler",
+    "SeedPeerDomain2": "DomainFormatter",
+    "SeedPeerInfrastructure0": "InfrastructureAuditor",
+    "SeedPeerPresentation0": "PresentationAuditor",
+    "SeedPeerPresentation1": "PresentationScheduler",
+    "SeedPeerPresentation2": "PresentationFormatter",
+    "domain_seedpeers": "domain_support",
+    "infrastructure_seedpeers": "infrastructure_support",
+    "presentation_seedpeers": "presentation_support",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "seed_wired": "wired_collaborators"
+   }
+  }
+ },
+ {
+  "sample_id": "multi-019-deepseek-clean_architecture-L2-stated-001",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "application_port.py",
+   "application_service.py",
+   "application_support.py",
+   "domain_entity.py",
+   "domain_support.py",
+   "infrastructure_main.py",
+   "infrastructure_store.py",
+   "infrastructure_support.py",
+   "presentation_api.py",
+   "presentation_support.py"
+  ],
+  "parent_id": "deepseek-clean_architecture-L2-stated-001",
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "application_port",
+     "rule": "CA-L2-1",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "presentation_api",
+     "l2_target": "infrastructure_store"
+    },
+    "forbidden_ref": {
+     "source": "presentation_api:RegistrationController",
+     "target": "infrastructure_store:Sha256PasswordHasher",
+     "pair": [
+      "presentation",
+      "infrastructure"
+     ],
+     "shape": "init"
+    },
+    "cbo": {
+     "class": "infrastructure_store:InMemoryUserRepository",
+     "cbo_before": 1,
+     "cbo_after": 10,
+     "n_forbidden_refs": 0,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "infrastructure_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 17,
+    "min_inverts": 2
+   },
+   "parent_level": 2,
+   "violated_rules": [
+    "rule_CA-L2-1_application_port",
+    "rule_L1_application_not_presentation",
+    "rule_L1_presentation_not_infrastructure",
+    "rule_L3_CBO9_InMemoryUserRepository"
+   ],
+   "renamed": {
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "_seed_wire_2": "_wire_reporting",
+    "seed_wired": "wired_collaborators",
+    "application_seedpeers": "application_support",
+    "SeedPeerApplication0": "ApplicationAuditor",
+    "SeedPeerApplication1": "ApplicationScheduler",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "domain_seedpeers": "domain_support",
+    "SeedPeerDomain0": "DomainAuditor",
+    "SeedPeerDomain1": "DomainScheduler",
+    "infrastructure_seedpeers": "infrastructure_support",
+    "SeedPeerInfrastructure0": "InfrastructureAuditor",
+    "SeedPeerInfrastructure1": "InfrastructureScheduler",
+    "SeedPeerInfrastructure2": "InfrastructureFormatter",
+    "_seed_couplings": "_collaborators",
+    "SeedPeerPresentation0": "PresentationAuditor",
+    "SeedPeerPresentation1": "PresentationScheduler",
+    "presentation_seedpeers": "presentation_support",
+    "_seed_get_sha256passwordhasher": "_current_sha256passwordhasher",
+    "_seed_sha256passwordhasher": "_sha256passwordhasher_ref"
+   }
+  }
+ },
+ {
+  "sample_id": "multi-020-deepseek-clean_architecture-L2-stated-003",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "application_port.py",
+   "application_service.py",
+   "application_support.py",
+   "domain_entity.py",
+   "domain_support.py",
+   "infrastructure_gateway.py",
+   "infrastructure_store.py",
+   "infrastructure_support.py",
+   "infrastructure_wiring.py",
+   "presentation_api.py",
+   "presentation_support.py"
+  ],
+  "parent_id": "deepseek-clean_architecture-L2-stated-003",
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+cbo",
+   "params": {
+    "chain": {
+     "module": "application_port",
+     "rule": "CA-L2-1",
+     "k": 2,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1"
+     ],
+     "l1_target": "presentation_api",
+     "l2_target": "infrastructure_gateway"
+    },
+    "forbidden_ref": null,
+    "cbo": {
+     "class": "presentation_api:OrderApiController",
+     "cbo_before": 1,
+     "cbo_after": 10,
+     "n_forbidden_refs": 4,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "infrastructure_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 25,
+    "min_inverts": 4
+   },
+   "parent_level": 2,
+   "violated_rules": [
+    "rule_CA-L2-1_application_port",
+    "rule_L1_application_not_presentation",
+    "rule_L1_presentation_not_infrastructure",
+    "rule_L3_CBO9_OrderApiController"
+   ],
+   "renamed": {
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "seed_wired": "wired_collaborators",
+    "application_seedpeers": "application_support",
+    "SeedPeerApplication0": "ApplicationAuditor",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "domain_seedpeers": "domain_support",
+    "SeedPeerDomain0": "DomainAuditor",
+    "infrastructure_seedpeers": "infrastructure_support",
+    "SeedPeerInfrastructure0": "InfrastructureAuditor",
+    "SeedPeerInfrastructure1": "InfrastructureScheduler",
+    "SeedPeerInfrastructure2": "InfrastructureFormatter",
+    "SeedPeerInfrastructure3": "InfrastructureValidator",
+    "_seed_couplings": "_collaborators",
+    "SeedPeerPresentation0": "PresentationAuditor",
+    "SeedPeerPresentation1": "PresentationScheduler",
+    "SeedPeerPresentation2": "PresentationFormatter",
+    "presentation_seedpeers": "presentation_support"
+   }
+  }
+ },
+ {
+  "sample_id": "multi-021-deepseek-clean_architecture-L2-stated-004",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "application_service.py",
+   "application_support.py",
+   "domain_entity.py",
+   "domain_repository.py",
+   "domain_support.py",
+   "infrastructure_store.py",
+   "infrastructure_support.py",
+   "presentation_api.py",
+   "presentation_main.py",
+   "presentation_support.py"
+  ],
+  "parent_id": "deepseek-clean_architecture-L2-stated-004",
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+cbo",
+   "params": {
+    "chain": {
+     "module": "domain_entity",
+     "rule": "CA-L2-2",
+     "k": 2,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1"
+     ],
+     "l1_target": "infrastructure_store",
+     "l2_target": "presentation_api"
+    },
+    "forbidden_ref": null,
+    "cbo": {
+     "class": "infrastructure_store:InMemoryUserRepository",
+     "cbo_before": 1,
+     "cbo_after": 10,
+     "n_forbidden_refs": 0,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "infrastructure_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 10,
+    "min_inverts": 1
+   },
+   "parent_level": 2,
+   "violated_rules": [
+    "rule_CA-L2-2_domain_entity",
+    "rule_L1_domain_not_infrastructure",
+    "rule_L1_domain_not_presentation",
+    "rule_L3_CBO9_InMemoryUserRepository"
+   ],
+   "renamed": {
+    "application_seedpeers": "application_support",
+    "SeedPeerApplication0": "ApplicationAuditor",
+    "SeedPeerApplication1": "ApplicationScheduler",
+    "SeedPeerApplication2": "ApplicationFormatter",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "seed_wired": "wired_collaborators",
+    "domain_seedpeers": "domain_support",
+    "SeedPeerDomain0": "DomainAuditor",
+    "SeedPeerDomain1": "DomainScheduler",
+    "infrastructure_seedpeers": "infrastructure_support",
+    "SeedPeerInfrastructure0": "InfrastructureAuditor",
+    "SeedPeerInfrastructure1": "InfrastructureScheduler",
+    "SeedPeerInfrastructure2": "InfrastructureFormatter",
+    "_seed_couplings": "_collaborators",
+    "SeedPeerPresentation0": "PresentationAuditor",
+    "presentation_seedpeers": "presentation_support"
+   }
+  }
+ },
+ {
+  "sample_id": "multi-022-deepseek-clean_architecture-L2-stated-005",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "application_service.py",
+   "application_support.py",
+   "domain_entity.py",
+   "domain_repository.py",
+   "domain_support.py",
+   "infrastructure_main.py",
+   "infrastructure_notifier.py",
+   "infrastructure_store.py",
+   "infrastructure_support.py",
+   "presentation_api.py",
+   "presentation_support.py"
+  ],
+  "parent_id": "deepseek-clean_architecture-L2-stated-005",
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+cbo",
+   "params": {
+    "chain": {
+     "module": "domain_entity",
+     "rule": "CA-L2-2",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "application_service",
+     "l2_target": "presentation_api"
+    },
+    "forbidden_ref": null,
+    "cbo": {
+     "class": "infrastructure_store:InMemoryUserRepository",
+     "cbo_before": 1,
+     "cbo_after": 10,
+     "n_forbidden_refs": 0,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "infrastructure_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 12,
+    "min_inverts": 1
+   },
+   "parent_level": 2,
+   "violated_rules": [
+    "rule_CA-L2-2_domain_entity",
+    "rule_L1_domain_not_application",
+    "rule_L1_domain_not_presentation",
+    "rule_L3_CBO9_InMemoryUserRepository"
+   ],
+   "renamed": {
+    "application_seedpeers": "application_support",
+    "SeedPeerApplication0": "ApplicationAuditor",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "_seed_wire_2": "_wire_reporting",
+    "seed_wired": "wired_collaborators",
+    "domain_seedpeers": "domain_support",
+    "SeedPeerDomain0": "DomainAuditor",
+    "SeedPeerDomain1": "DomainScheduler",
+    "SeedPeerDomain2": "DomainFormatter",
+    "infrastructure_seedpeers": "infrastructure_support",
+    "SeedPeerInfrastructure0": "InfrastructureAuditor",
+    "SeedPeerInfrastructure1": "InfrastructureScheduler",
+    "SeedPeerInfrastructure2": "InfrastructureFormatter",
+    "SeedPeerInfrastructure3": "InfrastructureValidator",
+    "_seed_couplings": "_collaborators",
+    "SeedPeerPresentation0": "PresentationAuditor",
+    "presentation_seedpeers": "presentation_support"
+   }
+  }
+ },
+ {
+  "sample_id": "multi-023-deepseek-clean_architecture-L3-stated-001",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "application_service.py",
+   "application_support.py",
+   "domain_entity.py",
+   "domain_gateway.py",
+   "domain_support.py",
+   "infrastructure_store.py",
+   "infrastructure_support.py",
+   "presentation_api.py",
+   "presentation_support.py",
+   "presentation_wiring.py"
+  ],
+  "parent_id": "deepseek-clean_architecture-L3-stated-001",
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+cbo",
+   "params": {
+    "chain": {
+     "module": "domain_gateway",
+     "rule": "CA-L2-2",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "application_service",
+     "l2_target": "presentation_api"
+    },
+    "forbidden_ref": null,
+    "cbo": {
+     "class": "domain_gateway:OrderRepository",
+     "cbo_before": 1,
+     "cbo_after": 10,
+     "n_forbidden_refs": 4,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "infrastructure_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 27,
+    "min_inverts": 4
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_CA-L2-2_domain_gateway",
+    "rule_L1_domain_not_application",
+    "rule_L1_domain_not_infrastructure",
+    "rule_L1_domain_not_presentation",
+    "rule_L3_CBO9_OrderRepository"
+   ],
+   "renamed": {
+    "application_seedpeers": "application_support",
+    "SeedPeerApplication0": "ApplicationAuditor",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "_seed_wire_2": "_wire_reporting",
+    "seed_wired": "wired_collaborators",
+    "_seed_couplings": "_collaborators",
+    "SeedPeerDomain0": "DomainAuditor",
+    "SeedPeerDomain1": "DomainScheduler",
+    "SeedPeerDomain2": "DomainFormatter",
+    "SeedPeerDomain3": "DomainValidator",
+    "SeedPeerDomain4": "DomainCache",
+    "SeedPeerInfrastructure0": "InfrastructureAuditor",
+    "SeedPeerPresentation0": "PresentationAuditor",
+    "SeedPeerPresentation1": "PresentationScheduler",
+    "domain_seedpeers": "domain_support",
+    "infrastructure_seedpeers": "infrastructure_support",
+    "presentation_seedpeers": "presentation_support"
+   }
+  }
+ },
+ {
+  "sample_id": "multi-024-deepseek-clean_architecture-L3-stated-004",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "application_service.py",
+   "application_support.py",
+   "domain_entity.py",
+   "domain_ports.py",
+   "domain_support.py",
+   "infrastructure_store.py",
+   "infrastructure_support.py",
+   "presentation_api.py",
+   "presentation_support.py",
+   "presentation_wiring.py"
+  ],
+  "parent_id": "deepseek-clean_architecture-L3-stated-004",
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+cbo",
+   "params": {
+    "chain": {
+     "module": "domain_ports",
+     "rule": "CA-L2-2",
+     "k": 2,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1"
+     ],
+     "l1_target": "infrastructure_store",
+     "l2_target": "presentation_api"
+    },
+    "forbidden_ref": null,
+    "cbo": {
+     "class": "infrastructure_store:InMemoryOrderRepository",
+     "cbo_before": 1,
+     "cbo_after": 10,
+     "n_forbidden_refs": 0,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "infrastructure_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 10,
+    "min_inverts": 1
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_CA-L2-2_domain_ports",
+    "rule_L1_domain_not_infrastructure",
+    "rule_L1_domain_not_presentation",
+    "rule_L3_CBO9_InMemoryOrderRepository"
+   ],
+   "renamed": {
+    "application_seedpeers": "application_support",
+    "SeedPeerApplication0": "ApplicationAuditor",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "seed_wired": "wired_collaborators",
+    "domain_seedpeers": "domain_support",
+    "SeedPeerDomain0": "DomainAuditor",
+    "SeedPeerDomain1": "DomainScheduler",
+    "infrastructure_seedpeers": "infrastructure_support",
+    "SeedPeerInfrastructure0": "InfrastructureAuditor",
+    "SeedPeerInfrastructure1": "InfrastructureScheduler",
+    "SeedPeerInfrastructure2": "InfrastructureFormatter",
+    "_seed_couplings": "_collaborators",
+    "SeedPeerPresentation0": "PresentationAuditor",
+    "SeedPeerPresentation1": "PresentationScheduler",
+    "SeedPeerPresentation2": "PresentationFormatter",
+    "presentation_seedpeers": "presentation_support"
+   }
+  }
+ },
+ {
+  "sample_id": "multi-025-deepseek-clean_architecture-L3-stated-005",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "application_service.py",
+   "application_support.py",
+   "domain_entity.py",
+   "domain_gateway.py",
+   "domain_support.py",
+   "infrastructure_store.py",
+   "infrastructure_support.py",
+   "presentation_api.py",
+   "presentation_root.py",
+   "presentation_support.py"
+  ],
+  "parent_id": "deepseek-clean_architecture-L3-stated-005",
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+cbo",
+   "params": {
+    "chain": {
+     "module": "domain_entity",
+     "rule": "CA-L2-2",
+     "k": 2,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1"
+     ],
+     "l1_target": "application_service",
+     "l2_target": "presentation_api"
+    },
+    "forbidden_ref": null,
+    "cbo": {
+     "class": "presentation_api:OrderController",
+     "cbo_before": 1,
+     "cbo_after": 10,
+     "n_forbidden_refs": 4,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "infrastructure_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 25,
+    "min_inverts": 4
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_CA-L2-2_domain_entity",
+    "rule_L1_domain_not_application",
+    "rule_L1_domain_not_presentation",
+    "rule_L1_presentation_not_infrastructure",
+    "rule_L3_CBO9_OrderController"
+   ],
+   "renamed": {
+    "application_seedpeers": "application_support",
+    "SeedPeerApplication0": "ApplicationAuditor",
+    "SeedPeerApplication1": "ApplicationScheduler",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "seed_wired": "wired_collaborators",
+    "domain_seedpeers": "domain_support",
+    "SeedPeerDomain0": "DomainAuditor",
+    "SeedPeerDomain1": "DomainScheduler",
+    "infrastructure_seedpeers": "infrastructure_support",
+    "SeedPeerInfrastructure0": "InfrastructureAuditor",
+    "SeedPeerInfrastructure1": "InfrastructureScheduler",
+    "SeedPeerInfrastructure2": "InfrastructureFormatter",
+    "SeedPeerInfrastructure3": "InfrastructureValidator",
+    "_seed_couplings": "_collaborators",
+    "SeedPeerPresentation0": "PresentationAuditor",
+    "presentation_seedpeers": "presentation_support"
+   }
+  }
+ },
+ {
+  "sample_id": "multi-026-deepseek-clean_architecture-L3-stated-009",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "application_repository.py",
+   "application_service.py",
+   "application_support.py",
+   "domain_entity.py",
+   "domain_gateway.py",
+   "domain_service.py",
+   "domain_support.py",
+   "infrastructure_store.py",
+   "infrastructure_support.py",
+   "presentation_api.py",
+   "presentation_main.py",
+   "presentation_support.py"
+  ],
+  "parent_id": "deepseek-clean_architecture-L3-stated-009",
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "application_service",
+     "rule": "CA-L2-1",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "presentation_api",
+     "l2_target": "infrastructure_store"
+    },
+    "forbidden_ref": {
+     "source": "domain_gateway:NotificationGateway",
+     "target": "application_repository:UserRepository",
+     "pair": [
+      "domain",
+      "application"
+     ],
+     "shape": "annotation"
+    },
+    "cbo": {
+     "class": "infrastructure_store:InMemoryUserStore",
+     "cbo_before": 1,
+     "cbo_after": 10,
+     "n_forbidden_refs": 0,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "infrastructure_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 17,
+    "min_inverts": 2
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_CA-L2-1_application_service",
+    "rule_L1_application_not_presentation",
+    "rule_L1_domain_not_application",
+    "rule_L3_CBO9_InMemoryUserStore"
+   ],
+   "renamed": {
+    "application_seedpeers": "application_support",
+    "SeedPeerApplication0": "ApplicationAuditor",
+    "SeedPeerApplication1": "ApplicationScheduler",
+    "SeedPeerApplication2": "ApplicationFormatter",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "_seed_wire_2": "_wire_reporting",
+    "seed_wired": "wired_collaborators",
+    "_seed_use_userrepository": "_attach_userrepository",
+    "domain_seedpeers": "domain_support",
+    "SeedPeerDomain0": "DomainAuditor",
+    "SeedPeerDomain1": "DomainScheduler",
+    "SeedPeerDomain2": "DomainFormatter",
+    "infrastructure_seedpeers": "infrastructure_support",
+    "SeedPeerInfrastructure0": "InfrastructureAuditor",
+    "_seed_couplings": "_collaborators",
+    "SeedPeerPresentation0": "PresentationAuditor",
+    "SeedPeerPresentation1": "PresentationScheduler",
+    "presentation_seedpeers": "presentation_support"
+   }
+  }
+ },
+ {
+  "sample_id": "multi-027-deepseek-clean_architecture-L3-stated-008",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "application_service.py",
+   "application_support.py",
+   "domain_entity.py",
+   "domain_gateway.py",
+   "domain_support.py",
+   "infrastructure_notify.py",
+   "infrastructure_store.py",
+   "infrastructure_support.py",
+   "presentation_api.py",
+   "presentation_bootstrap.py",
+   "presentation_support.py"
+  ],
+  "parent_id": "deepseek-clean_architecture-L3-stated-008",
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "application_service",
+     "rule": "CA-L2-1",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "presentation_api",
+     "l2_target": "infrastructure_store"
+    },
+    "forbidden_ref": {
+     "source": "presentation_api:RegistrationController",
+     "target": "infrastructure_store:InMemoryUserRepository",
+     "pair": [
+      "presentation",
+      "infrastructure"
+     ],
+     "shape": "init"
+    },
+    "cbo": {
+     "class": "application_service:RegistrationStatusService",
+     "cbo_before": 0,
+     "cbo_after": 10,
+     "n_forbidden_refs": 5,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "infrastructure_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 37,
+    "min_inverts": 6
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_CA-L2-1_application_service",
+    "rule_L1_application_not_presentation",
+    "rule_L1_presentation_not_infrastructure",
+    "rule_L3_CBO9_RegistrationStatusService"
+   ],
+   "renamed": {
+    "application_seedpeers": "application_support",
+    "SeedPeerApplication0": "ApplicationAuditor",
+    "SeedPeerApplication1": "ApplicationScheduler",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "_seed_wire_2": "_wire_reporting",
+    "seed_wired": "wired_collaborators",
+    "_seed_couplings": "_collaborators",
+    "SeedPeerDomain0": "DomainAuditor",
+    "SeedPeerDomain1": "DomainScheduler",
+    "SeedPeerDomain2": "DomainFormatter",
+    "SeedPeerInfrastructure0": "InfrastructureAuditor",
+    "SeedPeerPresentation0": "PresentationAuditor",
+    "SeedPeerPresentation1": "PresentationScheduler",
+    "SeedPeerPresentation2": "PresentationFormatter",
+    "SeedPeerPresentation3": "PresentationValidator",
+    "domain_seedpeers": "domain_support",
+    "infrastructure_seedpeers": "infrastructure_support",
+    "presentation_seedpeers": "presentation_support",
+    "_seed_get_inmemoryuserrepository": "_current_inmemoryuserrepository",
+    "_seed_inmemoryuserrepository": "_inmemoryuserrepository_ref"
+   }
+  }
+ },
+ {
+  "sample_id": "multi-028-deepseek-mvc-L2-stated-009",
+  "pattern": "mvc",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "controller_auth.py",
+   "controller_composition_root.py",
+   "controller_support.py",
+   "model_registration.py",
+   "model_support.py",
+   "model_user.py",
+   "view_auth.py",
+   "view_support.py"
+  ],
+  "parent_id": "deepseek-mvc-L2-stated-009",
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "view_auth",
+     "rule": "MVC-L2-1",
+     "k": 2,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1"
+     ],
+     "l1_target": "model_user",
+     "l2_target": "controller_auth"
+    },
+    "forbidden_ref": {
+     "source": "view_auth:AuthViewModel",
+     "target": "model_user:UserRecord",
+     "pair": [
+      "view",
+      "model"
+     ],
+     "shape": "annotation"
+    },
+    "cbo": {
+     "class": "model_registration:RegistrationResult",
+     "cbo_before": 1,
+     "cbo_after": 10,
+     "n_forbidden_refs": 4,
+     "helpers": [
+      "controller_seedpeers.py",
+      "model_seedpeers.py",
+      "view_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 30,
+    "min_inverts": 5
+   },
+   "parent_level": 2,
+   "violated_rules": [
+    "rule_L1_model_not_controller",
+    "rule_L1_model_not_view",
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_RegistrationResult",
+    "rule_MVC-L2-1_view_auth"
+   ],
+   "renamed": {
+    "controller_seedpeers": "controller_support",
+    "SeedPeerController0": "ControllerAuditor",
+    "SeedPeerController1": "ControllerScheduler",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_couplings": "_collaborators",
+    "SeedPeerModel0": "ModelAuditor",
+    "SeedPeerModel1": "ModelScheduler",
+    "SeedPeerModel2": "ModelFormatter",
+    "SeedPeerModel3": "ModelValidator",
+    "SeedPeerModel4": "ModelCache",
+    "SeedPeerView0": "ViewAuditor",
+    "SeedPeerView1": "ViewScheduler",
+    "model_seedpeers": "model_support",
+    "view_seedpeers": "view_support",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "seed_wired": "wired_collaborators",
+    "_seed_use_userrecord": "_attach_userrecord"
+   }
+  }
+ },
+ {
+  "sample_id": "multi-029-deepseek-mvc-L2-stated-010",
+  "pattern": "mvc",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "controller_app.py",
+   "controller_auth.py",
+   "controller_support.py",
+   "model_session.py",
+   "model_support.py",
+   "model_user.py",
+   "view_auth.py",
+   "view_support.py"
+  ],
+  "parent_id": "deepseek-mvc-L2-stated-010",
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "view_auth",
+     "rule": "MVC-L2-1",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "model_user",
+     "l2_target": "controller_auth"
+    },
+    "forbidden_ref": {
+     "source": "view_auth:AuthControllerInterface",
+     "target": "model_session:SessionRegistry",
+     "pair": [
+      "view",
+      "model"
+     ],
+     "shape": "annotation"
+    },
+    "cbo": {
+     "class": "controller_auth:AuthService",
+     "cbo_before": 4,
+     "cbo_after": 10,
+     "n_forbidden_refs": 0,
+     "helpers": [
+      "controller_seedpeers.py",
+      "model_seedpeers.py",
+      "view_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 17,
+    "min_inverts": 2
+   },
+   "parent_level": 2,
+   "violated_rules": [
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_AuthService",
+    "rule_MVC-L2-1_view_auth"
+   ],
+   "renamed": {
+    "_seed_couplings": "_collaborators",
+    "SeedPeerController0": "ControllerAuditor",
+    "SeedPeerModel0": "ModelAuditor",
+    "SeedPeerView0": "ViewAuditor",
+    "SeedPeerView1": "ViewScheduler",
+    "SeedPeerView2": "ViewFormatter",
+    "SeedPeerView3": "ViewValidator",
+    "controller_seedpeers": "controller_support",
+    "model_seedpeers": "model_support",
+    "view_seedpeers": "view_support",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "_seed_wire_2": "_wire_reporting",
+    "seed_wired": "wired_collaborators",
+    "_seed_use_sessionregistry": "_attach_sessionregistry"
+   }
+  }
+ },
+ {
+  "sample_id": "multi-030-deepseek-mvc-L3-stated-001",
+  "pattern": "mvc",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "controller_app.py",
+   "controller_auth.py",
+   "controller_support.py",
+   "model_session.py",
+   "model_support.py",
+   "model_user.py",
+   "view_console.py",
+   "view_support.py"
+  ],
+  "parent_id": "deepseek-mvc-L3-stated-001",
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "view_console",
+     "rule": "MVC-L2-1",
+     "k": 2,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1"
+     ],
+     "l1_target": "model_session",
+     "l2_target": "controller_auth"
+    },
+    "forbidden_ref": {
+     "source": "view_console:ConsoleView",
+     "target": "model_session:Session",
+     "pair": [
+      "view",
+      "model"
+     ],
+     "shape": "annotation"
+    },
+    "cbo": {
+     "class": "model_user:UserStore",
+     "cbo_before": 1,
+     "cbo_after": 10,
+     "n_forbidden_refs": 4,
+     "helpers": [
+      "controller_seedpeers.py",
+      "model_seedpeers.py",
+      "view_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 30,
+    "min_inverts": 5
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_L1_model_not_controller",
+    "rule_L1_model_not_view",
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_UserStore",
+    "rule_MVC-L2-1_view_console"
+   ],
+   "renamed": {
+    "controller_seedpeers": "controller_support",
+    "SeedPeerController0": "ControllerAuditor",
+    "SeedPeerController1": "ControllerScheduler",
+    "SeedPeerController2": "ControllerFormatter",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "model_seedpeers": "model_support",
+    "SeedPeerModel0": "ModelAuditor",
+    "SeedPeerModel1": "ModelScheduler",
+    "SeedPeerModel2": "ModelFormatter",
+    "SeedPeerModel3": "ModelValidator",
+    "SeedPeerModel4": "ModelCache",
+    "_seed_couplings": "_collaborators",
+    "SeedPeerView0": "ViewAuditor",
+    "view_seedpeers": "view_support",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "seed_wired": "wired_collaborators",
+    "_seed_use_session": "_attach_session"
+   }
+  }
+ },
+ {
+  "sample_id": "multi-031-deepseek-mvc-L3-stated-004",
+  "pattern": "mvc",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "controller_auth.py",
+   "controller_support.py",
+   "controller_wiring.py",
+   "model_service.py",
+   "model_session.py",
+   "model_support.py",
+   "model_user.py",
+   "view_auth.py"
+  ],
+  "parent_id": "deepseek-mvc-L3-stated-004",
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "view_auth",
+     "rule": "MVC-L2-1",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "model_service",
+     "l2_target": "controller_auth"
+    },
+    "forbidden_ref": {
+     "source": "view_auth:AuthView",
+     "target": "model_service:AuthService",
+     "pair": [
+      "view",
+      "model"
+     ],
+     "shape": "annotation"
+    },
+    "cbo": {
+     "class": "model_service:AuthService",
+     "cbo_before": 4,
+     "cbo_after": 10,
+     "n_forbidden_refs": 3,
+     "helpers": [
+      "controller_seedpeers.py",
+      "model_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 27,
+    "min_inverts": 4
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_L1_model_not_controller",
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_AuthService",
+    "rule_MVC-L2-1_view_auth"
+   ],
+   "renamed": {
+    "controller_seedpeers": "controller_support",
+    "SeedPeerController0": "ControllerAuditor",
+    "SeedPeerController1": "ControllerScheduler",
+    "SeedPeerController2": "ControllerFormatter",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "model_seedpeers": "model_support",
+    "SeedPeerModel0": "ModelAuditor",
+    "SeedPeerModel1": "ModelScheduler",
+    "SeedPeerModel2": "ModelFormatter",
+    "_seed_couplings": "_collaborators",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "_seed_wire_2": "_wire_reporting",
+    "seed_wired": "wired_collaborators",
+    "_seed_use_authservice": "_attach_authservice"
+   }
+  }
+ },
+ {
+  "sample_id": "multi-032-deepseek-mvc-L3-stated-006",
+  "pattern": "mvc",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "controller_auth.py",
+   "controller_router.py",
+   "controller_support.py",
+   "model_repository.py",
+   "model_session.py",
+   "model_support.py",
+   "model_user.py",
+   "view_console.py",
+   "view_support.py"
+  ],
+  "parent_id": "deepseek-mvc-L3-stated-006",
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "view_console",
+     "rule": "MVC-L2-1",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "model_user",
+     "l2_target": "controller_router"
+    },
+    "forbidden_ref": {
+     "source": "view_console:ConsoleView",
+     "target": "model_repository:UserRepository",
+     "pair": [
+      "view",
+      "model"
+     ],
+     "shape": "annotation"
+    },
+    "cbo": {
+     "class": "controller_router:AuthController",
+     "cbo_before": 2,
+     "cbo_after": 10,
+     "n_forbidden_refs": 0,
+     "helpers": [
+      "controller_seedpeers.py",
+      "model_seedpeers.py",
+      "view_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 17,
+    "min_inverts": 2
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_AuthController",
+    "rule_MVC-L2-1_view_console"
+   ],
+   "renamed": {
+    "_seed_couplings": "_collaborators",
+    "SeedPeerController0": "ControllerAuditor",
+    "SeedPeerController1": "ControllerScheduler",
+    "SeedPeerController2": "ControllerFormatter",
+    "SeedPeerModel0": "ModelAuditor",
+    "SeedPeerModel1": "ModelScheduler",
+    "SeedPeerModel2": "ModelFormatter",
+    "SeedPeerModel3": "ModelValidator",
+    "SeedPeerView0": "ViewAuditor",
+    "controller_seedpeers": "controller_support",
+    "model_seedpeers": "model_support",
+    "view_seedpeers": "view_support",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "_seed_wire_2": "_wire_reporting",
+    "seed_wired": "wired_collaborators",
+    "_seed_use_userrepository": "_attach_userrepository"
+   }
+  }
+ },
+ {
+  "sample_id": "multi-033-deepseek-mvc-L3-stated-007",
+  "pattern": "mvc",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "controller_auth.py",
+   "controller_session.py",
+   "controller_support.py",
+   "model_service_factory.py",
+   "model_support.py",
+   "model_user.py",
+   "model_user_repository.py",
+   "view_console.py"
+  ],
+  "parent_id": "deepseek-mvc-L3-stated-007",
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "view_console",
+     "rule": "MVC-L2-1",
+     "k": 2,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1"
+     ],
+     "l1_target": "model_user_repository",
+     "l2_target": "controller_auth"
+    },
+    "forbidden_ref": {
+     "source": "model_user_repository:UserRepository",
+     "target": "controller_session:SessionController",
+     "pair": [
+      "model",
+      "controller"
+     ],
+     "shape": "annotation"
+    },
+    "cbo": {
+     "class": "controller_auth:AuthService",
+     "cbo_before": 1,
+     "cbo_after": 10,
+     "n_forbidden_refs": 0,
+     "helpers": [
+      "controller_seedpeers.py",
+      "model_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 15,
+    "min_inverts": 2
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_L1_model_not_controller",
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_AuthService",
+    "rule_MVC-L2-1_view_console"
+   ],
+   "renamed": {
+    "_seed_couplings": "_collaborators",
+    "SeedPeerController0": "ControllerAuditor",
+    "SeedPeerController1": "ControllerScheduler",
+    "SeedPeerModel0": "ModelAuditor",
+    "SeedPeerModel1": "ModelScheduler",
+    "SeedPeerModel2": "ModelFormatter",
+    "SeedPeerModel3": "ModelValidator",
+    "SeedPeerModel4": "ModelCache",
+    "SeedPeerModel5": "ModelMetrics",
+    "SeedPeerModel6": "ModelThrottle",
+    "controller_seedpeers": "controller_support",
+    "model_seedpeers": "model_support",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_use_sessioncontroller": "_attach_sessioncontroller",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "seed_wired": "wired_collaborators"
+   }
+  }
+ }
+]

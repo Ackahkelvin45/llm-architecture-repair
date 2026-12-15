@@ -1,0 +1,3225 @@
+[
+ {
+  "sample_id": "claude-clean_architecture-L1-omitted-000",
+  "pattern": "clean_architecture",
+  "level": 1,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 3,
+   "moves": 1,
+   "inverts": 0,
+   "new_modules": [
+    "presentation_main"
+   ],
+   "core": [],
+   "solve_s": 0.022979082990786992,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 3,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_presentation_not_infrastructure"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 3,
+   "best_valid": true,
+   "worst": 3,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "claude-clean_architecture-L1-omitted-001",
+  "pattern": "clean_architecture",
+  "level": 1,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.004827083001146093,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_presentation_not_infrastructure"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "claude-clean_architecture-L1-omitted-002",
+  "pattern": "clean_architecture",
+  "level": 1,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 3,
+   "moves": 1,
+   "inverts": 0,
+   "new_modules": [
+    "presentation_main"
+   ],
+   "core": [],
+   "solve_s": 0.002190208004321903,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 3,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_presentation_not_infrastructure"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 3,
+   "best_valid": true,
+   "worst": 3,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "claude-clean_architecture-L1-omitted-003",
+  "pattern": "clean_architecture",
+  "level": 1,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 3,
+   "moves": 1,
+   "inverts": 0,
+   "new_modules": [
+    "presentation_main"
+   ],
+   "core": [],
+   "solve_s": 0.012099832994863391,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 3,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_presentation_not_infrastructure"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 3,
+   "best_valid": true,
+   "worst": 3,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "claude-clean_architecture-L1-omitted-004",
+  "pattern": "clean_architecture",
+  "level": 1,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 3,
+   "moves": 1,
+   "inverts": 0,
+   "new_modules": [
+    "presentation_main"
+   ],
+   "core": [],
+   "solve_s": 0.012090666001313366,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 3,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_presentation_not_infrastructure"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 3,
+   "best_valid": true,
+   "worst": 3,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "claude-clean_architecture-L2-omitted-000",
+  "pattern": "clean_architecture",
+  "level": 2,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 3,
+   "moves": 1,
+   "inverts": 0,
+   "new_modules": [
+    "presentation_main"
+   ],
+   "core": [],
+   "solve_s": 0.00155312501010485,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 3,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_presentation_not_infrastructure"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 3,
+   "best_valid": true,
+   "worst": 3,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "claude-clean_architecture-L2-omitted-001",
+  "pattern": "clean_architecture",
+  "level": 2,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 3,
+   "moves": 1,
+   "inverts": 0,
+   "new_modules": [
+    "presentation_main"
+   ],
+   "core": [],
+   "solve_s": 0.0025811670057009906,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 3,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_presentation_not_infrastructure"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 3,
+   "best_valid": true,
+   "worst": 3,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "claude-clean_architecture-L2-omitted-002",
+  "pattern": "clean_architecture",
+  "level": 2,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 3,
+   "moves": 1,
+   "inverts": 0,
+   "new_modules": [
+    "presentation_main"
+   ],
+   "core": [],
+   "solve_s": 0.0020469589944696054,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 3,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_presentation_not_infrastructure"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 3,
+   "best_valid": true,
+   "worst": 3,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "claude-clean_architecture-L2-omitted-003",
+  "pattern": "clean_architecture",
+  "level": 2,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 3,
+   "moves": 1,
+   "inverts": 0,
+   "new_modules": [
+    "presentation_main"
+   ],
+   "core": [],
+   "solve_s": 0.004358416001196019,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 3,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_presentation_not_infrastructure"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 3,
+   "best_valid": true,
+   "worst": 3,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "claude-clean_architecture-L2-omitted-004",
+  "pattern": "clean_architecture",
+  "level": 2,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 10,
+   "moves": 0,
+   "inverts": 2,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.004437375013367273,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 2,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 10,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_presentation_not_infrastructure"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 10,
+   "best_valid": true,
+   "worst": 10,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "claude-clean_architecture-L3-omitted-000",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 3,
+   "moves": 1,
+   "inverts": 0,
+   "new_modules": [
+    "presentation_main"
+   ],
+   "core": [],
+   "solve_s": 0.0029851669969502836,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 3,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_presentation_not_infrastructure"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 3,
+   "best_valid": true,
+   "worst": 3,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "claude-clean_architecture-L3-omitted-001",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 3,
+   "moves": 1,
+   "inverts": 0,
+   "new_modules": [
+    "presentation_main"
+   ],
+   "core": [],
+   "solve_s": 0.01502970900037326,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 3,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_presentation_not_infrastructure"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 3,
+   "best_valid": true,
+   "worst": 3,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "claude-clean_architecture-L3-omitted-002",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 3,
+   "moves": 1,
+   "inverts": 0,
+   "new_modules": [
+    "presentation_main"
+   ],
+   "core": [],
+   "solve_s": 0.0030278339982032776,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 3,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_presentation_not_infrastructure"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 3,
+   "best_valid": true,
+   "worst": 3,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "claude-clean_architecture-L3-omitted-003",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 3,
+   "moves": 1,
+   "inverts": 0,
+   "new_modules": [
+    "presentation_main"
+   ],
+   "core": [],
+   "solve_s": 0.0020366250100778416,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 3,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_presentation_not_infrastructure"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 3,
+   "best_valid": true,
+   "worst": 3,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "claude-clean_architecture-L3-omitted-004",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 3,
+   "moves": 1,
+   "inverts": 0,
+   "new_modules": [
+    "presentation_main"
+   ],
+   "core": [],
+   "solve_s": 0.003174708006554283,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 3,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_presentation_not_infrastructure"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 3,
+   "best_valid": true,
+   "worst": 3,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "claude-hexagonal-L1-omitted-000",
+  "pattern": "hexagonal",
+  "level": 1,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 15,
+   "moves": 0,
+   "inverts": 3,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.00265650000073947,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 3,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 15,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_ports_not_core"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 15,
+   "best_valid": true,
+   "worst": 15,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "claude-hexagonal-L1-omitted-001",
+  "pattern": "hexagonal",
+  "level": 1,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 10,
+   "moves": 0,
+   "inverts": 2,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.007295749994227663,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 2,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 10,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_ports_not_core"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 10,
+   "best_valid": true,
+   "worst": 10,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "claude-hexagonal-L1-omitted-002",
+  "pattern": "hexagonal",
+  "level": 1,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 15,
+   "moves": 0,
+   "inverts": 3,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.0021370419999584556,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 3,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 15,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_ports_not_core"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 15,
+   "best_valid": true,
+   "worst": 15,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "claude-hexagonal-L1-omitted-004",
+  "pattern": "hexagonal",
+  "level": 1,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 15,
+   "moves": 0,
+   "inverts": 3,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.0019743330049095675,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 3,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 15,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_ports_not_core"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 15,
+   "best_valid": true,
+   "worst": 15,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "claude-hexagonal-L2-omitted-000",
+  "pattern": "hexagonal",
+  "level": 2,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 10,
+   "moves": 0,
+   "inverts": 2,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.0032027910056058317,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 2,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 10,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_ports_not_core"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 10,
+   "best_valid": true,
+   "worst": 10,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "claude-hexagonal-L2-omitted-001",
+  "pattern": "hexagonal",
+  "level": 2,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 10,
+   "moves": 0,
+   "inverts": 2,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.0056170419993577525,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 2,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 10,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_ports_not_core"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 10,
+   "best_valid": true,
+   "worst": 10,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "claude-hexagonal-L2-omitted-002",
+  "pattern": "hexagonal",
+  "level": 2,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 10,
+   "moves": 0,
+   "inverts": 2,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.012050500008626841,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 2,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 10,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_ports_not_core"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 10,
+   "best_valid": true,
+   "worst": 10,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "claude-hexagonal-L2-omitted-003",
+  "pattern": "hexagonal",
+  "level": 2,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 15,
+   "moves": 0,
+   "inverts": 3,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.003856166993500665,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 3,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 15,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_ports_not_core"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 15,
+   "best_valid": true,
+   "worst": 15,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "claude-hexagonal-L2-omitted-004",
+  "pattern": "hexagonal",
+  "level": 2,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.014693416000227444,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_ports_not_core"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "claude-hexagonal-L3-omitted-000",
+  "pattern": "hexagonal",
+  "level": 3,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 10,
+   "moves": 0,
+   "inverts": 2,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.013692166990949772,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 2,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 10,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_ports_not_core"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 10,
+   "best_valid": true,
+   "worst": 10,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "claude-hexagonal-L3-omitted-001",
+  "pattern": "hexagonal",
+  "level": 3,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.0017979169933823869,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_ports_not_core"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "claude-hexagonal-L3-omitted-002",
+  "pattern": "hexagonal",
+  "level": 3,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 10,
+   "moves": 0,
+   "inverts": 2,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.0015343749983003363,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 2,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 10,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_ports_not_core"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 10,
+   "best_valid": true,
+   "worst": 10,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "claude-hexagonal-L3-omitted-003",
+  "pattern": "hexagonal",
+  "level": 3,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.0016254579968517646,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_ports_not_core"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "claude-hexagonal-L3-omitted-004",
+  "pattern": "hexagonal",
+  "level": 3,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 10,
+   "moves": 0,
+   "inverts": 2,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.007353458990110084,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 2,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 10,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_ports_not_core"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 10,
+   "best_valid": true,
+   "worst": 10,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "claude-mvc-L2-stated-003",
+  "pattern": "mvc",
+  "level": 2,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.001424041998689063,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_MVC-L2-1_view_session"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "claude-mvc-L2-stated-005",
+  "pattern": "mvc",
+  "level": 2,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.0015446250035893172,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": null,
+   "reason": "no entry point"
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_MVC-L2-1_view_session"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "claude-mvc-L3-omitted-003",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.0014995829988038167,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_view_not_model"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "deepseek-clean_architecture-L1-omitted-001",
+  "pattern": "clean_architecture",
+  "level": 1,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 10,
+   "moves": 0,
+   "inverts": 2,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.0017017500067595392,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 2,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 10,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_presentation_not_infrastructure"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 10,
+   "best_valid": true,
+   "worst": 10,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "deepseek-clean_architecture-L1-omitted-003",
+  "pattern": "clean_architecture",
+  "level": 1,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 3,
+   "moves": 1,
+   "inverts": 0,
+   "new_modules": [
+    "presentation_main"
+   ],
+   "core": [],
+   "solve_s": 0.0018560419994173571,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 3,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_presentation_not_infrastructure"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 3,
+   "best_valid": true,
+   "worst": 3,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "deepseek-clean_architecture-L2-omitted-000",
+  "pattern": "clean_architecture",
+  "level": 2,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 3,
+   "moves": 1,
+   "inverts": 0,
+   "new_modules": [
+    "presentation_main"
+   ],
+   "core": [],
+   "solve_s": 0.0017460419912822545,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 3,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_presentation_not_infrastructure"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 3,
+   "best_valid": true,
+   "worst": 3,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "deepseek-clean_architecture-L2-omitted-004",
+  "pattern": "clean_architecture",
+  "level": 2,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 2,
+   "moves": 1,
+   "inverts": 0,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.001645125012146309,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 2,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_presentation_not_infrastructure"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 2,
+   "best_valid": true,
+   "worst": 2,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "deepseek-clean_architecture-L2-omitted-006",
+  "pattern": "clean_architecture",
+  "level": 2,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.0016307500045513734,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_presentation_not_infrastructure"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "deepseek-hexagonal-L1-omitted-007",
+  "pattern": "hexagonal",
+  "level": 1,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.0014953750069253147,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_ports_not_core"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "deepseek-hexagonal-L1-omitted-011",
+  "pattern": "hexagonal",
+  "level": 1,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.0016877080051926896,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_ports_not_core"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "deepseek-hexagonal-L2-omitted-000",
+  "pattern": "hexagonal",
+  "level": 2,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 15,
+   "moves": 0,
+   "inverts": 3,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.003501290993881412,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 3,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": null,
+   "reason": "flaky original"
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 15,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_ports_not_core"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 15,
+   "best_valid": true,
+   "worst": 15,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "deepseek-hexagonal-L2-omitted-001",
+  "pattern": "hexagonal",
+  "level": 2,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 10,
+   "moves": 0,
+   "inverts": 2,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.0029014580068178475,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 2,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 10,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_ports_not_core"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 10,
+   "best_valid": true,
+   "worst": 10,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "deepseek-hexagonal-L2-omitted-003",
+  "pattern": "hexagonal",
+  "level": 2,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 20,
+   "moves": 0,
+   "inverts": 4,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.004424124999786727,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 4,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 20,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_ports_not_core"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 20,
+   "best_valid": true,
+   "worst": 20,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "deepseek-hexagonal-L2-omitted-005",
+  "pattern": "hexagonal",
+  "level": 2,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 10,
+   "moves": 0,
+   "inverts": 2,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.0018926669872598723,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 2,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 10,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_ports_not_core"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 10,
+   "best_valid": true,
+   "worst": 10,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "deepseek-hexagonal-L2-stated-003",
+  "pattern": "hexagonal",
+  "level": 2,
+  "seed": null,
+  "plan": {
+   "status": "unsat",
+   "cost": null,
+   "moves": 0,
+   "inverts": 0,
+   "new_modules": [],
+   "core": [
+    "legality",
+    "rule_L1_ports_not_adapters"
+   ],
+   "solve_s": 0.0011811660078819841,
+   "verify": [
+    false,
+    false
+   ]
+  },
+  "greedy": {
+   "iterations": 0,
+   "cost": 0,
+   "new_violations": [],
+   "valid": false,
+   "stopped": "rule_L1_ports_not_adapters: unsat",
+   "order": [
+    "rule_L1_ports_not_adapters"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 0,
+   "best_valid": false,
+   "worst": 0,
+   "worst_valid": false
+  }
+ },
+ {
+  "sample_id": "deepseek-hexagonal-L3-omitted-009",
+  "pattern": "hexagonal",
+  "level": 3,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.0026376660098321736,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": false
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_ports_not_core"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "deepseek-hexagonal-L3-omitted-014",
+  "pattern": "hexagonal",
+  "level": 3,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.00402345800830517,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_ports_not_core"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "deepseek-hexagonal-L3-stated-002",
+  "pattern": "hexagonal",
+  "level": 3,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.00208041699079331,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_HX-L2-1_adapters_http"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "deepseek-hexagonal-L3-stated-003",
+  "pattern": "hexagonal",
+  "level": 3,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.0023308749950956553,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_ports_not_core"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "deepseek-hexagonal-L3-stated-006",
+  "pattern": "hexagonal",
+  "level": 3,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 15,
+   "moves": 0,
+   "inverts": 3,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.007976291002705693,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 3,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 15,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_ports_not_core"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 15,
+   "best_valid": true,
+   "worst": 15,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "deepseek-mvc-L1-omitted-011",
+  "pattern": "mvc",
+  "level": 1,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.002930375005234964,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_view_not_model"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "deepseek-mvc-L2-omitted-000",
+  "pattern": "mvc",
+  "level": 2,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 8,
+   "moves": 1,
+   "inverts": 1,
+   "new_modules": [
+    "model_main"
+   ],
+   "core": [],
+   "solve_s": 0.01446383299480658,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 2,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": null,
+   "reason": "flaky original"
+  },
+  "greedy": {
+   "iterations": 2,
+   "cost": 8,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_model_not_controller",
+    "rule_L1_view_not_model"
+   ]
+  },
+  "greedy_orders": {
+   "n": 2,
+   "best": 8,
+   "best_valid": true,
+   "worst": 8,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "deepseek-mvc-L2-omitted-009",
+  "pattern": "mvc",
+  "level": 2,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 10,
+   "moves": 0,
+   "inverts": 2,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.0028102500073146075,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 2,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 2,
+   "cost": 10,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_model_not_controller",
+    "rule_L1_view_not_model"
+   ]
+  },
+  "greedy_orders": {
+   "n": 2,
+   "best": 10,
+   "best_valid": true,
+   "worst": 10,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "deepseek-mvc-L2-stated-001",
+  "pattern": "mvc",
+  "level": 2,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 3,
+   "moves": 1,
+   "inverts": 0,
+   "new_modules": [
+    "model_main"
+   ],
+   "core": [],
+   "solve_s": 0.004231041995808482,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": null,
+   "reason": "flaky original"
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 3,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_model_not_controller",
+    "rule_L1_model_not_view"
+   ]
+  },
+  "greedy_orders": {
+   "n": 2,
+   "best": 3,
+   "best_valid": true,
+   "worst": 3,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "deepseek-mvc-L2-stated-012",
+  "pattern": "mvc",
+  "level": 2,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 2,
+   "inverts": 0,
+   "new_modules": [
+    "view_main"
+   ],
+   "core": [],
+   "solve_s": 0.004718416996183805,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 2,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_view_not_model"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "deepseek-mvc-L3-omitted-005",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.0018720829975791276,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 0,
+   "failed": [
+    [
+     "INVERT view_order_api:OrderApiView->model_order:DomainError",
+     "construction outside __init__ assignment or non-annotation use"
+    ]
+   ],
+   "fidelity": false,
+   "valid": false,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": null
+  },
+  "oracle": {
+   "same": null,
+   "reason": "not fully executed"
+  },
+  "greedy": {
+   "iterations": 0,
+   "cost": 0,
+   "new_violations": [],
+   "valid": false,
+   "stopped": "rule_L1_view_not_model: execution failed (construction outside __init__ assignment or non-annotation use)",
+   "order": [
+    "rule_L1_view_not_model"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 0,
+   "best_valid": false,
+   "worst": 0,
+   "worst_valid": false
+  }
+ },
+ {
+  "sample_id": "deepseek-mvc-L3-stated-003",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.001483457992435433,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_MVC-L2-1_view_auth_view"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "deepseek-hexagonal-L3-omitted-020",
+  "pattern": "hexagonal",
+  "level": 3,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 10,
+   "moves": 0,
+   "inverts": 2,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.0017526250012451783,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 2,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 10,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_ports_not_core"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 10,
+   "best_valid": true,
+   "worst": 10,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "deepseek-hexagonal-L3-omitted-024",
+  "pattern": "hexagonal",
+  "level": 3,
+  "seed": null,
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.0014866249985061586,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_ports_not_core"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ }
+]

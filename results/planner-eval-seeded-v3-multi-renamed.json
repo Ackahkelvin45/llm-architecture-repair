@@ -1,0 +1,4393 @@
+[
+ {
+  "sample_id": "multi-000-claude-clean_architecture-L2-stated-000",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "application_service",
+     "rule": "CA-L2-1",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "presentation_api",
+     "l2_target": "infrastructure_repository_gateway"
+    },
+    "forbidden_ref": {
+     "source": "presentation_api:RegistrationController",
+     "target": "infrastructure_repository_gateway:EmailNotificationGateway",
+     "pair": [
+      "presentation",
+      "infrastructure"
+     ],
+     "shape": "annotation"
+    },
+    "cbo": {
+     "class": "application_service:UserRegistrationService",
+     "cbo_before": 2,
+     "cbo_after": 10,
+     "n_forbidden_refs": 4,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "infrastructure_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 32,
+    "min_inverts": 5
+   },
+   "parent_level": 2,
+   "violated_rules": [
+    "rule_CA-L2-1_application_service",
+    "rule_L1_application_not_presentation",
+    "rule_L1_presentation_not_infrastructure",
+    "rule_L3_CBO9_UserRegistrationService"
+   ],
+   "renamed": {
+    "application_seedpeers": "application_support",
+    "SeedPeerApplication0": "ApplicationAuditor",
+    "SeedPeerApplication1": "ApplicationScheduler",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "_seed_wire_2": "_wire_reporting",
+    "seed_wired": "wired_collaborators",
+    "_seed_couplings": "_collaborators",
+    "SeedPeerDomain0": "DomainAuditor",
+    "SeedPeerDomain1": "DomainScheduler",
+    "SeedPeerInfrastructure0": "InfrastructureAuditor",
+    "SeedPeerInfrastructure1": "InfrastructureScheduler",
+    "SeedPeerPresentation0": "PresentationAuditor",
+    "SeedPeerPresentation1": "PresentationScheduler",
+    "domain_seedpeers": "domain_support",
+    "infrastructure_seedpeers": "infrastructure_support",
+    "presentation_seedpeers": "presentation_support",
+    "_seed_use_emailnotificationgateway": "_attach_emailnotificationgateway"
+   }
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 32,
+   "moves": 3,
+   "inverts": 5,
+   "new_modules": [
+    "application_main"
+   ],
+   "core": [],
+   "solve_s": 0.023287749965675175,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 8,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 4,
+   "cost": 44,
+   "new_violations": [
+    "rule_CA-L2-1_application_support"
+   ],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_CA-L2-1_application_service",
+    "rule_L1_application_not_presentation",
+    "rule_L1_presentation_not_infrastructure",
+    "rule_L3_CBO9_UserRegistrationService"
+   ]
+  },
+  "greedy_orders": {
+   "n": 24,
+   "n_tie_best": 8,
+   "best": 32,
+   "best_valid": true,
+   "worst": 49,
+   "worst_valid": false
+  }
+ },
+ {
+  "sample_id": "multi-001-claude-clean_architecture-L2-stated-001",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+cbo",
+   "params": {
+    "chain": {
+     "module": "domain_repository",
+     "rule": "CA-L2-2",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "infrastructure_persistence",
+     "l2_target": "presentation_api"
+    },
+    "forbidden_ref": null,
+    "cbo": {
+     "class": "application_service:UserRegistrationService",
+     "cbo_before": 2,
+     "cbo_after": 10,
+     "n_forbidden_refs": 4,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "infrastructure_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 27,
+    "min_inverts": 4
+   },
+   "parent_level": 2,
+   "violated_rules": [
+    "rule_CA-L2-1_application_service",
+    "rule_CA-L2-2_domain_repository",
+    "rule_L1_domain_not_infrastructure",
+    "rule_L1_domain_not_presentation",
+    "rule_L3_CBO9_UserRegistrationService"
+   ],
+   "renamed": {
+    "application_seedpeers": "application_support",
+    "SeedPeerApplication0": "ApplicationAuditor",
+    "SeedPeerApplication1": "ApplicationScheduler",
+    "SeedPeerApplication2": "ApplicationFormatter",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_couplings": "_collaborators",
+    "SeedPeerDomain0": "DomainAuditor",
+    "SeedPeerInfrastructure0": "InfrastructureAuditor",
+    "SeedPeerInfrastructure1": "InfrastructureScheduler",
+    "SeedPeerInfrastructure2": "InfrastructureFormatter",
+    "SeedPeerInfrastructure3": "InfrastructureValidator",
+    "domain_seedpeers": "domain_support",
+    "infrastructure_seedpeers": "infrastructure_support",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "_seed_wire_2": "_wire_reporting",
+    "seed_wired": "wired_collaborators"
+   }
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 27,
+   "moves": 3,
+   "inverts": 4,
+   "new_modules": [
+    "domain_main"
+   ],
+   "core": [],
+   "solve_s": 0.00561808398924768,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 7,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 3,
+   "cost": 29,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_CA-L2-1_application_service",
+    "rule_CA-L2-2_domain_repository",
+    "rule_L1_domain_not_infrastructure",
+    "rule_L1_domain_not_presentation",
+    "rule_L3_CBO9_UserRegistrationService"
+   ]
+  },
+  "greedy_orders": {
+   "n": 22,
+   "n_tie_best": 5,
+   "best": 27,
+   "best_valid": true,
+   "worst": 34,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "multi-002-claude-clean_architecture-L2-stated-002",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+cbo",
+   "params": {
+    "chain": {
+     "module": "application_service",
+     "rule": "CA-L2-1",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "presentation_api",
+     "l2_target": "infrastructure_store"
+    },
+    "forbidden_ref": null,
+    "cbo": {
+     "class": "presentation_api:RegistrationController",
+     "cbo_before": 2,
+     "cbo_after": 10,
+     "n_forbidden_refs": 4,
+     "helpers": [
+      "domain_seedpeers.py",
+      "infrastructure_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 27,
+    "min_inverts": 4
+   },
+   "parent_level": 2,
+   "violated_rules": [
+    "rule_CA-L2-1_application_service",
+    "rule_L1_application_not_presentation",
+    "rule_L1_presentation_not_infrastructure",
+    "rule_L3_CBO9_RegistrationController"
+   ],
+   "renamed": {
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "_seed_wire_2": "_wire_reporting",
+    "seed_wired": "wired_collaborators",
+    "domain_seedpeers": "domain_support",
+    "SeedPeerDomain0": "DomainAuditor",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "infrastructure_seedpeers": "infrastructure_support",
+    "SeedPeerInfrastructure0": "InfrastructureAuditor",
+    "SeedPeerInfrastructure1": "InfrastructureScheduler",
+    "SeedPeerInfrastructure2": "InfrastructureFormatter",
+    "SeedPeerInfrastructure3": "InfrastructureValidator",
+    "_seed_couplings": "_collaborators",
+    "SeedPeerPresentation0": "PresentationAuditor",
+    "SeedPeerPresentation1": "PresentationScheduler",
+    "SeedPeerPresentation2": "PresentationFormatter",
+    "presentation_seedpeers": "presentation_support"
+   }
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 27,
+   "moves": 3,
+   "inverts": 4,
+   "new_modules": [
+    "application_main"
+   ],
+   "core": [],
+   "solve_s": 0.00439000001642853,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 7,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 3,
+   "cost": 30,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_CA-L2-1_application_service",
+    "rule_L1_application_not_presentation",
+    "rule_L1_presentation_not_infrastructure",
+    "rule_L3_CBO9_RegistrationController"
+   ]
+  },
+  "greedy_orders": {
+   "n": 24,
+   "n_tie_best": 6,
+   "best": 27,
+   "best_valid": true,
+   "worst": 35,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "multi-003-claude-clean_architecture-L2-stated-003",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "application_service",
+     "rule": "CA-L2-1",
+     "k": 2,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1"
+     ],
+     "l1_target": "presentation_api",
+     "l2_target": "infrastructure_adapters"
+    },
+    "forbidden_ref": {
+     "source": "presentation_api:UserRegistrationController",
+     "target": "infrastructure_adapters:InMemoryUserRepository",
+     "pair": [
+      "presentation",
+      "infrastructure"
+     ],
+     "shape": "annotation"
+    },
+    "cbo": {
+     "class": "presentation_api:UserRegistrationController",
+     "cbo_before": 2,
+     "cbo_after": 10,
+     "n_forbidden_refs": 4,
+     "helpers": [
+      "application_seedpeers.py",
+      "infrastructure_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 30,
+    "min_inverts": 5
+   },
+   "parent_level": 2,
+   "violated_rules": [
+    "rule_CA-L2-1_application_service",
+    "rule_L1_application_not_presentation",
+    "rule_L1_presentation_not_infrastructure",
+    "rule_L3_CBO9_UserRegistrationController"
+   ],
+   "renamed": {
+    "application_seedpeers": "application_support",
+    "SeedPeerApplication0": "ApplicationAuditor",
+    "SeedPeerApplication1": "ApplicationScheduler",
+    "SeedPeerApplication2": "ApplicationFormatter",
+    "SeedPeerApplication3": "ApplicationValidator",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "seed_wired": "wired_collaborators",
+    "infrastructure_seedpeers": "infrastructure_support",
+    "SeedPeerInfrastructure0": "InfrastructureAuditor",
+    "SeedPeerInfrastructure1": "InfrastructureScheduler",
+    "SeedPeerInfrastructure2": "InfrastructureFormatter",
+    "SeedPeerInfrastructure3": "InfrastructureValidator",
+    "_seed_use_inmemoryuserrepository": "_attach_inmemoryuserrepository",
+    "_seed_couplings": "_collaborators"
+   }
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 30,
+   "moves": 2,
+   "inverts": 5,
+   "new_modules": [
+    "application_main"
+   ],
+   "core": [],
+   "solve_s": 0.003951125021558255,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 7,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 3,
+   "cost": 32,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_CA-L2-1_application_service",
+    "rule_L1_application_not_presentation",
+    "rule_L1_presentation_not_infrastructure",
+    "rule_L3_CBO9_UserRegistrationController"
+   ]
+  },
+  "greedy_orders": {
+   "n": 24,
+   "n_tie_best": 6,
+   "best": 30,
+   "best_valid": true,
+   "worst": 37,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "multi-004-claude-clean_architecture-L2-stated-004",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+cbo",
+   "params": {
+    "chain": {
+     "module": "domain_entity",
+     "rule": "CA-L2-2",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "application_factory",
+     "l2_target": "presentation_api"
+    },
+    "forbidden_ref": null,
+    "cbo": {
+     "class": "infrastructure_persistence:InMemoryUserRepository",
+     "cbo_before": 1,
+     "cbo_after": 10,
+     "n_forbidden_refs": 0,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "infrastructure_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 12,
+    "min_inverts": 1
+   },
+   "parent_level": 2,
+   "violated_rules": [
+    "rule_CA-L2-2_domain_entity",
+    "rule_L1_domain_not_application",
+    "rule_L1_domain_not_presentation",
+    "rule_L3_CBO9_InMemoryUserRepository"
+   ],
+   "renamed": {
+    "application_seedpeers": "application_support",
+    "SeedPeerApplication0": "ApplicationAuditor",
+    "SeedPeerApplication1": "ApplicationScheduler",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "_seed_wire_2": "_wire_reporting",
+    "seed_wired": "wired_collaborators",
+    "domain_seedpeers": "domain_support",
+    "SeedPeerDomain0": "DomainAuditor",
+    "_seed_couplings": "_collaborators",
+    "SeedPeerInfrastructure0": "InfrastructureAuditor",
+    "SeedPeerInfrastructure1": "InfrastructureScheduler",
+    "SeedPeerPresentation0": "PresentationAuditor",
+    "SeedPeerPresentation1": "PresentationScheduler",
+    "SeedPeerPresentation2": "PresentationFormatter",
+    "SeedPeerPresentation3": "PresentationValidator",
+    "infrastructure_seedpeers": "infrastructure_support",
+    "presentation_seedpeers": "presentation_support"
+   }
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 12,
+   "moves": 3,
+   "inverts": 1,
+   "new_modules": [
+    "domain_main"
+   ],
+   "core": [],
+   "solve_s": 0.004315749974921346,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 4,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 3,
+   "cost": 14,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_CA-L2-2_domain_entity",
+    "rule_L1_domain_not_application",
+    "rule_L1_domain_not_presentation",
+    "rule_L3_CBO9_InMemoryUserRepository"
+   ]
+  },
+  "greedy_orders": {
+   "n": 24,
+   "n_tie_best": 16,
+   "best": 12,
+   "best_valid": true,
+   "worst": 14,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "multi-005-claude-clean_architecture-L3-stated-000",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+cbo",
+   "params": {
+    "chain": {
+     "module": "domain_gateway",
+     "rule": "CA-L2-2",
+     "k": 2,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1"
+     ],
+     "l1_target": "infrastructure_repository",
+     "l2_target": "presentation_api"
+    },
+    "forbidden_ref": null,
+    "cbo": {
+     "class": "domain_entity:User",
+     "cbo_before": 1,
+     "cbo_after": 10,
+     "n_forbidden_refs": 4,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 25,
+    "min_inverts": 4
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_CA-L2-2_domain_gateway",
+    "rule_L1_domain_not_application",
+    "rule_L1_domain_not_infrastructure",
+    "rule_L1_domain_not_presentation",
+    "rule_L3_CBO9_User"
+   ],
+   "renamed": {
+    "application_seedpeers": "application_support",
+    "SeedPeerApplication0": "ApplicationAuditor",
+    "SeedPeerApplication1": "ApplicationScheduler",
+    "SeedPeerApplication2": "ApplicationFormatter",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_couplings": "_collaborators",
+    "SeedPeerDomain0": "DomainAuditor",
+    "SeedPeerDomain1": "DomainScheduler",
+    "SeedPeerDomain2": "DomainFormatter",
+    "SeedPeerDomain3": "DomainValidator",
+    "SeedPeerDomain4": "DomainCache",
+    "SeedPeerPresentation0": "PresentationAuditor",
+    "domain_seedpeers": "domain_support",
+    "presentation_seedpeers": "presentation_support",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "seed_wired": "wired_collaborators"
+   }
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 25,
+   "moves": 2,
+   "inverts": 4,
+   "new_modules": [
+    "domain_main"
+   ],
+   "core": [],
+   "solve_s": 0.00610387499909848,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 6,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": null,
+   "reason": "no entry point"
+  },
+  "greedy": {
+   "iterations": 4,
+   "cost": 27,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_CA-L2-2_domain_gateway",
+    "rule_L1_domain_not_application",
+    "rule_L1_domain_not_infrastructure",
+    "rule_L1_domain_not_presentation",
+    "rule_L3_CBO9_User"
+   ]
+  },
+  "greedy_orders": {
+   "n": 22,
+   "n_tie_best": 12,
+   "best": 25,
+   "best_valid": true,
+   "worst": 30,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "multi-006-claude-clean_architecture-L3-stated-001",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+cbo",
+   "params": {
+    "chain": {
+     "module": "domain_gateway",
+     "rule": "CA-L2-2",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "application_service",
+     "l2_target": "presentation_api"
+    },
+    "forbidden_ref": null,
+    "cbo": {
+     "class": "domain_gateway:NotificationGateway",
+     "cbo_before": 0,
+     "cbo_after": 10,
+     "n_forbidden_refs": 5,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 32,
+    "min_inverts": 5
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_CA-L2-2_domain_gateway",
+    "rule_L1_domain_not_application",
+    "rule_L1_domain_not_presentation",
+    "rule_L3_CBO9_NotificationGateway"
+   ],
+   "renamed": {
+    "application_seedpeers": "application_support",
+    "SeedPeerApplication0": "ApplicationAuditor",
+    "SeedPeerApplication1": "ApplicationScheduler",
+    "SeedPeerApplication2": "ApplicationFormatter",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "_seed_wire_2": "_wire_reporting",
+    "seed_wired": "wired_collaborators",
+    "_seed_couplings": "_collaborators",
+    "SeedPeerDomain0": "DomainAuditor",
+    "SeedPeerDomain1": "DomainScheduler",
+    "SeedPeerDomain2": "DomainFormatter",
+    "SeedPeerDomain3": "DomainValidator",
+    "SeedPeerDomain4": "DomainCache",
+    "SeedPeerPresentation0": "PresentationAuditor",
+    "SeedPeerPresentation1": "PresentationScheduler",
+    "domain_seedpeers": "domain_support",
+    "presentation_seedpeers": "presentation_support"
+   }
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 32,
+   "moves": 3,
+   "inverts": 5,
+   "new_modules": [
+    "domain_main"
+   ],
+   "core": [],
+   "solve_s": 0.004712875001132488,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 8,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 3,
+   "cost": 44,
+   "new_violations": [
+    "rule_CA-L2-2_domain_support"
+   ],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_CA-L2-2_domain_gateway",
+    "rule_L1_domain_not_application",
+    "rule_L1_domain_not_presentation",
+    "rule_L3_CBO9_NotificationGateway"
+   ]
+  },
+  "greedy_orders": {
+   "n": 24,
+   "n_tie_best": 16,
+   "best": 32,
+   "best_valid": true,
+   "worst": 44,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "multi-007-claude-clean_architecture-L3-stated-002",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "application_service",
+     "rule": "CA-L2-1",
+     "k": 2,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1"
+     ],
+     "l1_target": "presentation_api",
+     "l2_target": "infrastructure_adapters"
+    },
+    "forbidden_ref": {
+     "source": "presentation_api:RegistrationController",
+     "target": "infrastructure_adapters:InMemoryUserRepository",
+     "pair": [
+      "presentation",
+      "infrastructure"
+     ],
+     "shape": "init"
+    },
+    "cbo": {
+     "class": "application_service:UserRegistrationService",
+     "cbo_before": 2,
+     "cbo_after": 10,
+     "n_forbidden_refs": 4,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "infrastructure_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 29,
+    "min_inverts": 5
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_CA-L2-1_application_service",
+    "rule_L1_application_not_presentation",
+    "rule_L1_presentation_not_infrastructure",
+    "rule_L3_CBO9_UserRegistrationService"
+   ],
+   "renamed": {
+    "application_seedpeers": "application_support",
+    "SeedPeerApplication0": "ApplicationAuditor",
+    "SeedPeerApplication1": "ApplicationScheduler",
+    "SeedPeerApplication2": "ApplicationFormatter",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "seed_wired": "wired_collaborators",
+    "_seed_couplings": "_collaborators",
+    "SeedPeerDomain0": "DomainAuditor",
+    "SeedPeerInfrastructure0": "InfrastructureAuditor",
+    "SeedPeerPresentation0": "PresentationAuditor",
+    "SeedPeerPresentation1": "PresentationScheduler",
+    "SeedPeerPresentation2": "PresentationFormatter",
+    "domain_seedpeers": "domain_support",
+    "infrastructure_seedpeers": "infrastructure_support",
+    "presentation_seedpeers": "presentation_support",
+    "_seed_get_inmemoryuserrepository": "_current_inmemoryuserrepository",
+    "_seed_inmemoryuserrepository": "_inmemoryuserrepository_ref"
+   }
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 29,
+   "moves": 2,
+   "inverts": 5,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.004698875010944903,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 7,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 4,
+   "cost": 36,
+   "new_violations": [
+    "rule_CA-L2-1_application_support"
+   ],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_CA-L2-1_application_service",
+    "rule_L1_application_not_presentation",
+    "rule_L1_presentation_not_infrastructure",
+    "rule_L3_CBO9_UserRegistrationService"
+   ]
+  },
+  "greedy_orders": {
+   "n": 24,
+   "n_tie_best": 8,
+   "best": 29,
+   "best_valid": true,
+   "worst": 12,
+   "worst_valid": false
+  }
+ },
+ {
+  "sample_id": "multi-008-claude-clean_architecture-L3-stated-003",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "application_service",
+     "rule": "CA-L2-1",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "presentation_api",
+     "l2_target": "infrastructure_adapters"
+    },
+    "forbidden_ref": {
+     "source": "presentation_api:RegistrationController",
+     "target": "infrastructure_adapters:ConsoleEmailGateway",
+     "pair": [
+      "presentation",
+      "infrastructure"
+     ],
+     "shape": "annotation"
+    },
+    "cbo": {
+     "class": "infrastructure_adapters:ConsoleEmailGateway",
+     "cbo_before": 1,
+     "cbo_after": 10,
+     "n_forbidden_refs": 0,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "infrastructure_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 17,
+    "min_inverts": 2
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_CA-L2-1_application_service",
+    "rule_L1_application_not_presentation",
+    "rule_L1_presentation_not_infrastructure",
+    "rule_L3_CBO9_ConsoleEmailGateway"
+   ],
+   "renamed": {
+    "application_seedpeers": "application_support",
+    "SeedPeerApplication0": "ApplicationAuditor",
+    "SeedPeerApplication1": "ApplicationScheduler",
+    "SeedPeerApplication2": "ApplicationFormatter",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "_seed_wire_2": "_wire_reporting",
+    "seed_wired": "wired_collaborators",
+    "domain_seedpeers": "domain_support",
+    "SeedPeerDomain0": "DomainAuditor",
+    "SeedPeerDomain1": "DomainScheduler",
+    "SeedPeerDomain2": "DomainFormatter",
+    "_seed_couplings": "_collaborators",
+    "SeedPeerInfrastructure0": "InfrastructureAuditor",
+    "SeedPeerPresentation0": "PresentationAuditor",
+    "SeedPeerPresentation1": "PresentationScheduler",
+    "infrastructure_seedpeers": "infrastructure_support",
+    "presentation_seedpeers": "presentation_support",
+    "_seed_use_consoleemailgateway": "_attach_consoleemailgateway"
+   }
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 17,
+   "moves": 3,
+   "inverts": 2,
+   "new_modules": [
+    "application_main"
+   ],
+   "core": [],
+   "solve_s": 0.006800334027502686,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 5,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 4,
+   "cost": 19,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_CA-L2-1_application_service",
+    "rule_L1_application_not_presentation",
+    "rule_L1_presentation_not_infrastructure",
+    "rule_L3_CBO9_ConsoleEmailGateway"
+   ]
+  },
+  "greedy_orders": {
+   "n": 24,
+   "n_tie_best": 12,
+   "best": 17,
+   "best_valid": true,
+   "worst": 19,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "multi-009-claude-clean_architecture-L3-stated-004",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "application_service",
+     "rule": "CA-L2-1",
+     "k": 2,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1"
+     ],
+     "l1_target": "presentation_api",
+     "l2_target": "infrastructure_adapters"
+    },
+    "forbidden_ref": {
+     "source": "presentation_api:UserRegistrationController",
+     "target": "infrastructure_adapters:InMemoryUserRepository",
+     "pair": [
+      "presentation",
+      "infrastructure"
+     ],
+     "shape": "annotation"
+    },
+    "cbo": {
+     "class": "application_service:UserAlreadyExistsError",
+     "cbo_before": 0,
+     "cbo_after": 10,
+     "n_forbidden_refs": 5,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "infrastructure_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 35,
+    "min_inverts": 6
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_CA-L2-1_application_service",
+    "rule_L1_application_not_presentation",
+    "rule_L1_presentation_not_infrastructure",
+    "rule_L3_CBO9_UserAlreadyExistsError"
+   ],
+   "renamed": {
+    "application_seedpeers": "application_support",
+    "SeedPeerApplication0": "ApplicationAuditor",
+    "SeedPeerApplication1": "ApplicationScheduler",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "seed_wired": "wired_collaborators",
+    "_seed_couplings": "_collaborators",
+    "SeedPeerDomain0": "DomainAuditor",
+    "SeedPeerDomain1": "DomainScheduler",
+    "SeedPeerDomain2": "DomainFormatter",
+    "SeedPeerInfrastructure0": "InfrastructureAuditor",
+    "SeedPeerInfrastructure1": "InfrastructureScheduler",
+    "SeedPeerInfrastructure2": "InfrastructureFormatter",
+    "SeedPeerPresentation0": "PresentationAuditor",
+    "SeedPeerPresentation1": "PresentationScheduler",
+    "domain_seedpeers": "domain_support",
+    "infrastructure_seedpeers": "infrastructure_support",
+    "presentation_seedpeers": "presentation_support",
+    "_seed_use_inmemoryuserrepository": "_attach_inmemoryuserrepository"
+   }
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 22,
+   "moves": 3,
+   "inverts": 3,
+   "new_modules": [
+    "application_main"
+   ],
+   "core": [],
+   "solve_s": 0.005864250008016825,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 6,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": false
+   },
+   "imports": false
+  },
+  "oracle": {
+   "same": false
+  },
+  "greedy": {
+   "iterations": 3,
+   "cost": 22,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_CA-L2-1_application_service",
+    "rule_L1_application_not_presentation",
+    "rule_L1_presentation_not_infrastructure",
+    "rule_L3_CBO9_UserAlreadyExistsError"
+   ]
+  },
+  "greedy_orders": {
+   "n": 24,
+   "n_tie_best": 12,
+   "best": 22,
+   "best_valid": true,
+   "worst": 27,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "multi-010-claude-mvc-L2-stated-000",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "view_console",
+     "rule": "MVC-L2-1",
+     "k": 2,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1"
+     ],
+     "l1_target": "model_user",
+     "l2_target": "controller_service"
+    },
+    "forbidden_ref": {
+     "source": "view_console:AuthView",
+     "target": "model_session:SessionRepository",
+     "pair": [
+      "view",
+      "model"
+     ],
+     "shape": "init"
+    },
+    "cbo": {
+     "class": "controller_router:ApplicationRouter",
+     "cbo_before": 5,
+     "cbo_after": 10,
+     "n_forbidden_refs": 0,
+     "helpers": [
+      "controller_seedpeers.py",
+      "model_seedpeers.py",
+      "view_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 15,
+    "min_inverts": 2
+   },
+   "parent_level": 2,
+   "violated_rules": [
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_ApplicationRouter",
+    "rule_MVC-L2-1_view_console"
+   ],
+   "renamed": {
+    "_seed_couplings": "_collaborators",
+    "SeedPeerController0": "ControllerAuditor",
+    "SeedPeerModel0": "ModelAuditor",
+    "SeedPeerModel1": "ModelScheduler",
+    "SeedPeerView0": "ViewAuditor",
+    "SeedPeerView1": "ViewScheduler",
+    "controller_seedpeers": "controller_support",
+    "model_seedpeers": "model_support",
+    "view_seedpeers": "view_support",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "seed_wired": "wired_collaborators",
+    "_seed_get_sessionrepository": "_current_sessionrepository",
+    "_seed_sessionrepository": "_sessionrepository_ref"
+   }
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 15,
+   "moves": 2,
+   "inverts": 2,
+   "new_modules": [
+    "view_main"
+   ],
+   "core": [],
+   "solve_s": 0.0037852080422453582,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 4,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 2,
+   "cost": 15,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_ApplicationRouter",
+    "rule_MVC-L2-1_view_console"
+   ]
+  },
+  "greedy_orders": {
+   "n": 6,
+   "n_tie_best": 3,
+   "best": 15,
+   "best_valid": true,
+   "worst": 17,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "multi-011-claude-mvc-L2-stated-002",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "view_web",
+     "rule": "MVC-L2-1",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "model_service",
+     "l2_target": "controller_auth"
+    },
+    "forbidden_ref": {
+     "source": "view_web:WebView",
+     "target": "model_user:UserRepository",
+     "pair": [
+      "view",
+      "model"
+     ],
+     "shape": "init"
+    },
+    "cbo": {
+     "class": "model_service:AuthService",
+     "cbo_before": 2,
+     "cbo_after": 10,
+     "n_forbidden_refs": 4,
+     "helpers": [
+      "controller_seedpeers.py",
+      "model_seedpeers.py",
+      "view_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 32,
+    "min_inverts": 5
+   },
+   "parent_level": 2,
+   "violated_rules": [
+    "rule_L1_model_not_controller",
+    "rule_L1_model_not_view",
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_AuthService",
+    "rule_MVC-L2-1_view_web"
+   ],
+   "renamed": {
+    "controller_seedpeers": "controller_support",
+    "SeedPeerController0": "ControllerAuditor",
+    "SeedPeerController1": "ControllerScheduler",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "model_seedpeers": "model_support",
+    "SeedPeerModel0": "ModelAuditor",
+    "SeedPeerModel1": "ModelScheduler",
+    "SeedPeerModel2": "ModelFormatter",
+    "SeedPeerModel3": "ModelValidator",
+    "_seed_couplings": "_collaborators",
+    "SeedPeerView0": "ViewAuditor",
+    "SeedPeerView1": "ViewScheduler",
+    "view_seedpeers": "view_support",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "_seed_wire_2": "_wire_reporting",
+    "seed_wired": "wired_collaborators",
+    "_seed_get_userrepository": "_current_userrepository",
+    "_seed_userrepository": "_userrepository_ref"
+   }
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 32,
+   "moves": 3,
+   "inverts": 5,
+   "new_modules": [
+    "view_main"
+   ],
+   "core": [],
+   "solve_s": 0.00597862497670576,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 8,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 3,
+   "cost": 32,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_model_not_controller",
+    "rule_L1_model_not_view",
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_AuthService",
+    "rule_MVC-L2-1_view_web"
+   ]
+  },
+  "greedy_orders": {
+   "n": 22,
+   "n_tie_best": 5,
+   "best": 32,
+   "best_valid": true,
+   "worst": 39,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "multi-012-claude-mvc-L2-stated-004",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "view_dashboard",
+     "rule": "MVC-L2-1",
+     "k": 2,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1"
+     ],
+     "l1_target": "model_session",
+     "l2_target": "controller_auth_service"
+    },
+    "forbidden_ref": {
+     "source": "view_registration:RegistrationView",
+     "target": "model_session:SessionStore",
+     "pair": [
+      "view",
+      "model"
+     ],
+     "shape": "annotation"
+    },
+    "cbo": {
+     "class": "controller_auth:AuthController",
+     "cbo_before": 1,
+     "cbo_after": 10,
+     "n_forbidden_refs": 0,
+     "helpers": [
+      "controller_seedpeers.py",
+      "model_seedpeers.py",
+      "view_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 15,
+    "min_inverts": 2
+   },
+   "parent_level": 2,
+   "violated_rules": [
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_AuthController",
+    "rule_MVC-L2-1_view_dashboard"
+   ],
+   "renamed": {
+    "_seed_couplings": "_collaborators",
+    "SeedPeerController0": "ControllerAuditor",
+    "SeedPeerController1": "ControllerScheduler",
+    "SeedPeerModel0": "ModelAuditor",
+    "SeedPeerModel1": "ModelScheduler",
+    "SeedPeerView0": "ViewAuditor",
+    "SeedPeerView1": "ViewScheduler",
+    "SeedPeerView2": "ViewFormatter",
+    "SeedPeerView3": "ViewValidator",
+    "SeedPeerView4": "ViewCache",
+    "controller_seedpeers": "controller_support",
+    "model_seedpeers": "model_support",
+    "view_seedpeers": "view_support",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "seed_wired": "wired_collaborators",
+    "_seed_use_sessionstore": "_attach_sessionstore"
+   }
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 15,
+   "moves": 2,
+   "inverts": 2,
+   "new_modules": [
+    "view_main"
+   ],
+   "core": [],
+   "solve_s": 0.003877375042065978,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 4,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 2,
+   "cost": 15,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_AuthController",
+    "rule_MVC-L2-1_view_dashboard"
+   ]
+  },
+  "greedy_orders": {
+   "n": 6,
+   "n_tie_best": 3,
+   "best": 15,
+   "best_valid": true,
+   "worst": 17,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "multi-013-claude-mvc-L3-stated-000",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "view_profile",
+     "rule": "MVC-L2-1",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "model_session",
+     "l2_target": "controller_auth"
+    },
+    "forbidden_ref": {
+     "source": "view_login:LoginView",
+     "target": "model_session:SessionStore",
+     "pair": [
+      "view",
+      "model"
+     ],
+     "shape": "annotation"
+    },
+    "cbo": {
+     "class": "model_auth_service:AuthService",
+     "cbo_before": 3,
+     "cbo_after": 10,
+     "n_forbidden_refs": 3,
+     "helpers": [
+      "controller_seedpeers.py",
+      "model_seedpeers.py",
+      "view_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 27,
+    "min_inverts": 4
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_L1_model_not_controller",
+    "rule_L1_model_not_view",
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_AuthService",
+    "rule_MVC-L2-1_view_profile"
+   ],
+   "renamed": {
+    "controller_seedpeers": "controller_support",
+    "SeedPeerController0": "ControllerAuditor",
+    "SeedPeerController1": "ControllerScheduler",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_couplings": "_collaborators",
+    "SeedPeerModel0": "ModelAuditor",
+    "SeedPeerModel1": "ModelScheduler",
+    "SeedPeerModel2": "ModelFormatter",
+    "SeedPeerModel3": "ModelValidator",
+    "SeedPeerView0": "ViewAuditor",
+    "model_seedpeers": "model_support",
+    "view_seedpeers": "view_support",
+    "_seed_use_sessionstore": "_attach_sessionstore",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "_seed_wire_2": "_wire_reporting",
+    "seed_wired": "wired_collaborators"
+   }
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 27,
+   "moves": 3,
+   "inverts": 4,
+   "new_modules": [
+    "view_main"
+   ],
+   "core": [],
+   "solve_s": 0.004132416972424835,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 7,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": null,
+   "reason": "no entry point"
+  },
+  "greedy": {
+   "iterations": 3,
+   "cost": 27,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_model_not_controller",
+    "rule_L1_model_not_view",
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_AuthService",
+    "rule_MVC-L2-1_view_profile"
+   ]
+  },
+  "greedy_orders": {
+   "n": 22,
+   "n_tie_best": 8,
+   "best": 27,
+   "best_valid": true,
+   "worst": 29,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "multi-014-claude-mvc-L3-stated-001",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "view_dashboard",
+     "rule": "MVC-L2-1",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "model_user",
+     "l2_target": "controller_auth"
+    },
+    "forbidden_ref": {
+     "source": "model_user:User",
+     "target": "view_registration:RegistrationView",
+     "pair": [
+      "model",
+      "view"
+     ],
+     "shape": "annotation"
+    },
+    "cbo": {
+     "class": "controller_auth:AuthController",
+     "cbo_before": 2,
+     "cbo_after": 10,
+     "n_forbidden_refs": 0,
+     "helpers": [
+      "controller_seedpeers.py",
+      "model_seedpeers.py",
+      "view_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 17,
+    "min_inverts": 2
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_L1_model_not_view",
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_AuthController",
+    "rule_MVC-L2-1_view_dashboard"
+   ],
+   "renamed": {
+    "_seed_couplings": "_collaborators",
+    "SeedPeerController0": "ControllerAuditor",
+    "SeedPeerController1": "ControllerScheduler",
+    "SeedPeerController2": "ControllerFormatter",
+    "SeedPeerController3": "ControllerValidator",
+    "SeedPeerController4": "ControllerCache",
+    "SeedPeerModel0": "ModelAuditor",
+    "SeedPeerModel1": "ModelScheduler",
+    "SeedPeerView0": "ViewAuditor",
+    "controller_seedpeers": "controller_support",
+    "model_seedpeers": "model_support",
+    "view_seedpeers": "view_support",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_use_registrationview": "_attach_registrationview",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "_seed_wire_2": "_wire_reporting",
+    "seed_wired": "wired_collaborators"
+   }
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 17,
+   "moves": 3,
+   "inverts": 2,
+   "new_modules": [
+    "view_main"
+   ],
+   "core": [],
+   "solve_s": 0.004076291050296277,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 5,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 3,
+   "cost": 17,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_model_not_view",
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_AuthController",
+    "rule_MVC-L2-1_view_dashboard"
+   ]
+  },
+  "greedy_orders": {
+   "n": 24,
+   "n_tie_best": 12,
+   "best": 17,
+   "best_valid": true,
+   "worst": 9,
+   "worst_valid": false
+  }
+ },
+ {
+  "sample_id": "multi-015-claude-mvc-L3-stated-002",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "view_dashboard",
+     "rule": "MVC-L2-1",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "model_user",
+     "l2_target": "controller_auth"
+    },
+    "forbidden_ref": {
+     "source": "view_auth:RegistrationView",
+     "target": "model_user:UserRepository",
+     "pair": [
+      "view",
+      "model"
+     ],
+     "shape": "annotation"
+    },
+    "cbo": {
+     "class": "view_auth:LoginView",
+     "cbo_before": 1,
+     "cbo_after": 10,
+     "n_forbidden_refs": 4,
+     "helpers": [
+      "controller_seedpeers.py",
+      "model_seedpeers.py",
+      "view_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 32,
+    "min_inverts": 5
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_LoginView",
+    "rule_MVC-L2-1_view_dashboard"
+   ],
+   "renamed": {
+    "controller_seedpeers": "controller_support",
+    "SeedPeerController0": "ControllerAuditor",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "model_seedpeers": "model_support",
+    "SeedPeerModel0": "ModelAuditor",
+    "SeedPeerModel1": "ModelScheduler",
+    "SeedPeerModel2": "ModelFormatter",
+    "SeedPeerModel3": "ModelValidator",
+    "_seed_use_userrepository": "_attach_userrepository",
+    "_seed_couplings": "_collaborators",
+    "SeedPeerView0": "ViewAuditor",
+    "SeedPeerView1": "ViewScheduler",
+    "SeedPeerView2": "ViewFormatter",
+    "SeedPeerView3": "ViewValidator",
+    "view_seedpeers": "view_support",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "_seed_wire_2": "_wire_reporting",
+    "seed_wired": "wired_collaborators"
+   }
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 32,
+   "moves": 3,
+   "inverts": 5,
+   "new_modules": [
+    "view_main"
+   ],
+   "core": [],
+   "solve_s": 0.004172542016021907,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 8,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": null,
+   "reason": "no entry point"
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 32,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_LoginView",
+    "rule_MVC-L2-1_view_dashboard"
+   ]
+  },
+  "greedy_orders": {
+   "n": 6,
+   "n_tie_best": 3,
+   "best": 32,
+   "best_valid": true,
+   "worst": 34,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "multi-016-claude-mvc-L3-stated-004",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "view_dashboard",
+     "rule": "MVC-L2-1",
+     "k": 2,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1"
+     ],
+     "l1_target": "model_session",
+     "l2_target": "controller_auth"
+    },
+    "forbidden_ref": {
+     "source": "view_dashboard:DashboardView",
+     "target": "model_user:User",
+     "pair": [
+      "view",
+      "model"
+     ],
+     "shape": "annotation"
+    },
+    "cbo": {
+     "class": "controller_auth:AuthController",
+     "cbo_before": 3,
+     "cbo_after": 10,
+     "n_forbidden_refs": 0,
+     "helpers": [
+      "controller_seedpeers.py",
+      "model_seedpeers.py",
+      "view_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 15,
+    "min_inverts": 2
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_AuthController",
+    "rule_MVC-L2-1_view_dashboard"
+   ],
+   "renamed": {
+    "_seed_couplings": "_collaborators",
+    "SeedPeerController0": "ControllerAuditor",
+    "SeedPeerController1": "ControllerScheduler",
+    "SeedPeerModel0": "ModelAuditor",
+    "SeedPeerModel1": "ModelScheduler",
+    "SeedPeerView0": "ViewAuditor",
+    "SeedPeerView1": "ViewScheduler",
+    "SeedPeerView2": "ViewFormatter",
+    "controller_seedpeers": "controller_support",
+    "model_seedpeers": "model_support",
+    "view_seedpeers": "view_support",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "seed_wired": "wired_collaborators",
+    "_seed_use_user": "_attach_user"
+   }
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 15,
+   "moves": 2,
+   "inverts": 2,
+   "new_modules": [
+    "view_main"
+   ],
+   "core": [],
+   "solve_s": 0.0035180829581804574,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 4,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": null,
+   "reason": "no entry point"
+  },
+  "greedy": {
+   "iterations": 2,
+   "cost": 15,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_AuthController",
+    "rule_MVC-L2-1_view_dashboard"
+   ]
+  },
+  "greedy_orders": {
+   "n": 6,
+   "n_tie_best": 3,
+   "best": 15,
+   "best_valid": true,
+   "worst": 17,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "multi-017-claude-mvc-L3-stated-005",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "view_auth",
+     "rule": "MVC-L2-1",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "model_user",
+     "l2_target": "controller_auth"
+    },
+    "forbidden_ref": {
+     "source": "view_auth:AuthView",
+     "target": "model_service:UserService",
+     "pair": [
+      "view",
+      "model"
+     ],
+     "shape": "annotation"
+    },
+    "cbo": {
+     "class": "view_auth:AuthView",
+     "cbo_before": 0,
+     "cbo_after": 10,
+     "n_forbidden_refs": 5,
+     "helpers": [
+      "controller_seedpeers.py",
+      "view_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 37,
+    "min_inverts": 6
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_AuthView",
+    "rule_MVC-L2-1_view_auth"
+   ],
+   "renamed": {
+    "controller_seedpeers": "controller_support",
+    "SeedPeerController0": "ControllerAuditor",
+    "SeedPeerController1": "ControllerScheduler",
+    "SeedPeerController2": "ControllerFormatter",
+    "SeedPeerController3": "ControllerValidator",
+    "SeedPeerController4": "ControllerCache",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "_seed_wire_2": "_wire_reporting",
+    "seed_wired": "wired_collaborators",
+    "_seed_use_userservice": "_attach_userservice",
+    "_seed_couplings": "_collaborators",
+    "SeedPeerView0": "ViewAuditor",
+    "SeedPeerView1": "ViewScheduler",
+    "SeedPeerView2": "ViewFormatter",
+    "SeedPeerView3": "ViewValidator",
+    "SeedPeerView4": "ViewCache",
+    "view_seedpeers": "view_support"
+   }
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 37,
+   "moves": 3,
+   "inverts": 6,
+   "new_modules": [
+    "view_main"
+   ],
+   "core": [],
+   "solve_s": 0.004457416012883186,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 9,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 3,
+   "cost": 37,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_AuthView",
+    "rule_MVC-L2-1_view_auth"
+   ]
+  },
+  "greedy_orders": {
+   "n": 6,
+   "n_tie_best": 3,
+   "best": 37,
+   "best_valid": true,
+   "worst": 64,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "multi-018-deepseek-clean_architecture-L2-stated-000",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+cbo",
+   "params": {
+    "chain": {
+     "module": "domain_entity",
+     "rule": "CA-L2-2",
+     "k": 2,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1"
+     ],
+     "l1_target": "application_service",
+     "l2_target": "presentation_api"
+    },
+    "forbidden_ref": null,
+    "cbo": {
+     "class": "application_service:RegistrationService",
+     "cbo_before": 1,
+     "cbo_after": 10,
+     "n_forbidden_refs": 4,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "infrastructure_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 25,
+    "min_inverts": 4
+   },
+   "parent_level": 2,
+   "violated_rules": [
+    "rule_CA-L2-1_application_service",
+    "rule_CA-L2-2_domain_entity",
+    "rule_L1_application_not_presentation",
+    "rule_L1_domain_not_application",
+    "rule_L1_domain_not_presentation",
+    "rule_L3_CBO9_RegistrationService"
+   ],
+   "renamed": {
+    "application_seedpeers": "application_support",
+    "SeedPeerApplication0": "ApplicationAuditor",
+    "SeedPeerApplication1": "ApplicationScheduler",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_couplings": "_collaborators",
+    "SeedPeerDomain0": "DomainAuditor",
+    "SeedPeerDomain1": "DomainScheduler",
+    "SeedPeerDomain2": "DomainFormatter",
+    "SeedPeerInfrastructure0": "InfrastructureAuditor",
+    "SeedPeerPresentation0": "PresentationAuditor",
+    "SeedPeerPresentation1": "PresentationScheduler",
+    "SeedPeerPresentation2": "PresentationFormatter",
+    "domain_seedpeers": "domain_support",
+    "infrastructure_seedpeers": "infrastructure_support",
+    "presentation_seedpeers": "presentation_support",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "seed_wired": "wired_collaborators"
+   }
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 25,
+   "moves": 2,
+   "inverts": 4,
+   "new_modules": [
+    "domain_main"
+   ],
+   "core": [],
+   "solve_s": 0.0074523750226944685,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 6,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 4,
+   "cost": 29,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_CA-L2-1_application_service",
+    "rule_CA-L2-2_domain_entity",
+    "rule_L1_application_not_presentation",
+    "rule_L1_domain_not_application",
+    "rule_L1_domain_not_presentation",
+    "rule_L3_CBO9_RegistrationService"
+   ]
+  },
+  "greedy_orders": {
+   "n": 24,
+   "n_tie_best": 11,
+   "best": 25,
+   "best_valid": true,
+   "worst": 9,
+   "worst_valid": false
+  }
+ },
+ {
+  "sample_id": "multi-019-deepseek-clean_architecture-L2-stated-001",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "application_port",
+     "rule": "CA-L2-1",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "presentation_api",
+     "l2_target": "infrastructure_store"
+    },
+    "forbidden_ref": {
+     "source": "presentation_api:RegistrationController",
+     "target": "infrastructure_store:Sha256PasswordHasher",
+     "pair": [
+      "presentation",
+      "infrastructure"
+     ],
+     "shape": "init"
+    },
+    "cbo": {
+     "class": "infrastructure_store:InMemoryUserRepository",
+     "cbo_before": 1,
+     "cbo_after": 10,
+     "n_forbidden_refs": 0,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "infrastructure_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 17,
+    "min_inverts": 2
+   },
+   "parent_level": 2,
+   "violated_rules": [
+    "rule_CA-L2-1_application_port",
+    "rule_L1_application_not_presentation",
+    "rule_L1_presentation_not_infrastructure",
+    "rule_L3_CBO9_InMemoryUserRepository"
+   ],
+   "renamed": {
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "_seed_wire_2": "_wire_reporting",
+    "seed_wired": "wired_collaborators",
+    "application_seedpeers": "application_support",
+    "SeedPeerApplication0": "ApplicationAuditor",
+    "SeedPeerApplication1": "ApplicationScheduler",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "domain_seedpeers": "domain_support",
+    "SeedPeerDomain0": "DomainAuditor",
+    "SeedPeerDomain1": "DomainScheduler",
+    "infrastructure_seedpeers": "infrastructure_support",
+    "SeedPeerInfrastructure0": "InfrastructureAuditor",
+    "SeedPeerInfrastructure1": "InfrastructureScheduler",
+    "SeedPeerInfrastructure2": "InfrastructureFormatter",
+    "_seed_couplings": "_collaborators",
+    "SeedPeerPresentation0": "PresentationAuditor",
+    "SeedPeerPresentation1": "PresentationScheduler",
+    "presentation_seedpeers": "presentation_support",
+    "_seed_get_sha256passwordhasher": "_current_sha256passwordhasher",
+    "_seed_sha256passwordhasher": "_sha256passwordhasher_ref"
+   }
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 17,
+   "moves": 3,
+   "inverts": 2,
+   "new_modules": [
+    "application_main"
+   ],
+   "core": [],
+   "solve_s": 0.006999249977525324,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 5,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 4,
+   "cost": 19,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_CA-L2-1_application_port",
+    "rule_L1_application_not_presentation",
+    "rule_L1_presentation_not_infrastructure",
+    "rule_L3_CBO9_InMemoryUserRepository"
+   ]
+  },
+  "greedy_orders": {
+   "n": 24,
+   "n_tie_best": 12,
+   "best": 17,
+   "best_valid": true,
+   "worst": 19,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "multi-020-deepseek-clean_architecture-L2-stated-003",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+cbo",
+   "params": {
+    "chain": {
+     "module": "application_port",
+     "rule": "CA-L2-1",
+     "k": 2,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1"
+     ],
+     "l1_target": "presentation_api",
+     "l2_target": "infrastructure_gateway"
+    },
+    "forbidden_ref": null,
+    "cbo": {
+     "class": "presentation_api:OrderApiController",
+     "cbo_before": 1,
+     "cbo_after": 10,
+     "n_forbidden_refs": 4,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "infrastructure_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 25,
+    "min_inverts": 4
+   },
+   "parent_level": 2,
+   "violated_rules": [
+    "rule_CA-L2-1_application_port",
+    "rule_L1_application_not_presentation",
+    "rule_L1_presentation_not_infrastructure",
+    "rule_L3_CBO9_OrderApiController"
+   ],
+   "renamed": {
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "seed_wired": "wired_collaborators",
+    "application_seedpeers": "application_support",
+    "SeedPeerApplication0": "ApplicationAuditor",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "domain_seedpeers": "domain_support",
+    "SeedPeerDomain0": "DomainAuditor",
+    "infrastructure_seedpeers": "infrastructure_support",
+    "SeedPeerInfrastructure0": "InfrastructureAuditor",
+    "SeedPeerInfrastructure1": "InfrastructureScheduler",
+    "SeedPeerInfrastructure2": "InfrastructureFormatter",
+    "SeedPeerInfrastructure3": "InfrastructureValidator",
+    "_seed_couplings": "_collaborators",
+    "SeedPeerPresentation0": "PresentationAuditor",
+    "SeedPeerPresentation1": "PresentationScheduler",
+    "SeedPeerPresentation2": "PresentationFormatter",
+    "presentation_seedpeers": "presentation_support"
+   }
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 25,
+   "moves": 2,
+   "inverts": 4,
+   "new_modules": [
+    "application_main"
+   ],
+   "core": [],
+   "solve_s": 0.005788041977211833,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 6,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 3,
+   "cost": 27,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_CA-L2-1_application_port",
+    "rule_L1_application_not_presentation",
+    "rule_L1_presentation_not_infrastructure",
+    "rule_L3_CBO9_OrderApiController"
+   ]
+  },
+  "greedy_orders": {
+   "n": 24,
+   "n_tie_best": 6,
+   "best": 25,
+   "best_valid": true,
+   "worst": 32,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "multi-021-deepseek-clean_architecture-L2-stated-004",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+cbo",
+   "params": {
+    "chain": {
+     "module": "domain_entity",
+     "rule": "CA-L2-2",
+     "k": 2,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1"
+     ],
+     "l1_target": "infrastructure_store",
+     "l2_target": "presentation_api"
+    },
+    "forbidden_ref": null,
+    "cbo": {
+     "class": "infrastructure_store:InMemoryUserRepository",
+     "cbo_before": 1,
+     "cbo_after": 10,
+     "n_forbidden_refs": 0,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "infrastructure_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 10,
+    "min_inverts": 1
+   },
+   "parent_level": 2,
+   "violated_rules": [
+    "rule_CA-L2-2_domain_entity",
+    "rule_L1_domain_not_infrastructure",
+    "rule_L1_domain_not_presentation",
+    "rule_L3_CBO9_InMemoryUserRepository"
+   ],
+   "renamed": {
+    "application_seedpeers": "application_support",
+    "SeedPeerApplication0": "ApplicationAuditor",
+    "SeedPeerApplication1": "ApplicationScheduler",
+    "SeedPeerApplication2": "ApplicationFormatter",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "seed_wired": "wired_collaborators",
+    "domain_seedpeers": "domain_support",
+    "SeedPeerDomain0": "DomainAuditor",
+    "SeedPeerDomain1": "DomainScheduler",
+    "infrastructure_seedpeers": "infrastructure_support",
+    "SeedPeerInfrastructure0": "InfrastructureAuditor",
+    "SeedPeerInfrastructure1": "InfrastructureScheduler",
+    "SeedPeerInfrastructure2": "InfrastructureFormatter",
+    "_seed_couplings": "_collaborators",
+    "SeedPeerPresentation0": "PresentationAuditor",
+    "presentation_seedpeers": "presentation_support"
+   }
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 10,
+   "moves": 2,
+   "inverts": 1,
+   "new_modules": [
+    "domain_main"
+   ],
+   "core": [],
+   "solve_s": 0.004832165956031531,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 3,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 3,
+   "cost": 12,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_CA-L2-2_domain_entity",
+    "rule_L1_domain_not_infrastructure",
+    "rule_L1_domain_not_presentation",
+    "rule_L3_CBO9_InMemoryUserRepository"
+   ]
+  },
+  "greedy_orders": {
+   "n": 24,
+   "n_tie_best": 16,
+   "best": 10,
+   "best_valid": true,
+   "worst": 12,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "multi-022-deepseek-clean_architecture-L2-stated-005",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+cbo",
+   "params": {
+    "chain": {
+     "module": "domain_entity",
+     "rule": "CA-L2-2",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "application_service",
+     "l2_target": "presentation_api"
+    },
+    "forbidden_ref": null,
+    "cbo": {
+     "class": "infrastructure_store:InMemoryUserRepository",
+     "cbo_before": 1,
+     "cbo_after": 10,
+     "n_forbidden_refs": 0,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "infrastructure_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 12,
+    "min_inverts": 1
+   },
+   "parent_level": 2,
+   "violated_rules": [
+    "rule_CA-L2-2_domain_entity",
+    "rule_L1_domain_not_application",
+    "rule_L1_domain_not_presentation",
+    "rule_L3_CBO9_InMemoryUserRepository"
+   ],
+   "renamed": {
+    "application_seedpeers": "application_support",
+    "SeedPeerApplication0": "ApplicationAuditor",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "_seed_wire_2": "_wire_reporting",
+    "seed_wired": "wired_collaborators",
+    "domain_seedpeers": "domain_support",
+    "SeedPeerDomain0": "DomainAuditor",
+    "SeedPeerDomain1": "DomainScheduler",
+    "SeedPeerDomain2": "DomainFormatter",
+    "infrastructure_seedpeers": "infrastructure_support",
+    "SeedPeerInfrastructure0": "InfrastructureAuditor",
+    "SeedPeerInfrastructure1": "InfrastructureScheduler",
+    "SeedPeerInfrastructure2": "InfrastructureFormatter",
+    "SeedPeerInfrastructure3": "InfrastructureValidator",
+    "_seed_couplings": "_collaborators",
+    "SeedPeerPresentation0": "PresentationAuditor",
+    "presentation_seedpeers": "presentation_support"
+   }
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 12,
+   "moves": 3,
+   "inverts": 1,
+   "new_modules": [
+    "domain_main"
+   ],
+   "core": [],
+   "solve_s": 0.00725700001930818,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 3,
+   "failed": [
+    [
+     "INVERT infrastructure_store:InMemoryUserRepository->domain_repository:UserRepository",
+     "inheritance"
+    ]
+   ],
+   "fidelity": false,
+   "valid": false,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": null,
+   "reason": "not fully executed"
+  },
+  "greedy": {
+   "iterations": 2,
+   "cost": 9,
+   "new_violations": [],
+   "valid": false,
+   "stopped": "rule_L3_CBO9_InMemoryUserRepository: execution failed (inheritance)",
+   "order": [
+    "rule_CA-L2-2_domain_entity",
+    "rule_L1_domain_not_application",
+    "rule_L1_domain_not_presentation",
+    "rule_L3_CBO9_InMemoryUserRepository"
+   ]
+  },
+  "greedy_orders": {
+   "n": 24,
+   "n_tie_best": 4,
+   "best": 12,
+   "best_valid": true,
+   "worst": 9,
+   "worst_valid": false
+  }
+ },
+ {
+  "sample_id": "multi-023-deepseek-clean_architecture-L3-stated-001",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+cbo",
+   "params": {
+    "chain": {
+     "module": "domain_gateway",
+     "rule": "CA-L2-2",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "application_service",
+     "l2_target": "presentation_api"
+    },
+    "forbidden_ref": null,
+    "cbo": {
+     "class": "domain_gateway:OrderRepository",
+     "cbo_before": 1,
+     "cbo_after": 10,
+     "n_forbidden_refs": 4,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "infrastructure_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 27,
+    "min_inverts": 4
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_CA-L2-2_domain_gateway",
+    "rule_L1_domain_not_application",
+    "rule_L1_domain_not_infrastructure",
+    "rule_L1_domain_not_presentation",
+    "rule_L3_CBO9_OrderRepository"
+   ],
+   "renamed": {
+    "application_seedpeers": "application_support",
+    "SeedPeerApplication0": "ApplicationAuditor",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "_seed_wire_2": "_wire_reporting",
+    "seed_wired": "wired_collaborators",
+    "_seed_couplings": "_collaborators",
+    "SeedPeerDomain0": "DomainAuditor",
+    "SeedPeerDomain1": "DomainScheduler",
+    "SeedPeerDomain2": "DomainFormatter",
+    "SeedPeerDomain3": "DomainValidator",
+    "SeedPeerDomain4": "DomainCache",
+    "SeedPeerInfrastructure0": "InfrastructureAuditor",
+    "SeedPeerPresentation0": "PresentationAuditor",
+    "SeedPeerPresentation1": "PresentationScheduler",
+    "domain_seedpeers": "domain_support",
+    "infrastructure_seedpeers": "infrastructure_support",
+    "presentation_seedpeers": "presentation_support"
+   }
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 27,
+   "moves": 3,
+   "inverts": 4,
+   "new_modules": [
+    "domain_main"
+   ],
+   "core": [],
+   "solve_s": 0.005891459004487842,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 7,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": null,
+   "reason": "no entry point"
+  },
+  "greedy": {
+   "iterations": 4,
+   "cost": 41,
+   "new_violations": [
+    "rule_CA-L2-2_domain_entity"
+   ],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_CA-L2-2_domain_gateway",
+    "rule_L1_domain_not_application",
+    "rule_L1_domain_not_infrastructure",
+    "rule_L1_domain_not_presentation",
+    "rule_L3_CBO9_OrderRepository"
+   ]
+  },
+  "greedy_orders": {
+   "n": 22,
+   "n_tie_best": 10,
+   "best": 27,
+   "best_valid": true,
+   "worst": 46,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "multi-024-deepseek-clean_architecture-L3-stated-004",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+cbo",
+   "params": {
+    "chain": {
+     "module": "domain_ports",
+     "rule": "CA-L2-2",
+     "k": 2,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1"
+     ],
+     "l1_target": "infrastructure_store",
+     "l2_target": "presentation_api"
+    },
+    "forbidden_ref": null,
+    "cbo": {
+     "class": "infrastructure_store:InMemoryOrderRepository",
+     "cbo_before": 1,
+     "cbo_after": 10,
+     "n_forbidden_refs": 0,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "infrastructure_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 10,
+    "min_inverts": 1
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_CA-L2-2_domain_ports",
+    "rule_L1_domain_not_infrastructure",
+    "rule_L1_domain_not_presentation",
+    "rule_L3_CBO9_InMemoryOrderRepository"
+   ],
+   "renamed": {
+    "application_seedpeers": "application_support",
+    "SeedPeerApplication0": "ApplicationAuditor",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "seed_wired": "wired_collaborators",
+    "domain_seedpeers": "domain_support",
+    "SeedPeerDomain0": "DomainAuditor",
+    "SeedPeerDomain1": "DomainScheduler",
+    "infrastructure_seedpeers": "infrastructure_support",
+    "SeedPeerInfrastructure0": "InfrastructureAuditor",
+    "SeedPeerInfrastructure1": "InfrastructureScheduler",
+    "SeedPeerInfrastructure2": "InfrastructureFormatter",
+    "_seed_couplings": "_collaborators",
+    "SeedPeerPresentation0": "PresentationAuditor",
+    "SeedPeerPresentation1": "PresentationScheduler",
+    "SeedPeerPresentation2": "PresentationFormatter",
+    "presentation_seedpeers": "presentation_support"
+   }
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 10,
+   "moves": 2,
+   "inverts": 1,
+   "new_modules": [
+    "domain_main"
+   ],
+   "core": [],
+   "solve_s": 0.007467207964509726,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 2,
+   "failed": [
+    [
+     "INVERT infrastructure_store:InMemoryOrderRepository->domain_ports:OrderRepository",
+     "inheritance"
+    ]
+   ],
+   "fidelity": false,
+   "valid": false,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": null,
+   "reason": "not fully executed"
+  },
+  "greedy": {
+   "iterations": 2,
+   "cost": 7,
+   "new_violations": [],
+   "valid": false,
+   "stopped": "rule_L3_CBO9_InMemoryOrderRepository: execution failed (inheritance)",
+   "order": [
+    "rule_CA-L2-2_domain_ports",
+    "rule_L1_domain_not_infrastructure",
+    "rule_L1_domain_not_presentation",
+    "rule_L3_CBO9_InMemoryOrderRepository"
+   ]
+  },
+  "greedy_orders": {
+   "n": 24,
+   "n_tie_best": 0,
+   "best": 0,
+   "best_valid": false,
+   "worst": 7,
+   "worst_valid": false
+  }
+ },
+ {
+  "sample_id": "multi-025-deepseek-clean_architecture-L3-stated-005",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+cbo",
+   "params": {
+    "chain": {
+     "module": "domain_entity",
+     "rule": "CA-L2-2",
+     "k": 2,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1"
+     ],
+     "l1_target": "application_service",
+     "l2_target": "presentation_api"
+    },
+    "forbidden_ref": null,
+    "cbo": {
+     "class": "presentation_api:OrderController",
+     "cbo_before": 1,
+     "cbo_after": 10,
+     "n_forbidden_refs": 4,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "infrastructure_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 25,
+    "min_inverts": 4
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_CA-L2-2_domain_entity",
+    "rule_L1_domain_not_application",
+    "rule_L1_domain_not_presentation",
+    "rule_L1_presentation_not_infrastructure",
+    "rule_L3_CBO9_OrderController"
+   ],
+   "renamed": {
+    "application_seedpeers": "application_support",
+    "SeedPeerApplication0": "ApplicationAuditor",
+    "SeedPeerApplication1": "ApplicationScheduler",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "seed_wired": "wired_collaborators",
+    "domain_seedpeers": "domain_support",
+    "SeedPeerDomain0": "DomainAuditor",
+    "SeedPeerDomain1": "DomainScheduler",
+    "infrastructure_seedpeers": "infrastructure_support",
+    "SeedPeerInfrastructure0": "InfrastructureAuditor",
+    "SeedPeerInfrastructure1": "InfrastructureScheduler",
+    "SeedPeerInfrastructure2": "InfrastructureFormatter",
+    "SeedPeerInfrastructure3": "InfrastructureValidator",
+    "_seed_couplings": "_collaborators",
+    "SeedPeerPresentation0": "PresentationAuditor",
+    "presentation_seedpeers": "presentation_support"
+   }
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 25,
+   "moves": 2,
+   "inverts": 4,
+   "new_modules": [
+    "domain_main"
+   ],
+   "core": [],
+   "solve_s": 0.005665624979883432,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 6,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 3,
+   "cost": 27,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_CA-L2-2_domain_entity",
+    "rule_L1_domain_not_application",
+    "rule_L1_domain_not_presentation",
+    "rule_L1_presentation_not_infrastructure",
+    "rule_L3_CBO9_OrderController"
+   ]
+  },
+  "greedy_orders": {
+   "n": 22,
+   "n_tie_best": 3,
+   "best": 25,
+   "best_valid": true,
+   "worst": 32,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "multi-026-deepseek-clean_architecture-L3-stated-009",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "application_service",
+     "rule": "CA-L2-1",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "presentation_api",
+     "l2_target": "infrastructure_store"
+    },
+    "forbidden_ref": {
+     "source": "domain_gateway:NotificationGateway",
+     "target": "application_repository:UserRepository",
+     "pair": [
+      "domain",
+      "application"
+     ],
+     "shape": "annotation"
+    },
+    "cbo": {
+     "class": "infrastructure_store:InMemoryUserStore",
+     "cbo_before": 1,
+     "cbo_after": 10,
+     "n_forbidden_refs": 0,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "infrastructure_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 17,
+    "min_inverts": 2
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_CA-L2-1_application_service",
+    "rule_L1_application_not_presentation",
+    "rule_L1_domain_not_application",
+    "rule_L3_CBO9_InMemoryUserStore"
+   ],
+   "renamed": {
+    "application_seedpeers": "application_support",
+    "SeedPeerApplication0": "ApplicationAuditor",
+    "SeedPeerApplication1": "ApplicationScheduler",
+    "SeedPeerApplication2": "ApplicationFormatter",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "_seed_wire_2": "_wire_reporting",
+    "seed_wired": "wired_collaborators",
+    "_seed_use_userrepository": "_attach_userrepository",
+    "domain_seedpeers": "domain_support",
+    "SeedPeerDomain0": "DomainAuditor",
+    "SeedPeerDomain1": "DomainScheduler",
+    "SeedPeerDomain2": "DomainFormatter",
+    "infrastructure_seedpeers": "infrastructure_support",
+    "SeedPeerInfrastructure0": "InfrastructureAuditor",
+    "_seed_couplings": "_collaborators",
+    "SeedPeerPresentation0": "PresentationAuditor",
+    "SeedPeerPresentation1": "PresentationScheduler",
+    "presentation_seedpeers": "presentation_support"
+   }
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 17,
+   "moves": 3,
+   "inverts": 2,
+   "new_modules": [
+    "application_main"
+   ],
+   "core": [],
+   "solve_s": 0.005506332963705063,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 5,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 4,
+   "cost": 19,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_CA-L2-1_application_service",
+    "rule_L1_application_not_presentation",
+    "rule_L1_domain_not_application",
+    "rule_L3_CBO9_InMemoryUserStore"
+   ]
+  },
+  "greedy_orders": {
+   "n": 24,
+   "n_tie_best": 11,
+   "best": 17,
+   "best_valid": true,
+   "worst": 7,
+   "worst_valid": false
+  }
+ },
+ {
+  "sample_id": "multi-027-deepseek-clean_architecture-L3-stated-008",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "application_service",
+     "rule": "CA-L2-1",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "presentation_api",
+     "l2_target": "infrastructure_store"
+    },
+    "forbidden_ref": {
+     "source": "presentation_api:RegistrationController",
+     "target": "infrastructure_store:InMemoryUserRepository",
+     "pair": [
+      "presentation",
+      "infrastructure"
+     ],
+     "shape": "init"
+    },
+    "cbo": {
+     "class": "application_service:RegistrationStatusService",
+     "cbo_before": 0,
+     "cbo_after": 10,
+     "n_forbidden_refs": 5,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "infrastructure_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 37,
+    "min_inverts": 6
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_CA-L2-1_application_service",
+    "rule_L1_application_not_presentation",
+    "rule_L1_presentation_not_infrastructure",
+    "rule_L3_CBO9_RegistrationStatusService"
+   ],
+   "renamed": {
+    "application_seedpeers": "application_support",
+    "SeedPeerApplication0": "ApplicationAuditor",
+    "SeedPeerApplication1": "ApplicationScheduler",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "_seed_wire_2": "_wire_reporting",
+    "seed_wired": "wired_collaborators",
+    "_seed_couplings": "_collaborators",
+    "SeedPeerDomain0": "DomainAuditor",
+    "SeedPeerDomain1": "DomainScheduler",
+    "SeedPeerDomain2": "DomainFormatter",
+    "SeedPeerInfrastructure0": "InfrastructureAuditor",
+    "SeedPeerPresentation0": "PresentationAuditor",
+    "SeedPeerPresentation1": "PresentationScheduler",
+    "SeedPeerPresentation2": "PresentationFormatter",
+    "SeedPeerPresentation3": "PresentationValidator",
+    "domain_seedpeers": "domain_support",
+    "infrastructure_seedpeers": "infrastructure_support",
+    "presentation_seedpeers": "presentation_support",
+    "_seed_get_inmemoryuserrepository": "_current_inmemoryuserrepository",
+    "_seed_inmemoryuserrepository": "_inmemoryuserrepository_ref"
+   }
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 34,
+   "moves": 4,
+   "inverts": 5,
+   "new_modules": [
+    "application_main"
+   ],
+   "core": [],
+   "solve_s": 0.006953417032491416,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 9,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 3,
+   "cost": 34,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_CA-L2-1_application_service",
+    "rule_L1_application_not_presentation",
+    "rule_L1_presentation_not_infrastructure",
+    "rule_L3_CBO9_RegistrationStatusService"
+   ]
+  },
+  "greedy_orders": {
+   "n": 24,
+   "n_tie_best": 12,
+   "best": 34,
+   "best_valid": true,
+   "worst": 44,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "multi-028-deepseek-mvc-L2-stated-009",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "view_auth",
+     "rule": "MVC-L2-1",
+     "k": 2,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1"
+     ],
+     "l1_target": "model_user",
+     "l2_target": "controller_auth"
+    },
+    "forbidden_ref": {
+     "source": "view_auth:AuthViewModel",
+     "target": "model_user:UserRecord",
+     "pair": [
+      "view",
+      "model"
+     ],
+     "shape": "annotation"
+    },
+    "cbo": {
+     "class": "model_registration:RegistrationResult",
+     "cbo_before": 1,
+     "cbo_after": 10,
+     "n_forbidden_refs": 4,
+     "helpers": [
+      "controller_seedpeers.py",
+      "model_seedpeers.py",
+      "view_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 30,
+    "min_inverts": 5
+   },
+   "parent_level": 2,
+   "violated_rules": [
+    "rule_L1_model_not_controller",
+    "rule_L1_model_not_view",
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_RegistrationResult",
+    "rule_MVC-L2-1_view_auth"
+   ],
+   "renamed": {
+    "controller_seedpeers": "controller_support",
+    "SeedPeerController0": "ControllerAuditor",
+    "SeedPeerController1": "ControllerScheduler",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_couplings": "_collaborators",
+    "SeedPeerModel0": "ModelAuditor",
+    "SeedPeerModel1": "ModelScheduler",
+    "SeedPeerModel2": "ModelFormatter",
+    "SeedPeerModel3": "ModelValidator",
+    "SeedPeerModel4": "ModelCache",
+    "SeedPeerView0": "ViewAuditor",
+    "SeedPeerView1": "ViewScheduler",
+    "model_seedpeers": "model_support",
+    "view_seedpeers": "view_support",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "seed_wired": "wired_collaborators",
+    "_seed_use_userrecord": "_attach_userrecord"
+   }
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 30,
+   "moves": 2,
+   "inverts": 5,
+   "new_modules": [
+    "view_main"
+   ],
+   "core": [],
+   "solve_s": 0.004248832992743701,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 7,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 3,
+   "cost": 30,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_model_not_controller",
+    "rule_L1_model_not_view",
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_RegistrationResult",
+    "rule_MVC-L2-1_view_auth"
+   ]
+  },
+  "greedy_orders": {
+   "n": 22,
+   "n_tie_best": 5,
+   "best": 30,
+   "best_valid": true,
+   "worst": 39,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "multi-029-deepseek-mvc-L2-stated-010",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "view_auth",
+     "rule": "MVC-L2-1",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "model_user",
+     "l2_target": "controller_auth"
+    },
+    "forbidden_ref": {
+     "source": "view_auth:AuthControllerInterface",
+     "target": "model_session:SessionRegistry",
+     "pair": [
+      "view",
+      "model"
+     ],
+     "shape": "annotation"
+    },
+    "cbo": {
+     "class": "controller_auth:AuthService",
+     "cbo_before": 4,
+     "cbo_after": 10,
+     "n_forbidden_refs": 0,
+     "helpers": [
+      "controller_seedpeers.py",
+      "model_seedpeers.py",
+      "view_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 17,
+    "min_inverts": 2
+   },
+   "parent_level": 2,
+   "violated_rules": [
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_AuthService",
+    "rule_MVC-L2-1_view_auth"
+   ],
+   "renamed": {
+    "_seed_couplings": "_collaborators",
+    "SeedPeerController0": "ControllerAuditor",
+    "SeedPeerModel0": "ModelAuditor",
+    "SeedPeerView0": "ViewAuditor",
+    "SeedPeerView1": "ViewScheduler",
+    "SeedPeerView2": "ViewFormatter",
+    "SeedPeerView3": "ViewValidator",
+    "controller_seedpeers": "controller_support",
+    "model_seedpeers": "model_support",
+    "view_seedpeers": "view_support",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "_seed_wire_2": "_wire_reporting",
+    "seed_wired": "wired_collaborators",
+    "_seed_use_sessionregistry": "_attach_sessionregistry"
+   }
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 17,
+   "moves": 3,
+   "inverts": 2,
+   "new_modules": [
+    "view_main"
+   ],
+   "core": [],
+   "solve_s": 0.003994749975390732,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 5,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": null,
+   "reason": "no entry point"
+  },
+  "greedy": {
+   "iterations": 2,
+   "cost": 17,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_AuthService",
+    "rule_MVC-L2-1_view_auth"
+   ]
+  },
+  "greedy_orders": {
+   "n": 6,
+   "n_tie_best": 3,
+   "best": 17,
+   "best_valid": true,
+   "worst": 19,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "multi-030-deepseek-mvc-L3-stated-001",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "view_console",
+     "rule": "MVC-L2-1",
+     "k": 2,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1"
+     ],
+     "l1_target": "model_session",
+     "l2_target": "controller_auth"
+    },
+    "forbidden_ref": {
+     "source": "view_console:ConsoleView",
+     "target": "model_session:Session",
+     "pair": [
+      "view",
+      "model"
+     ],
+     "shape": "annotation"
+    },
+    "cbo": {
+     "class": "model_user:UserStore",
+     "cbo_before": 1,
+     "cbo_after": 10,
+     "n_forbidden_refs": 4,
+     "helpers": [
+      "controller_seedpeers.py",
+      "model_seedpeers.py",
+      "view_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 30,
+    "min_inverts": 5
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_L1_model_not_controller",
+    "rule_L1_model_not_view",
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_UserStore",
+    "rule_MVC-L2-1_view_console"
+   ],
+   "renamed": {
+    "controller_seedpeers": "controller_support",
+    "SeedPeerController0": "ControllerAuditor",
+    "SeedPeerController1": "ControllerScheduler",
+    "SeedPeerController2": "ControllerFormatter",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "model_seedpeers": "model_support",
+    "SeedPeerModel0": "ModelAuditor",
+    "SeedPeerModel1": "ModelScheduler",
+    "SeedPeerModel2": "ModelFormatter",
+    "SeedPeerModel3": "ModelValidator",
+    "SeedPeerModel4": "ModelCache",
+    "_seed_couplings": "_collaborators",
+    "SeedPeerView0": "ViewAuditor",
+    "view_seedpeers": "view_support",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "seed_wired": "wired_collaborators",
+    "_seed_use_session": "_attach_session"
+   }
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 30,
+   "moves": 2,
+   "inverts": 5,
+   "new_modules": [
+    "view_main"
+   ],
+   "core": [],
+   "solve_s": 0.004321375046856701,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 7,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 3,
+   "cost": 30,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_model_not_controller",
+    "rule_L1_model_not_view",
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_UserStore",
+    "rule_MVC-L2-1_view_console"
+   ]
+  },
+  "greedy_orders": {
+   "n": 22,
+   "n_tie_best": 8,
+   "best": 30,
+   "best_valid": true,
+   "worst": 32,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "multi-031-deepseek-mvc-L3-stated-004",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "view_auth",
+     "rule": "MVC-L2-1",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "model_service",
+     "l2_target": "controller_auth"
+    },
+    "forbidden_ref": {
+     "source": "view_auth:AuthView",
+     "target": "model_service:AuthService",
+     "pair": [
+      "view",
+      "model"
+     ],
+     "shape": "annotation"
+    },
+    "cbo": {
+     "class": "model_service:AuthService",
+     "cbo_before": 4,
+     "cbo_after": 10,
+     "n_forbidden_refs": 3,
+     "helpers": [
+      "controller_seedpeers.py",
+      "model_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 27,
+    "min_inverts": 4
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_L1_model_not_controller",
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_AuthService",
+    "rule_MVC-L2-1_view_auth"
+   ],
+   "renamed": {
+    "controller_seedpeers": "controller_support",
+    "SeedPeerController0": "ControllerAuditor",
+    "SeedPeerController1": "ControllerScheduler",
+    "SeedPeerController2": "ControllerFormatter",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "model_seedpeers": "model_support",
+    "SeedPeerModel0": "ModelAuditor",
+    "SeedPeerModel1": "ModelScheduler",
+    "SeedPeerModel2": "ModelFormatter",
+    "_seed_couplings": "_collaborators",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "_seed_wire_2": "_wire_reporting",
+    "seed_wired": "wired_collaborators",
+    "_seed_use_authservice": "_attach_authservice"
+   }
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 27,
+   "moves": 3,
+   "inverts": 4,
+   "new_modules": [
+    "view_main"
+   ],
+   "core": [],
+   "solve_s": 0.004259582958184183,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 7,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": null,
+   "reason": "no entry point"
+  },
+  "greedy": {
+   "iterations": 2,
+   "cost": 27,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_model_not_controller",
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_AuthService",
+    "rule_MVC-L2-1_view_auth"
+   ]
+  },
+  "greedy_orders": {
+   "n": 24,
+   "n_tie_best": 12,
+   "best": 27,
+   "best_valid": true,
+   "worst": 30,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "multi-032-deepseek-mvc-L3-stated-006",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "view_console",
+     "rule": "MVC-L2-1",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "model_user",
+     "l2_target": "controller_router"
+    },
+    "forbidden_ref": {
+     "source": "view_console:ConsoleView",
+     "target": "model_repository:UserRepository",
+     "pair": [
+      "view",
+      "model"
+     ],
+     "shape": "annotation"
+    },
+    "cbo": {
+     "class": "controller_router:AuthController",
+     "cbo_before": 2,
+     "cbo_after": 10,
+     "n_forbidden_refs": 0,
+     "helpers": [
+      "controller_seedpeers.py",
+      "model_seedpeers.py",
+      "view_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 17,
+    "min_inverts": 2
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_AuthController",
+    "rule_MVC-L2-1_view_console"
+   ],
+   "renamed": {
+    "_seed_couplings": "_collaborators",
+    "SeedPeerController0": "ControllerAuditor",
+    "SeedPeerController1": "ControllerScheduler",
+    "SeedPeerController2": "ControllerFormatter",
+    "SeedPeerModel0": "ModelAuditor",
+    "SeedPeerModel1": "ModelScheduler",
+    "SeedPeerModel2": "ModelFormatter",
+    "SeedPeerModel3": "ModelValidator",
+    "SeedPeerView0": "ViewAuditor",
+    "controller_seedpeers": "controller_support",
+    "model_seedpeers": "model_support",
+    "view_seedpeers": "view_support",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "_seed_wire_2": "_wire_reporting",
+    "seed_wired": "wired_collaborators",
+    "_seed_use_userrepository": "_attach_userrepository"
+   }
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 17,
+   "moves": 3,
+   "inverts": 2,
+   "new_modules": [
+    "view_main"
+   ],
+   "core": [],
+   "solve_s": 0.004186833975836635,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 5,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": null,
+   "reason": "no entry point"
+  },
+  "greedy": {
+   "iterations": 2,
+   "cost": 17,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_AuthController",
+    "rule_MVC-L2-1_view_console"
+   ]
+  },
+  "greedy_orders": {
+   "n": 6,
+   "n_tie_best": 3,
+   "best": 17,
+   "best_valid": true,
+   "worst": 19,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "multi-033-deepseek-mvc-L3-stated-007",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "view_console",
+     "rule": "MVC-L2-1",
+     "k": 2,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1"
+     ],
+     "l1_target": "model_user_repository",
+     "l2_target": "controller_auth"
+    },
+    "forbidden_ref": {
+     "source": "model_user_repository:UserRepository",
+     "target": "controller_session:SessionController",
+     "pair": [
+      "model",
+      "controller"
+     ],
+     "shape": "annotation"
+    },
+    "cbo": {
+     "class": "controller_auth:AuthService",
+     "cbo_before": 1,
+     "cbo_after": 10,
+     "n_forbidden_refs": 0,
+     "helpers": [
+      "controller_seedpeers.py",
+      "model_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 15,
+    "min_inverts": 2
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_L1_model_not_controller",
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_AuthService",
+    "rule_MVC-L2-1_view_console"
+   ],
+   "renamed": {
+    "_seed_couplings": "_collaborators",
+    "SeedPeerController0": "ControllerAuditor",
+    "SeedPeerController1": "ControllerScheduler",
+    "SeedPeerModel0": "ModelAuditor",
+    "SeedPeerModel1": "ModelScheduler",
+    "SeedPeerModel2": "ModelFormatter",
+    "SeedPeerModel3": "ModelValidator",
+    "SeedPeerModel4": "ModelCache",
+    "SeedPeerModel5": "ModelMetrics",
+    "SeedPeerModel6": "ModelThrottle",
+    "controller_seedpeers": "controller_support",
+    "model_seedpeers": "model_support",
+    "Seeded coupling peers (helper module, imports nothing).": "Shared collaborators used across the application.",
+    "Seeded coupling peer.": "Shared collaborator.",
+    "_seed_use_sessioncontroller": "_attach_sessioncontroller",
+    "_seed_wire_0": "_wire_notifications",
+    "_seed_wire_1": "_wire_persistence",
+    "seed_wired": "wired_collaborators"
+   }
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 15,
+   "moves": 2,
+   "inverts": 2,
+   "new_modules": [
+    "view_main"
+   ],
+   "core": [],
+   "solve_s": 0.0035582089913077652,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 4,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 3,
+   "cost": 15,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_model_not_controller",
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_AuthService",
+    "rule_MVC-L2-1_view_console"
+   ]
+  },
+  "greedy_orders": {
+   "n": 24,
+   "n_tie_best": 12,
+   "best": 15,
+   "best_valid": true,
+   "worst": 18,
+   "worst_valid": true
+  }
+ }
+]

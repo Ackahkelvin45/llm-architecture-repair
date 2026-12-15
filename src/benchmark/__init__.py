@@ -1,0 +1,1 @@
+"""Benchmark package: generation runner, intake validation, robustness check."""

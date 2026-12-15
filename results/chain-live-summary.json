@@ -1,0 +1,92 @@
+{
+ "n": 15,
+ "planner": {
+  "valid": 15,
+  "greedy_first_valid": 14,
+  "lines_median": 23,
+  "oracle": {
+   "same": 11,
+   "n/a": 4
+  }
+ },
+ "bare": {
+  "majority": 0,
+  "any": 1,
+  "all": 0,
+  "rate": 0.022222222222222223,
+  "lines_median": 20,
+  "oracle": {
+   "n/a": 44,
+   "same": 1
+  },
+  "outcomes": {
+   "methods_kept+roles_kept": 35,
+   "methods_kept+no_root_laundering+roles_kept": 4,
+   "classes_kept+methods_kept+roles_kept+imports_ok": 1,
+   "methods_kept+no_new_stubs+roles_kept": 1,
+   "no_new_stubs": 1,
+   "v+a+l+i+d": 1,
+   "no_new_stubs+roles_kept": 1,
+   "methods_kept": 1
+  }
+ },
+ "judge": {
+  "majority": 0,
+  "any": 6,
+  "all": 0,
+  "rate": 0.13333333333333333,
+  "lines_median": 19,
+  "oracle": {
+   "n/a": 41,
+   "same": 4
+  },
+  "outcomes": {
+   "methods_kept+roles_kept": 29,
+   "v+a+l+i+d": 6,
+   "methods_kept+no_root_laundering+roles_kept": 3,
+   "roles_kept": 2,
+   "classes_kept+methods_kept+roles_kept+imports_ok": 2,
+   "methods_kept": 1,
+   "no_new_stubs+roles_kept+imports_ok": 1,
+   "methods_kept+roles_kept+imports_ok": 1
+  }
+ },
+ "solver_rule": {
+  "majority": 1,
+  "any": 5,
+  "all": 1,
+  "rate": 0.15555555555555556,
+  "lines_median": 15,
+  "oracle": {
+   "n/a": 40,
+   "same": 4,
+   "differs": 1
+  },
+  "outcomes": {
+   "methods_kept+roles_kept": 33,
+   "v+a+l+i+d": 7,
+   "methods_kept+no_root_laundering+roles_kept": 3,
+   "methods_kept+no_new_stubs+roles_kept": 2
+  }
+ },
+ "solver_edge": {
+  "majority": 0,
+  "any": 3,
+  "all": 0,
+  "rate": 0.06666666666666667,
+  "lines_median": 15,
+  "oracle": {
+   "n/a": 44,
+   "same": 1
+  },
+  "outcomes": {
+   "methods_kept+roles_kept": 34,
+   "roles_kept": 3,
+   "v+a+l+i+d": 3,
+   "methods_kept+no_root_laundering+roles_kept": 2,
+   "methods_kept+roles_kept+imports_ok": 1,
+   "no_root_laundering+roles_kept": 1,
+   "methods_kept": 1
+  }
+ }
+}

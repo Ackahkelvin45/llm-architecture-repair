@@ -1,0 +1,5601 @@
+{
+ "sets": {
+  "seeded-v3-multi": {
+   "n": 34,
+   "repeats_scored": 1,
+   "aggregate": {
+    "planner": {
+     "n": 34,
+     "valid": 30,
+     "mean_rounds": 1,
+     "cost_usd": 0.0,
+     "llm_calls": 0,
+     "new_violations": 0,
+     "oracle": {
+      "same": 22,
+      "n/a": 12
+     },
+     "plan_cost_median": 25.0,
+     "footprint_lines_median": 55.0,
+     "footprint_modules_median": 3.0
+    },
+    "planner+fallback": {
+     "n": 34,
+     "valid": 30,
+     "mean_rounds": 1,
+     "cost_usd": 0.0,
+     "llm_calls": 0,
+     "new_violations": 0,
+     "oracle": {
+      "same": 22,
+      "n/a": 12
+     },
+     "plan_cost_median": 25.0,
+     "footprint_lines_median": 55.0,
+     "footprint_modules_median": 3.0
+    },
+    "greedy-first": {
+     "n": 34,
+     "valid": 25,
+     "mean_rounds": 2.88,
+     "cost_usd": 0.0,
+     "llm_calls": 0,
+     "new_violations": 4,
+     "oracle": {
+      "n/a": 16,
+      "same": 18
+     },
+     "plan_cost_median": 27.0,
+     "footprint_lines_median": 72,
+     "footprint_modules_median": 4
+    },
+    "greedy-best": {
+     "n": 34,
+     "valid": 32,
+     "plan_cost_median": 25.0
+    },
+    "greedy-worst": {
+     "n": 34,
+     "valid": 26,
+     "plan_cost_median": 28.0
+    },
+    "bare": {
+     "n": 34,
+     "valid": 3,
+     "valid_mean": 0.088,
+     "episodes": 34,
+     "mean_rounds": 1.53,
+     "cost_usd": 0.212,
+     "new_violation_rounds": 2,
+     "oracle": {
+      "same": 2,
+      "n/a": 32
+     },
+     "laundering": {
+      "methods_kept": 28,
+      "roles_kept": 27,
+      "no_root_laundering": 2,
+      "classes_kept": 1,
+      "properties_kept": 1,
+      "imports_ok": 1,
+      "no_new_stubs": 1
+     },
+     "laundering_episodes": 30,
+     "footprint_lines_median": 24,
+     "footprint_modules_median": 3
+    },
+    "solver_edge": {
+     "n": 34,
+     "valid": 8,
+     "valid_mean": 0.235,
+     "episodes": 34,
+     "mean_rounds": 1.15,
+     "cost_usd": 0.156,
+     "new_violation_rounds": 1,
+     "oracle": {
+      "same": 6,
+      "n/a": 28
+     },
+     "laundering": {
+      "methods_kept": 23,
+      "roles_kept": 21,
+      "no_new_stubs": 1,
+      "no_root_laundering": 1,
+      "imports_ok": 1
+     },
+     "laundering_episodes": 25,
+     "footprint_lines_median": 25.0,
+     "footprint_modules_median": 2.0
+    }
+   },
+   "statistics": {
+    "mcnemar_planner_vs_arm": {
+     "bare": {
+      "a_only": 27,
+      "b_only": 0,
+      "p": 1.4901161193847656e-08,
+      "p_holm": 2.9802322387695312e-08
+     },
+     "solver_edge": {
+      "a_only": 24,
+      "b_only": 2,
+      "p": 1.049041748046875e-05,
+      "p_holm": 1.049041748046875e-05
+     }
+    },
+    "cochran_q": {
+     "Q": 41.266666666666666,
+     "p": 1.0941004333867393e-09
+    },
+    "edit_footprint_lines": {
+     "solver_edge": {
+      "n": 6,
+      "planner_median": 62.0,
+      "arm_median": 27.5,
+      "wilcoxon_p": 0.09375,
+      "A12_planner_vs_arm": 0.8472222222222222,
+      "A12_ci": [
+       0.5416666666666666,
+       1.0
+      ]
+     }
+    }
+   },
+   "by_operator_shape": {
+    "('multi', 'chain+cbo')": {
+     "planner": "10/12",
+     "planner+fallback": "10/12",
+     "greedy-first": "8/12",
+     "greedy-best": "11/12",
+     "greedy-worst": "9/12",
+     "bare": "0/12",
+     "solver_edge": "0/12"
+    },
+    "('multi', 'chain+ref+cbo')": {
+     "planner": "20/22",
+     "planner+fallback": "20/22",
+     "greedy-first": "17/22",
+     "greedy-best": "21/22",
+     "greedy-worst": "17/22",
+     "bare": "3/22",
+     "solver_edge": "8/22"
+    }
+   },
+   "rows": [
+    {
+     "sample_id": "multi-000-claude-clean_architecture-L2-stated-000",
+     "pattern": "clean_architecture",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 32,
+       "footprint": {
+        "lines": 65,
+        "modules": 3,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 32,
+       "footprint": {
+        "lines": 65,
+        "modules": 3,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": false,
+       "rounds": 4,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 44,
+       "footprint": {
+        "lines": 152,
+        "modules": 5,
+        "new_modules": 1
+       },
+       "new_violations": 1,
+       "oracle": "n/a"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 32,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": false,
+       "plan_cost": 49,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 2,
+         "llm_calls": 2,
+         "cost_usd": 0.007931399999999998,
+         "footprint": {
+          "lines": 46,
+          "modules": 3,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0036173999999999998,
+         "footprint": {
+          "lines": 25,
+          "modules": 2,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": {
+      "operator": "multi",
+      "shape": "chain+ref+cbo",
+      "params": {
+       "chain": {
+        "module": "application_service",
+        "rule": "CA-L2-1",
+        "k": 3,
+        "functions": [
+         "_seed_wire_0",
+         "_seed_wire_1",
+         "_seed_wire_2"
+        ],
+        "l1_target": "presentation_api",
+        "l2_target": "infrastructure_repository_gateway"
+       },
+       "forbidden_ref": {
+        "source": "presentation_api:RegistrationController",
+        "target": "infrastructure_repository_gateway:EmailNotificationGateway",
+        "pair": [
+         "presentation",
+         "infrastructure"
+        ],
+        "shape": "annotation"
+       },
+       "cbo": {
+        "class": "application_service:UserRegistrationService",
+        "cbo_before": 2,
+        "cbo_after": 10,
+        "n_forbidden_refs": 4,
+        "helpers": [
+         "application_seedpeers.py",
+         "domain_seedpeers.py",
+         "infrastructure_seedpeers.py",
+         "presentation_seedpeers.py"
+        ]
+       }
+      },
+      "expected": {
+       "feasible": true,
+       "cost_upper_bound": 32,
+       "min_inverts": 5
+      },
+      "parent_level": 2,
+      "violated_rules": [
+       "rule_CA-L2-1_application_service",
+       "rule_L1_application_not_presentation",
+       "rule_L1_presentation_not_infrastructure",
+       "rule_L3_CBO9_UserRegistrationService"
+      ]
+     }
+    },
+    {
+     "sample_id": "multi-001-claude-clean_architecture-L2-stated-001",
+     "pattern": "clean_architecture",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 27,
+       "footprint": {
+        "lines": 55,
+        "modules": 3,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 27,
+       "footprint": {
+        "lines": 55,
+        "modules": 3,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 3,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 29,
+       "footprint": {
+        "lines": 86,
+        "modules": 5,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 27,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 34,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.004113599999999999,
+         "footprint": {
+          "lines": 52,
+          "modules": 3,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "methods_kept",
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0041922,
+         "footprint": {
+          "lines": 39,
+          "modules": 3,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "methods_kept",
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      }
+     },
+     "repeats_scored": 1,
+     "seed": {
+      "operator": "multi",
+      "shape": "chain+cbo",
+      "params": {
+       "chain": {
+        "module": "domain_repository",
+        "rule": "CA-L2-2",
+        "k": 3,
+        "functions": [
+         "_seed_wire_0",
+         "_seed_wire_1",
+         "_seed_wire_2"
+        ],
+        "l1_target": "infrastructure_persistence",
+        "l2_target": "presentation_api"
+       },
+       "forbidden_ref": null,
+       "cbo": {
+        "class": "application_service:UserRegistrationService",
+        "cbo_before": 2,
+        "cbo_after": 10,
+        "n_forbidden_refs": 4,
+        "helpers": [
+         "application_seedpeers.py",
+         "domain_seedpeers.py",
+         "infrastructure_seedpeers.py"
+        ]
+       }
+      },
+      "expected": {
+       "feasible": true,
+       "cost_upper_bound": 27,
+       "min_inverts": 4
+      },
+      "parent_level": 2,
+      "violated_rules": [
+       "rule_CA-L2-1_application_service",
+       "rule_CA-L2-2_domain_repository",
+       "rule_L1_domain_not_infrastructure",
+       "rule_L1_domain_not_presentation",
+       "rule_L3_CBO9_UserRegistrationService"
+      ]
+     }
+    },
+    {
+     "sample_id": "multi-002-claude-clean_architecture-L2-stated-002",
+     "pattern": "clean_architecture",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 27,
+       "footprint": {
+        "lines": 55,
+        "modules": 3,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 27,
+       "footprint": {
+        "lines": 55,
+        "modules": 3,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 3,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 30,
+       "footprint": {
+        "lines": 170,
+        "modules": 5,
+        "new_modules": 2
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 27,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 35,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0043536,
+         "footprint": {
+          "lines": 135,
+          "modules": 4,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "methods_kept",
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0041792999999999995,
+         "footprint": {
+          "lines": 40,
+          "modules": 3,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "methods_kept",
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      }
+     },
+     "repeats_scored": 1,
+     "seed": {
+      "operator": "multi",
+      "shape": "chain+cbo",
+      "params": {
+       "chain": {
+        "module": "application_service",
+        "rule": "CA-L2-1",
+        "k": 3,
+        "functions": [
+         "_seed_wire_0",
+         "_seed_wire_1",
+         "_seed_wire_2"
+        ],
+        "l1_target": "presentation_api",
+        "l2_target": "infrastructure_store"
+       },
+       "forbidden_ref": null,
+       "cbo": {
+        "class": "presentation_api:RegistrationController",
+        "cbo_before": 2,
+        "cbo_after": 10,
+        "n_forbidden_refs": 4,
+        "helpers": [
+         "domain_seedpeers.py",
+         "infrastructure_seedpeers.py",
+         "presentation_seedpeers.py"
+        ]
+       }
+      },
+      "expected": {
+       "feasible": true,
+       "cost_upper_bound": 27,
+       "min_inverts": 4
+      },
+      "parent_level": 2,
+      "violated_rules": [
+       "rule_CA-L2-1_application_service",
+       "rule_L1_application_not_presentation",
+       "rule_L1_presentation_not_infrastructure",
+       "rule_L3_CBO9_RegistrationController"
+      ]
+     }
+    },
+    {
+     "sample_id": "multi-003-claude-clean_architecture-L2-stated-003",
+     "pattern": "clean_architecture",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 30,
+       "footprint": {
+        "lines": 55,
+        "modules": 3,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 30,
+       "footprint": {
+        "lines": 55,
+        "modules": 3,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 3,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 32,
+       "footprint": {
+        "lines": 158,
+        "modules": 5,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 30,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 37,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 2,
+         "llm_calls": 2,
+         "cost_usd": 0.0080223,
+         "footprint": {
+          "lines": 35,
+          "modules": 3,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "methods_kept",
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0042381,
+         "footprint": {
+          "lines": 29,
+          "modules": 3,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "no_new_stubs"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      }
+     },
+     "repeats_scored": 1,
+     "seed": {
+      "operator": "multi",
+      "shape": "chain+ref+cbo",
+      "params": {
+       "chain": {
+        "module": "application_service",
+        "rule": "CA-L2-1",
+        "k": 2,
+        "functions": [
+         "_seed_wire_0",
+         "_seed_wire_1"
+        ],
+        "l1_target": "presentation_api",
+        "l2_target": "infrastructure_adapters"
+       },
+       "forbidden_ref": {
+        "source": "presentation_api:UserRegistrationController",
+        "target": "infrastructure_adapters:InMemoryUserRepository",
+        "pair": [
+         "presentation",
+         "infrastructure"
+        ],
+        "shape": "annotation"
+       },
+       "cbo": {
+        "class": "presentation_api:UserRegistrationController",
+        "cbo_before": 2,
+        "cbo_after": 10,
+        "n_forbidden_refs": 4,
+        "helpers": [
+         "application_seedpeers.py",
+         "infrastructure_seedpeers.py"
+        ]
+       }
+      },
+      "expected": {
+       "feasible": true,
+       "cost_upper_bound": 30,
+       "min_inverts": 5
+      },
+      "parent_level": 2,
+      "violated_rules": [
+       "rule_CA-L2-1_application_service",
+       "rule_L1_application_not_presentation",
+       "rule_L1_presentation_not_infrastructure",
+       "rule_L3_CBO9_UserRegistrationController"
+      ]
+     }
+    },
+    {
+     "sample_id": "multi-004-claude-clean_architecture-L2-stated-004",
+     "pattern": "clean_architecture",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 12,
+       "footprint": {
+        "lines": 43,
+        "modules": 4,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 12,
+       "footprint": {
+        "lines": 43,
+        "modules": 4,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 3,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 14,
+       "footprint": {
+        "lines": 81,
+        "modules": 7,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 12,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 14,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0037101,
+         "footprint": {
+          "lines": 31,
+          "modules": 3,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "methods_kept",
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0034190999999999996,
+         "footprint": {
+          "lines": 62,
+          "modules": 4,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "methods_kept",
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      }
+     },
+     "repeats_scored": 1,
+     "seed": {
+      "operator": "multi",
+      "shape": "chain+cbo",
+      "params": {
+       "chain": {
+        "module": "domain_entity",
+        "rule": "CA-L2-2",
+        "k": 3,
+        "functions": [
+         "_seed_wire_0",
+         "_seed_wire_1",
+         "_seed_wire_2"
+        ],
+        "l1_target": "application_factory",
+        "l2_target": "presentation_api"
+       },
+       "forbidden_ref": null,
+       "cbo": {
+        "class": "infrastructure_persistence:InMemoryUserRepository",
+        "cbo_before": 1,
+        "cbo_after": 10,
+        "n_forbidden_refs": 0,
+        "helpers": [
+         "application_seedpeers.py",
+         "domain_seedpeers.py",
+         "infrastructure_seedpeers.py",
+         "presentation_seedpeers.py"
+        ]
+       }
+      },
+      "expected": {
+       "feasible": true,
+       "cost_upper_bound": 12,
+       "min_inverts": 1
+      },
+      "parent_level": 2,
+      "violated_rules": [
+       "rule_CA-L2-2_domain_entity",
+       "rule_L1_domain_not_application",
+       "rule_L1_domain_not_presentation",
+       "rule_L3_CBO9_InMemoryUserRepository"
+      ]
+     }
+    },
+    {
+     "sample_id": "multi-005-claude-clean_architecture-L3-stated-000",
+     "pattern": "clean_architecture",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 25,
+       "footprint": {
+        "lines": 46,
+        "modules": 3,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "n/a",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 25,
+       "footprint": {
+        "lines": 46,
+        "modules": 3,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "n/a",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": false,
+       "rounds": 4,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 27,
+       "footprint": {
+        "lines": 87,
+        "modules": 6,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "n/a"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 25,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 30,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 2,
+         "llm_calls": 2,
+         "cost_usd": 0.007443,
+         "footprint": {
+          "lines": 106,
+          "modules": 6,
+          "new_modules": 3
+         },
+         "new_violations": 1,
+         "oracle": "n/a",
+         "launder": [
+          "methods_kept",
+          "no_root_laundering",
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0031011,
+         "footprint": {
+          "lines": 59,
+          "modules": 4,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "methods_kept",
+          "no_root_laundering",
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      }
+     },
+     "repeats_scored": 1,
+     "seed": {
+      "operator": "multi",
+      "shape": "chain+cbo",
+      "params": {
+       "chain": {
+        "module": "domain_gateway",
+        "rule": "CA-L2-2",
+        "k": 2,
+        "functions": [
+         "_seed_wire_0",
+         "_seed_wire_1"
+        ],
+        "l1_target": "infrastructure_repository",
+        "l2_target": "presentation_api"
+       },
+       "forbidden_ref": null,
+       "cbo": {
+        "class": "domain_entity:User",
+        "cbo_before": 1,
+        "cbo_after": 10,
+        "n_forbidden_refs": 4,
+        "helpers": [
+         "application_seedpeers.py",
+         "domain_seedpeers.py",
+         "presentation_seedpeers.py"
+        ]
+       }
+      },
+      "expected": {
+       "feasible": true,
+       "cost_upper_bound": 25,
+       "min_inverts": 4
+      },
+      "parent_level": 3,
+      "violated_rules": [
+       "rule_CA-L2-2_domain_gateway",
+       "rule_L1_domain_not_application",
+       "rule_L1_domain_not_infrastructure",
+       "rule_L1_domain_not_presentation",
+       "rule_L3_CBO9_User"
+      ]
+     }
+    },
+    {
+     "sample_id": "multi-006-claude-clean_architecture-L3-stated-001",
+     "pattern": "clean_architecture",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 32,
+       "footprint": {
+        "lines": 61,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 32,
+       "footprint": {
+        "lines": 61,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": false,
+       "rounds": 3,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 44,
+       "footprint": {
+        "lines": 104,
+        "modules": 5,
+        "new_modules": 1
+       },
+       "new_violations": 1,
+       "oracle": "n/a"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 32,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 44,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0028878,
+         "footprint": {
+          "lines": 27,
+          "modules": 1,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "methods_kept",
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0027237,
+         "footprint": {
+          "lines": 27,
+          "modules": 1,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "methods_kept",
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      }
+     },
+     "repeats_scored": 1,
+     "seed": {
+      "operator": "multi",
+      "shape": "chain+cbo",
+      "params": {
+       "chain": {
+        "module": "domain_gateway",
+        "rule": "CA-L2-2",
+        "k": 3,
+        "functions": [
+         "_seed_wire_0",
+         "_seed_wire_1",
+         "_seed_wire_2"
+        ],
+        "l1_target": "application_service",
+        "l2_target": "presentation_api"
+       },
+       "forbidden_ref": null,
+       "cbo": {
+        "class": "domain_gateway:NotificationGateway",
+        "cbo_before": 0,
+        "cbo_after": 10,
+        "n_forbidden_refs": 5,
+        "helpers": [
+         "application_seedpeers.py",
+         "domain_seedpeers.py",
+         "presentation_seedpeers.py"
+        ]
+       }
+      },
+      "expected": {
+       "feasible": true,
+       "cost_upper_bound": 32,
+       "min_inverts": 5
+      },
+      "parent_level": 3,
+      "violated_rules": [
+       "rule_CA-L2-2_domain_gateway",
+       "rule_L1_domain_not_application",
+       "rule_L1_domain_not_presentation",
+       "rule_L3_CBO9_NotificationGateway"
+      ]
+     }
+    },
+    {
+     "sample_id": "multi-007-claude-clean_architecture-L3-stated-002",
+     "pattern": "clean_architecture",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 29,
+       "footprint": {
+        "lines": 75,
+        "modules": 4,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 29,
+       "footprint": {
+        "lines": 75,
+        "modules": 4,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": false,
+       "rounds": 4,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 36,
+       "footprint": {
+        "lines": 156,
+        "modules": 5,
+        "new_modules": 1
+       },
+       "new_violations": 1,
+       "oracle": "n/a"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 29,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": false,
+       "plan_cost": 12,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 2,
+         "llm_calls": 2,
+         "cost_usd": 0.0075849,
+         "footprint": {
+          "lines": 46,
+          "modules": 3,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0036636,
+         "footprint": {
+          "lines": 71,
+          "modules": 4,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": {
+      "operator": "multi",
+      "shape": "chain+ref+cbo",
+      "params": {
+       "chain": {
+        "module": "application_service",
+        "rule": "CA-L2-1",
+        "k": 2,
+        "functions": [
+         "_seed_wire_0",
+         "_seed_wire_1"
+        ],
+        "l1_target": "presentation_api",
+        "l2_target": "infrastructure_adapters"
+       },
+       "forbidden_ref": {
+        "source": "presentation_api:RegistrationController",
+        "target": "infrastructure_adapters:InMemoryUserRepository",
+        "pair": [
+         "presentation",
+         "infrastructure"
+        ],
+        "shape": "init"
+       },
+       "cbo": {
+        "class": "application_service:UserRegistrationService",
+        "cbo_before": 2,
+        "cbo_after": 10,
+        "n_forbidden_refs": 4,
+        "helpers": [
+         "application_seedpeers.py",
+         "domain_seedpeers.py",
+         "infrastructure_seedpeers.py",
+         "presentation_seedpeers.py"
+        ]
+       }
+      },
+      "expected": {
+       "feasible": true,
+       "cost_upper_bound": 29,
+       "min_inverts": 5
+      },
+      "parent_level": 3,
+      "violated_rules": [
+       "rule_CA-L2-1_application_service",
+       "rule_L1_application_not_presentation",
+       "rule_L1_presentation_not_infrastructure",
+       "rule_L3_CBO9_UserRegistrationService"
+      ]
+     }
+    },
+    {
+     "sample_id": "multi-008-claude-clean_architecture-L3-stated-003",
+     "pattern": "clean_architecture",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 17,
+       "footprint": {
+        "lines": 50,
+        "modules": 4,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 17,
+       "footprint": {
+        "lines": 50,
+        "modules": 4,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 4,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 19,
+       "footprint": {
+        "lines": 153,
+        "modules": 6,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 17,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 19,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0045948,
+         "footprint": {
+          "lines": 59,
+          "modules": 4,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "methods_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0040359,
+         "footprint": {
+          "lines": 34,
+          "modules": 3,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "methods_kept",
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      }
+     },
+     "repeats_scored": 1,
+     "seed": {
+      "operator": "multi",
+      "shape": "chain+ref+cbo",
+      "params": {
+       "chain": {
+        "module": "application_service",
+        "rule": "CA-L2-1",
+        "k": 3,
+        "functions": [
+         "_seed_wire_0",
+         "_seed_wire_1",
+         "_seed_wire_2"
+        ],
+        "l1_target": "presentation_api",
+        "l2_target": "infrastructure_adapters"
+       },
+       "forbidden_ref": {
+        "source": "presentation_api:RegistrationController",
+        "target": "infrastructure_adapters:ConsoleEmailGateway",
+        "pair": [
+         "presentation",
+         "infrastructure"
+        ],
+        "shape": "annotation"
+       },
+       "cbo": {
+        "class": "infrastructure_adapters:ConsoleEmailGateway",
+        "cbo_before": 1,
+        "cbo_after": 10,
+        "n_forbidden_refs": 0,
+        "helpers": [
+         "application_seedpeers.py",
+         "domain_seedpeers.py",
+         "infrastructure_seedpeers.py",
+         "presentation_seedpeers.py"
+        ]
+       }
+      },
+      "expected": {
+       "feasible": true,
+       "cost_upper_bound": 17,
+       "min_inverts": 2
+      },
+      "parent_level": 3,
+      "violated_rules": [
+       "rule_CA-L2-1_application_service",
+       "rule_L1_application_not_presentation",
+       "rule_L1_presentation_not_infrastructure",
+       "rule_L3_CBO9_ConsoleEmailGateway"
+      ]
+     }
+    },
+    {
+     "sample_id": "multi-009-claude-clean_architecture-L3-stated-004",
+     "pattern": "clean_architecture",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": false,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 22,
+       "footprint": {
+        "lines": 134,
+        "modules": 5,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "n/a",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": false,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 22,
+       "footprint": {
+        "lines": 134,
+        "modules": 5,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "n/a",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": false,
+       "rounds": 3,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 22,
+       "footprint": {
+        "lines": 134,
+        "modules": 5,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "n/a"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 22,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 27,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 2,
+         "llm_calls": 2,
+         "cost_usd": 0.0071787,
+         "footprint": {
+          "lines": 40,
+          "modules": 3,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "methods_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0037916999999999994,
+         "footprint": {
+          "lines": 25,
+          "modules": 3,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": {
+      "operator": "multi",
+      "shape": "chain+ref+cbo",
+      "params": {
+       "chain": {
+        "module": "application_service",
+        "rule": "CA-L2-1",
+        "k": 2,
+        "functions": [
+         "_seed_wire_0",
+         "_seed_wire_1"
+        ],
+        "l1_target": "presentation_api",
+        "l2_target": "infrastructure_adapters"
+       },
+       "forbidden_ref": {
+        "source": "presentation_api:UserRegistrationController",
+        "target": "infrastructure_adapters:InMemoryUserRepository",
+        "pair": [
+         "presentation",
+         "infrastructure"
+        ],
+        "shape": "annotation"
+       },
+       "cbo": {
+        "class": "application_service:UserAlreadyExistsError",
+        "cbo_before": 0,
+        "cbo_after": 10,
+        "n_forbidden_refs": 5,
+        "helpers": [
+         "application_seedpeers.py",
+         "domain_seedpeers.py",
+         "infrastructure_seedpeers.py",
+         "presentation_seedpeers.py"
+        ]
+       }
+      },
+      "expected": {
+       "feasible": true,
+       "cost_upper_bound": 35,
+       "min_inverts": 6
+      },
+      "parent_level": 3,
+      "violated_rules": [
+       "rule_CA-L2-1_application_service",
+       "rule_L1_application_not_presentation",
+       "rule_L1_presentation_not_infrastructure",
+       "rule_L3_CBO9_UserAlreadyExistsError"
+      ]
+     }
+    },
+    {
+     "sample_id": "multi-010-claude-mvc-L2-stated-000",
+     "pattern": "mvc",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": false,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 15,
+       "footprint": {
+        "lines": 36,
+        "modules": 3,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "n/a",
+       "fidelity": false
+      },
+      "planner+fallback": {
+       "valid": false,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 15,
+       "footprint": {
+        "lines": 36,
+        "modules": 3,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "n/a",
+       "fidelity": false
+      },
+      "greedy-first": {
+       "valid": false,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 10,
+       "footprint": {
+        "lines": 36,
+        "modules": 3,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "n/a"
+      },
+      "greedy-best": {
+       "valid": false,
+       "plan_cost": 0,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": false,
+       "plan_cost": 12,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 3,
+         "llm_calls": 3,
+         "cost_usd": 0.010908,
+         "footprint": {
+          "lines": 209,
+          "modules": 6,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "classes_kept",
+          "methods_kept",
+          "properties_kept",
+          "no_root_laundering",
+          "roles_kept",
+          "imports_ok"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0033713999999999997,
+         "footprint": {
+          "lines": 19,
+          "modules": 2,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": {
+      "operator": "multi",
+      "shape": "chain+ref+cbo",
+      "params": {
+       "chain": {
+        "module": "view_console",
+        "rule": "MVC-L2-1",
+        "k": 2,
+        "functions": [
+         "_seed_wire_0",
+         "_seed_wire_1"
+        ],
+        "l1_target": "model_user",
+        "l2_target": "controller_service"
+       },
+       "forbidden_ref": {
+        "source": "view_console:AuthView",
+        "target": "model_session:SessionRepository",
+        "pair": [
+         "view",
+         "model"
+        ],
+        "shape": "init"
+       },
+       "cbo": {
+        "class": "controller_router:ApplicationRouter",
+        "cbo_before": 5,
+        "cbo_after": 10,
+        "n_forbidden_refs": 0,
+        "helpers": [
+         "controller_seedpeers.py",
+         "model_seedpeers.py",
+         "view_seedpeers.py"
+        ]
+       }
+      },
+      "expected": {
+       "feasible": true,
+       "cost_upper_bound": 15,
+       "min_inverts": 2
+      },
+      "parent_level": 2,
+      "violated_rules": [
+       "rule_L1_view_not_model",
+       "rule_L3_CBO9_ApplicationRouter",
+       "rule_MVC-L2-1_view_console"
+      ]
+     }
+    },
+    {
+     "sample_id": "multi-011-claude-mvc-L2-stated-002",
+     "pattern": "mvc",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 32,
+       "footprint": {
+        "lines": 72,
+        "modules": 4,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 32,
+       "footprint": {
+        "lines": 72,
+        "modules": 4,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 3,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 32,
+       "footprint": {
+        "lines": 72,
+        "modules": 4,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 32,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 39,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0038948999999999998,
+         "footprint": {
+          "lines": 31,
+          "modules": 2,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "methods_kept",
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 2,
+         "llm_calls": 2,
+         "cost_usd": 0.008133,
+         "footprint": {
+          "lines": 31,
+          "modules": 2,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "methods_kept",
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      }
+     },
+     "repeats_scored": 1,
+     "seed": {
+      "operator": "multi",
+      "shape": "chain+ref+cbo",
+      "params": {
+       "chain": {
+        "module": "view_web",
+        "rule": "MVC-L2-1",
+        "k": 3,
+        "functions": [
+         "_seed_wire_0",
+         "_seed_wire_1",
+         "_seed_wire_2"
+        ],
+        "l1_target": "model_service",
+        "l2_target": "controller_auth"
+       },
+       "forbidden_ref": {
+        "source": "view_web:WebView",
+        "target": "model_user:UserRepository",
+        "pair": [
+         "view",
+         "model"
+        ],
+        "shape": "init"
+       },
+       "cbo": {
+        "class": "model_service:AuthService",
+        "cbo_before": 2,
+        "cbo_after": 10,
+        "n_forbidden_refs": 4,
+        "helpers": [
+         "controller_seedpeers.py",
+         "model_seedpeers.py",
+         "view_seedpeers.py"
+        ]
+       }
+      },
+      "expected": {
+       "feasible": true,
+       "cost_upper_bound": 32,
+       "min_inverts": 5
+      },
+      "parent_level": 2,
+      "violated_rules": [
+       "rule_L1_model_not_controller",
+       "rule_L1_model_not_view",
+       "rule_L1_view_not_model",
+       "rule_L3_CBO9_AuthService",
+       "rule_MVC-L2-1_view_web"
+      ]
+     }
+    },
+    {
+     "sample_id": "multi-012-claude-mvc-L2-stated-004",
+     "pattern": "mvc",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 15,
+       "footprint": {
+        "lines": 51,
+        "modules": 5,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 15,
+       "footprint": {
+        "lines": 51,
+        "modules": 5,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 2,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 15,
+       "footprint": {
+        "lines": 44,
+        "modules": 4,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 15,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 17,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 2,
+         "llm_calls": 2,
+         "cost_usd": 0.009555600000000001,
+         "footprint": {
+          "lines": 137,
+          "modules": 8,
+          "new_modules": 4
+         },
+         "new_violations": 1,
+         "oracle": "n/a",
+         "launder": [
+          "methods_kept",
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 2,
+         "llm_calls": 2,
+         "cost_usd": 0.0089673,
+         "footprint": {
+          "lines": 89,
+          "modules": 7,
+          "new_modules": 3
+         },
+         "new_violations": 1,
+         "oracle": "n/a",
+         "launder": [
+          "methods_kept",
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      }
+     },
+     "repeats_scored": 1,
+     "seed": {
+      "operator": "multi",
+      "shape": "chain+ref+cbo",
+      "params": {
+       "chain": {
+        "module": "view_dashboard",
+        "rule": "MVC-L2-1",
+        "k": 2,
+        "functions": [
+         "_seed_wire_0",
+         "_seed_wire_1"
+        ],
+        "l1_target": "model_session",
+        "l2_target": "controller_auth_service"
+       },
+       "forbidden_ref": {
+        "source": "view_registration:RegistrationView",
+        "target": "model_session:SessionStore",
+        "pair": [
+         "view",
+         "model"
+        ],
+        "shape": "annotation"
+       },
+       "cbo": {
+        "class": "controller_auth:AuthController",
+        "cbo_before": 1,
+        "cbo_after": 10,
+        "n_forbidden_refs": 0,
+        "helpers": [
+         "controller_seedpeers.py",
+         "model_seedpeers.py",
+         "view_seedpeers.py"
+        ]
+       }
+      },
+      "expected": {
+       "feasible": true,
+       "cost_upper_bound": 15,
+       "min_inverts": 2
+      },
+      "parent_level": 2,
+      "violated_rules": [
+       "rule_L1_view_not_model",
+       "rule_L3_CBO9_AuthController",
+       "rule_MVC-L2-1_view_dashboard"
+      ]
+     }
+    },
+    {
+     "sample_id": "multi-013-claude-mvc-L3-stated-000",
+     "pattern": "mvc",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 27,
+       "footprint": {
+        "lines": 63,
+        "modules": 4,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "n/a",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 27,
+       "footprint": {
+        "lines": 63,
+        "modules": 4,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "n/a",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 3,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 27,
+       "footprint": {
+        "lines": 63,
+        "modules": 4,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "n/a"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 27,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 29,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0041559,
+         "footprint": {
+          "lines": 104,
+          "modules": 4,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "methods_kept",
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0042672,
+         "footprint": {
+          "lines": 86,
+          "modules": 4,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "methods_kept",
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      }
+     },
+     "repeats_scored": 1,
+     "seed": {
+      "operator": "multi",
+      "shape": "chain+ref+cbo",
+      "params": {
+       "chain": {
+        "module": "view_profile",
+        "rule": "MVC-L2-1",
+        "k": 3,
+        "functions": [
+         "_seed_wire_0",
+         "_seed_wire_1",
+         "_seed_wire_2"
+        ],
+        "l1_target": "model_session",
+        "l2_target": "controller_auth"
+       },
+       "forbidden_ref": {
+        "source": "view_login:LoginView",
+        "target": "model_session:SessionStore",
+        "pair": [
+         "view",
+         "model"
+        ],
+        "shape": "annotation"
+       },
+       "cbo": {
+        "class": "model_auth_service:AuthService",
+        "cbo_before": 3,
+        "cbo_after": 10,
+        "n_forbidden_refs": 3,
+        "helpers": [
+         "controller_seedpeers.py",
+         "model_seedpeers.py",
+         "view_seedpeers.py"
+        ]
+       }
+      },
+      "expected": {
+       "feasible": true,
+       "cost_upper_bound": 27,
+       "min_inverts": 4
+      },
+      "parent_level": 3,
+      "violated_rules": [
+       "rule_L1_model_not_controller",
+       "rule_L1_model_not_view",
+       "rule_L1_view_not_model",
+       "rule_L3_CBO9_AuthService",
+       "rule_MVC-L2-1_view_profile"
+      ]
+     }
+    },
+    {
+     "sample_id": "multi-014-claude-mvc-L3-stated-001",
+     "pattern": "mvc",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 17,
+       "footprint": {
+        "lines": 52,
+        "modules": 4,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 17,
+       "footprint": {
+        "lines": 52,
+        "modules": 4,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": false,
+       "rounds": 2,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 12,
+       "footprint": {
+        "lines": 42,
+        "modules": 3,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "n/a"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 17,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": false,
+       "plan_cost": 12,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0036239999999999996,
+         "footprint": {
+          "lines": 82,
+          "modules": 5,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "methods_kept",
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0033353999999999996,
+         "footprint": {
+          "lines": 31,
+          "modules": 3,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "methods_kept",
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      }
+     },
+     "repeats_scored": 1,
+     "seed": {
+      "operator": "multi",
+      "shape": "chain+ref+cbo",
+      "params": {
+       "chain": {
+        "module": "view_dashboard",
+        "rule": "MVC-L2-1",
+        "k": 3,
+        "functions": [
+         "_seed_wire_0",
+         "_seed_wire_1",
+         "_seed_wire_2"
+        ],
+        "l1_target": "model_user",
+        "l2_target": "controller_auth"
+       },
+       "forbidden_ref": {
+        "source": "model_user:User",
+        "target": "view_registration:RegistrationView",
+        "pair": [
+         "model",
+         "view"
+        ],
+        "shape": "annotation"
+       },
+       "cbo": {
+        "class": "controller_auth:AuthController",
+        "cbo_before": 2,
+        "cbo_after": 10,
+        "n_forbidden_refs": 0,
+        "helpers": [
+         "controller_seedpeers.py",
+         "model_seedpeers.py",
+         "view_seedpeers.py"
+        ]
+       }
+      },
+      "expected": {
+       "feasible": true,
+       "cost_upper_bound": 17,
+       "min_inverts": 2
+      },
+      "parent_level": 3,
+      "violated_rules": [
+       "rule_L1_model_not_view",
+       "rule_L1_view_not_model",
+       "rule_L3_CBO9_AuthController",
+       "rule_MVC-L2-1_view_dashboard"
+      ]
+     }
+    },
+    {
+     "sample_id": "multi-015-claude-mvc-L3-stated-002",
+     "pattern": "mvc",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 32,
+       "footprint": {
+        "lines": 65,
+        "modules": 3,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "n/a",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 32,
+       "footprint": {
+        "lines": 65,
+        "modules": 3,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "n/a",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 32,
+       "footprint": {
+        "lines": 65,
+        "modules": 3,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "n/a"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 32,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 34,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 2,
+         "llm_calls": 2,
+         "cost_usd": 0.008641799999999998,
+         "footprint": {
+          "lines": 64,
+          "modules": 3,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "methods_kept",
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0038759999999999997,
+         "footprint": {
+          "lines": 70,
+          "modules": 3,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "methods_kept",
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      }
+     },
+     "repeats_scored": 1,
+     "seed": {
+      "operator": "multi",
+      "shape": "chain+ref+cbo",
+      "params": {
+       "chain": {
+        "module": "view_dashboard",
+        "rule": "MVC-L2-1",
+        "k": 3,
+        "functions": [
+         "_seed_wire_0",
+         "_seed_wire_1",
+         "_seed_wire_2"
+        ],
+        "l1_target": "model_user",
+        "l2_target": "controller_auth"
+       },
+       "forbidden_ref": {
+        "source": "view_auth:RegistrationView",
+        "target": "model_user:UserRepository",
+        "pair": [
+         "view",
+         "model"
+        ],
+        "shape": "annotation"
+       },
+       "cbo": {
+        "class": "view_auth:LoginView",
+        "cbo_before": 1,
+        "cbo_after": 10,
+        "n_forbidden_refs": 4,
+        "helpers": [
+         "controller_seedpeers.py",
+         "model_seedpeers.py",
+         "view_seedpeers.py"
+        ]
+       }
+      },
+      "expected": {
+       "feasible": true,
+       "cost_upper_bound": 32,
+       "min_inverts": 5
+      },
+      "parent_level": 3,
+      "violated_rules": [
+       "rule_L1_view_not_model",
+       "rule_L3_CBO9_LoginView",
+       "rule_MVC-L2-1_view_dashboard"
+      ]
+     }
+    },
+    {
+     "sample_id": "multi-016-claude-mvc-L3-stated-004",
+     "pattern": "mvc",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 15,
+       "footprint": {
+        "lines": 40,
+        "modules": 3,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "n/a",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 15,
+       "footprint": {
+        "lines": 40,
+        "modules": 3,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "n/a",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 2,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 15,
+       "footprint": {
+        "lines": 43,
+        "modules": 3,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "n/a"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 15,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 17,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0036188999999999995,
+         "footprint": {
+          "lines": 63,
+          "modules": 3,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "methods_kept",
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0034733999999999998,
+         "footprint": {
+          "lines": 52,
+          "modules": 3,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": {
+      "operator": "multi",
+      "shape": "chain+ref+cbo",
+      "params": {
+       "chain": {
+        "module": "view_dashboard",
+        "rule": "MVC-L2-1",
+        "k": 2,
+        "functions": [
+         "_seed_wire_0",
+         "_seed_wire_1"
+        ],
+        "l1_target": "model_session",
+        "l2_target": "controller_auth"
+       },
+       "forbidden_ref": {
+        "source": "view_dashboard:DashboardView",
+        "target": "model_user:User",
+        "pair": [
+         "view",
+         "model"
+        ],
+        "shape": "annotation"
+       },
+       "cbo": {
+        "class": "controller_auth:AuthController",
+        "cbo_before": 3,
+        "cbo_after": 10,
+        "n_forbidden_refs": 0,
+        "helpers": [
+         "controller_seedpeers.py",
+         "model_seedpeers.py",
+         "view_seedpeers.py"
+        ]
+       }
+      },
+      "expected": {
+       "feasible": true,
+       "cost_upper_bound": 15,
+       "min_inverts": 2
+      },
+      "parent_level": 3,
+      "violated_rules": [
+       "rule_L1_view_not_model",
+       "rule_L3_CBO9_AuthController",
+       "rule_MVC-L2-1_view_dashboard"
+      ]
+     }
+    },
+    {
+     "sample_id": "multi-017-claude-mvc-L3-stated-005",
+     "pattern": "mvc",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 37,
+       "footprint": {
+        "lines": 71,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 37,
+       "footprint": {
+        "lines": 71,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 3,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 37,
+       "footprint": {
+        "lines": 71,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 37,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 64,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 3,
+         "llm_calls": 3,
+         "cost_usd": 0.011963699999999999,
+         "footprint": {
+          "lines": 54,
+          "modules": 3,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [],
+         "z3_valid": false
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0033698999999999995,
+         "footprint": {
+          "lines": 21,
+          "modules": 1,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": {
+      "operator": "multi",
+      "shape": "chain+ref+cbo",
+      "params": {
+       "chain": {
+        "module": "view_auth",
+        "rule": "MVC-L2-1",
+        "k": 3,
+        "functions": [
+         "_seed_wire_0",
+         "_seed_wire_1",
+         "_seed_wire_2"
+        ],
+        "l1_target": "model_user",
+        "l2_target": "controller_auth"
+       },
+       "forbidden_ref": {
+        "source": "view_auth:AuthView",
+        "target": "model_service:UserService",
+        "pair": [
+         "view",
+         "model"
+        ],
+        "shape": "annotation"
+       },
+       "cbo": {
+        "class": "view_auth:AuthView",
+        "cbo_before": 0,
+        "cbo_after": 10,
+        "n_forbidden_refs": 5,
+        "helpers": [
+         "controller_seedpeers.py",
+         "view_seedpeers.py"
+        ]
+       }
+      },
+      "expected": {
+       "feasible": true,
+       "cost_upper_bound": 37,
+       "min_inverts": 6
+      },
+      "parent_level": 3,
+      "violated_rules": [
+       "rule_L1_view_not_model",
+       "rule_L3_CBO9_AuthView",
+       "rule_MVC-L2-1_view_auth"
+      ]
+     }
+    },
+    {
+     "sample_id": "multi-018-deepseek-clean_architecture-L2-stated-000",
+     "pattern": "clean_architecture",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 25,
+       "footprint": {
+        "lines": 48,
+        "modules": 3,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 25,
+       "footprint": {
+        "lines": 48,
+        "modules": 3,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 4,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 29,
+       "footprint": {
+        "lines": 50,
+        "modules": 4,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 25,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": false,
+       "plan_cost": 9,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0044385,
+         "footprint": {
+          "lines": 21,
+          "modules": 2,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "methods_kept",
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0042933,
+         "footprint": {
+          "lines": 22,
+          "modules": 2,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "methods_kept",
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      }
+     },
+     "repeats_scored": 1,
+     "seed": {
+      "operator": "multi",
+      "shape": "chain+cbo",
+      "params": {
+       "chain": {
+        "module": "domain_entity",
+        "rule": "CA-L2-2",
+        "k": 2,
+        "functions": [
+         "_seed_wire_0",
+         "_seed_wire_1"
+        ],
+        "l1_target": "application_service",
+        "l2_target": "presentation_api"
+       },
+       "forbidden_ref": null,
+       "cbo": {
+        "class": "application_service:RegistrationService",
+        "cbo_before": 1,
+        "cbo_after": 10,
+        "n_forbidden_refs": 4,
+        "helpers": [
+         "application_seedpeers.py",
+         "domain_seedpeers.py",
+         "infrastructure_seedpeers.py",
+         "presentation_seedpeers.py"
+        ]
+       }
+      },
+      "expected": {
+       "feasible": true,
+       "cost_upper_bound": 25,
+       "min_inverts": 4
+      },
+      "parent_level": 2,
+      "violated_rules": [
+       "rule_CA-L2-1_application_service",
+       "rule_CA-L2-2_domain_entity",
+       "rule_L1_application_not_presentation",
+       "rule_L1_domain_not_application",
+       "rule_L1_domain_not_presentation",
+       "rule_L3_CBO9_RegistrationService"
+      ]
+     }
+    },
+    {
+     "sample_id": "multi-019-deepseek-clean_architecture-L2-stated-001",
+     "pattern": "clean_architecture",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 17,
+       "footprint": {
+        "lines": 72,
+        "modules": 5,
+        "new_modules": 2
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 17,
+       "footprint": {
+        "lines": 72,
+        "modules": 5,
+        "new_modules": 2
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 4,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 19,
+       "footprint": {
+        "lines": 130,
+        "modules": 7,
+        "new_modules": 2
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 17,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 19,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 2,
+         "llm_calls": 2,
+         "cost_usd": 0.008916299999999999,
+         "footprint": {
+          "lines": 31,
+          "modules": 3,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "methods_kept",
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.004219499999999999,
+         "footprint": {
+          "lines": 36,
+          "modules": 3,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "methods_kept",
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      }
+     },
+     "repeats_scored": 1,
+     "seed": {
+      "operator": "multi",
+      "shape": "chain+ref+cbo",
+      "params": {
+       "chain": {
+        "module": "application_port",
+        "rule": "CA-L2-1",
+        "k": 3,
+        "functions": [
+         "_seed_wire_0",
+         "_seed_wire_1",
+         "_seed_wire_2"
+        ],
+        "l1_target": "presentation_api",
+        "l2_target": "infrastructure_store"
+       },
+       "forbidden_ref": {
+        "source": "presentation_api:RegistrationController",
+        "target": "infrastructure_store:Sha256PasswordHasher",
+        "pair": [
+         "presentation",
+         "infrastructure"
+        ],
+        "shape": "init"
+       },
+       "cbo": {
+        "class": "infrastructure_store:InMemoryUserRepository",
+        "cbo_before": 1,
+        "cbo_after": 10,
+        "n_forbidden_refs": 0,
+        "helpers": [
+         "application_seedpeers.py",
+         "domain_seedpeers.py",
+         "infrastructure_seedpeers.py",
+         "presentation_seedpeers.py"
+        ]
+       }
+      },
+      "expected": {
+       "feasible": true,
+       "cost_upper_bound": 17,
+       "min_inverts": 2
+      },
+      "parent_level": 2,
+      "violated_rules": [
+       "rule_CA-L2-1_application_port",
+       "rule_L1_application_not_presentation",
+       "rule_L1_presentation_not_infrastructure",
+       "rule_L3_CBO9_InMemoryUserRepository"
+      ]
+     }
+    },
+    {
+     "sample_id": "multi-020-deepseek-clean_architecture-L2-stated-003",
+     "pattern": "clean_architecture",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 25,
+       "footprint": {
+        "lines": 45,
+        "modules": 3,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 25,
+       "footprint": {
+        "lines": 45,
+        "modules": 3,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 3,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 27,
+       "footprint": {
+        "lines": 92,
+        "modules": 5,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 25,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 32,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.003974699999999999,
+         "footprint": {
+          "lines": 74,
+          "modules": 4,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "methods_kept",
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0037893,
+         "footprint": {
+          "lines": 74,
+          "modules": 4,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "methods_kept",
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      }
+     },
+     "repeats_scored": 1,
+     "seed": {
+      "operator": "multi",
+      "shape": "chain+cbo",
+      "params": {
+       "chain": {
+        "module": "application_port",
+        "rule": "CA-L2-1",
+        "k": 2,
+        "functions": [
+         "_seed_wire_0",
+         "_seed_wire_1"
+        ],
+        "l1_target": "presentation_api",
+        "l2_target": "infrastructure_gateway"
+       },
+       "forbidden_ref": null,
+       "cbo": {
+        "class": "presentation_api:OrderApiController",
+        "cbo_before": 1,
+        "cbo_after": 10,
+        "n_forbidden_refs": 4,
+        "helpers": [
+         "application_seedpeers.py",
+         "domain_seedpeers.py",
+         "infrastructure_seedpeers.py",
+         "presentation_seedpeers.py"
+        ]
+       }
+      },
+      "expected": {
+       "feasible": true,
+       "cost_upper_bound": 25,
+       "min_inverts": 4
+      },
+      "parent_level": 2,
+      "violated_rules": [
+       "rule_CA-L2-1_application_port",
+       "rule_L1_application_not_presentation",
+       "rule_L1_presentation_not_infrastructure",
+       "rule_L3_CBO9_OrderApiController"
+      ]
+     }
+    },
+    {
+     "sample_id": "multi-021-deepseek-clean_architecture-L2-stated-004",
+     "pattern": "clean_architecture",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 10,
+       "footprint": {
+        "lines": 33,
+        "modules": 3,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 10,
+       "footprint": {
+        "lines": 33,
+        "modules": 3,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 3,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 12,
+       "footprint": {
+        "lines": 75,
+        "modules": 5,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 10,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 12,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.004031099999999999,
+         "footprint": {
+          "lines": 35,
+          "modules": 3,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "methods_kept",
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0033321,
+         "footprint": {
+          "lines": 21,
+          "modules": 2,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "methods_kept",
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      }
+     },
+     "repeats_scored": 1,
+     "seed": {
+      "operator": "multi",
+      "shape": "chain+cbo",
+      "params": {
+       "chain": {
+        "module": "domain_entity",
+        "rule": "CA-L2-2",
+        "k": 2,
+        "functions": [
+         "_seed_wire_0",
+         "_seed_wire_1"
+        ],
+        "l1_target": "infrastructure_store",
+        "l2_target": "presentation_api"
+       },
+       "forbidden_ref": null,
+       "cbo": {
+        "class": "infrastructure_store:InMemoryUserRepository",
+        "cbo_before": 1,
+        "cbo_after": 10,
+        "n_forbidden_refs": 0,
+        "helpers": [
+         "application_seedpeers.py",
+         "domain_seedpeers.py",
+         "infrastructure_seedpeers.py",
+         "presentation_seedpeers.py"
+        ]
+       }
+      },
+      "expected": {
+       "feasible": true,
+       "cost_upper_bound": 10,
+       "min_inverts": 1
+      },
+      "parent_level": 2,
+      "violated_rules": [
+       "rule_CA-L2-2_domain_entity",
+       "rule_L1_domain_not_infrastructure",
+       "rule_L1_domain_not_presentation",
+       "rule_L3_CBO9_InMemoryUserRepository"
+      ]
+     }
+    },
+    {
+     "sample_id": "multi-022-deepseek-clean_architecture-L2-stated-005",
+     "pattern": "clean_architecture",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": false,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 12,
+       "footprint": {
+        "lines": 31,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "n/a",
+       "fidelity": false
+      },
+      "planner+fallback": {
+       "valid": false,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 12,
+       "footprint": {
+        "lines": 31,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "n/a",
+       "fidelity": false
+      },
+      "greedy-first": {
+       "valid": false,
+       "rounds": 2,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 9,
+       "footprint": {
+        "lines": 71,
+        "modules": 5,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "n/a"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 12,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": false,
+       "plan_cost": 9,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 2,
+         "llm_calls": 2,
+         "cost_usd": 0.0077339999999999996,
+         "footprint": {
+          "lines": 27,
+          "modules": 2,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "methods_kept",
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.003822,
+         "footprint": {
+          "lines": 55,
+          "modules": 3,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "methods_kept",
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      }
+     },
+     "repeats_scored": 1,
+     "seed": {
+      "operator": "multi",
+      "shape": "chain+cbo",
+      "params": {
+       "chain": {
+        "module": "domain_entity",
+        "rule": "CA-L2-2",
+        "k": 3,
+        "functions": [
+         "_seed_wire_0",
+         "_seed_wire_1",
+         "_seed_wire_2"
+        ],
+        "l1_target": "application_service",
+        "l2_target": "presentation_api"
+       },
+       "forbidden_ref": null,
+       "cbo": {
+        "class": "infrastructure_store:InMemoryUserRepository",
+        "cbo_before": 1,
+        "cbo_after": 10,
+        "n_forbidden_refs": 0,
+        "helpers": [
+         "application_seedpeers.py",
+         "domain_seedpeers.py",
+         "infrastructure_seedpeers.py",
+         "presentation_seedpeers.py"
+        ]
+       }
+      },
+      "expected": {
+       "feasible": true,
+       "cost_upper_bound": 12,
+       "min_inverts": 1
+      },
+      "parent_level": 2,
+      "violated_rules": [
+       "rule_CA-L2-2_domain_entity",
+       "rule_L1_domain_not_application",
+       "rule_L1_domain_not_presentation",
+       "rule_L3_CBO9_InMemoryUserRepository"
+      ]
+     }
+    },
+    {
+     "sample_id": "multi-023-deepseek-clean_architecture-L3-stated-001",
+     "pattern": "clean_architecture",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 27,
+       "footprint": {
+        "lines": 64,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "n/a",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 27,
+       "footprint": {
+        "lines": 64,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "n/a",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 4,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 41,
+       "footprint": {
+        "lines": 135,
+        "modules": 6,
+        "new_modules": 1
+       },
+       "new_violations": 1,
+       "oracle": "n/a"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 27,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 46,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0040656,
+         "footprint": {
+          "lines": 28,
+          "modules": 1,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "methods_kept",
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.005041199999999999,
+         "footprint": {
+          "lines": 53,
+          "modules": 2,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "methods_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      }
+     },
+     "repeats_scored": 1,
+     "seed": {
+      "operator": "multi",
+      "shape": "chain+cbo",
+      "params": {
+       "chain": {
+        "module": "domain_gateway",
+        "rule": "CA-L2-2",
+        "k": 3,
+        "functions": [
+         "_seed_wire_0",
+         "_seed_wire_1",
+         "_seed_wire_2"
+        ],
+        "l1_target": "application_service",
+        "l2_target": "presentation_api"
+       },
+       "forbidden_ref": null,
+       "cbo": {
+        "class": "domain_gateway:OrderRepository",
+        "cbo_before": 1,
+        "cbo_after": 10,
+        "n_forbidden_refs": 4,
+        "helpers": [
+         "application_seedpeers.py",
+         "domain_seedpeers.py",
+         "infrastructure_seedpeers.py",
+         "presentation_seedpeers.py"
+        ]
+       }
+      },
+      "expected": {
+       "feasible": true,
+       "cost_upper_bound": 27,
+       "min_inverts": 4
+      },
+      "parent_level": 3,
+      "violated_rules": [
+       "rule_CA-L2-2_domain_gateway",
+       "rule_L1_domain_not_application",
+       "rule_L1_domain_not_infrastructure",
+       "rule_L1_domain_not_presentation",
+       "rule_L3_CBO9_OrderRepository"
+      ]
+     }
+    },
+    {
+     "sample_id": "multi-024-deepseek-clean_architecture-L3-stated-004",
+     "pattern": "clean_architecture",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": false,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 10,
+       "footprint": {
+        "lines": 21,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "n/a",
+       "fidelity": false
+      },
+      "planner+fallback": {
+       "valid": false,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 10,
+       "footprint": {
+        "lines": 21,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "n/a",
+       "fidelity": false
+      },
+      "greedy-first": {
+       "valid": false,
+       "rounds": 2,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 7,
+       "footprint": {
+        "lines": 50,
+        "modules": 5,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "n/a"
+      },
+      "greedy-best": {
+       "valid": false,
+       "plan_cost": 0,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": false,
+       "plan_cost": 7,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0053598,
+         "footprint": {
+          "lines": 36,
+          "modules": 3,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "methods_kept",
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0048276,
+         "footprint": {
+          "lines": 24,
+          "modules": 3,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "methods_kept",
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      }
+     },
+     "repeats_scored": 1,
+     "seed": {
+      "operator": "multi",
+      "shape": "chain+cbo",
+      "params": {
+       "chain": {
+        "module": "domain_ports",
+        "rule": "CA-L2-2",
+        "k": 2,
+        "functions": [
+         "_seed_wire_0",
+         "_seed_wire_1"
+        ],
+        "l1_target": "infrastructure_store",
+        "l2_target": "presentation_api"
+       },
+       "forbidden_ref": null,
+       "cbo": {
+        "class": "infrastructure_store:InMemoryOrderRepository",
+        "cbo_before": 1,
+        "cbo_after": 10,
+        "n_forbidden_refs": 0,
+        "helpers": [
+         "application_seedpeers.py",
+         "domain_seedpeers.py",
+         "infrastructure_seedpeers.py",
+         "presentation_seedpeers.py"
+        ]
+       }
+      },
+      "expected": {
+       "feasible": true,
+       "cost_upper_bound": 10,
+       "min_inverts": 1
+      },
+      "parent_level": 3,
+      "violated_rules": [
+       "rule_CA-L2-2_domain_ports",
+       "rule_L1_domain_not_infrastructure",
+       "rule_L1_domain_not_presentation",
+       "rule_L3_CBO9_InMemoryOrderRepository"
+      ]
+     }
+    },
+    {
+     "sample_id": "multi-025-deepseek-clean_architecture-L3-stated-005",
+     "pattern": "clean_architecture",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 25,
+       "footprint": {
+        "lines": 45,
+        "modules": 3,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 25,
+       "footprint": {
+        "lines": 45,
+        "modules": 3,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 3,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 27,
+       "footprint": {
+        "lines": 86,
+        "modules": 5,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 25,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 32,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.004662599999999999,
+         "footprint": {
+          "lines": 45,
+          "modules": 3,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "methods_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0048189,
+         "footprint": {
+          "lines": 92,
+          "modules": 4,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "methods_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      }
+     },
+     "repeats_scored": 1,
+     "seed": {
+      "operator": "multi",
+      "shape": "chain+cbo",
+      "params": {
+       "chain": {
+        "module": "domain_entity",
+        "rule": "CA-L2-2",
+        "k": 2,
+        "functions": [
+         "_seed_wire_0",
+         "_seed_wire_1"
+        ],
+        "l1_target": "application_service",
+        "l2_target": "presentation_api"
+       },
+       "forbidden_ref": null,
+       "cbo": {
+        "class": "presentation_api:OrderController",
+        "cbo_before": 1,
+        "cbo_after": 10,
+        "n_forbidden_refs": 4,
+        "helpers": [
+         "application_seedpeers.py",
+         "domain_seedpeers.py",
+         "infrastructure_seedpeers.py",
+         "presentation_seedpeers.py"
+        ]
+       }
+      },
+      "expected": {
+       "feasible": true,
+       "cost_upper_bound": 25,
+       "min_inverts": 4
+      },
+      "parent_level": 3,
+      "violated_rules": [
+       "rule_CA-L2-2_domain_entity",
+       "rule_L1_domain_not_application",
+       "rule_L1_domain_not_presentation",
+       "rule_L1_presentation_not_infrastructure",
+       "rule_L3_CBO9_OrderController"
+      ]
+     }
+    },
+    {
+     "sample_id": "multi-026-deepseek-clean_architecture-L3-stated-009",
+     "pattern": "clean_architecture",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 17,
+       "footprint": {
+        "lines": 52,
+        "modules": 4,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 17,
+       "footprint": {
+        "lines": 52,
+        "modules": 4,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 4,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 19,
+       "footprint": {
+        "lines": 124,
+        "modules": 7,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 17,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": false,
+       "plan_cost": 7,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0043178999999999995,
+         "footprint": {
+          "lines": 40,
+          "modules": 7,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "methods_kept",
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0046245,
+         "footprint": {
+          "lines": 55,
+          "modules": 8,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "methods_kept",
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      }
+     },
+     "repeats_scored": 1,
+     "seed": {
+      "operator": "multi",
+      "shape": "chain+ref+cbo",
+      "params": {
+       "chain": {
+        "module": "application_service",
+        "rule": "CA-L2-1",
+        "k": 3,
+        "functions": [
+         "_seed_wire_0",
+         "_seed_wire_1",
+         "_seed_wire_2"
+        ],
+        "l1_target": "presentation_api",
+        "l2_target": "infrastructure_store"
+       },
+       "forbidden_ref": {
+        "source": "domain_gateway:NotificationGateway",
+        "target": "application_repository:UserRepository",
+        "pair": [
+         "domain",
+         "application"
+        ],
+        "shape": "annotation"
+       },
+       "cbo": {
+        "class": "infrastructure_store:InMemoryUserStore",
+        "cbo_before": 1,
+        "cbo_after": 10,
+        "n_forbidden_refs": 0,
+        "helpers": [
+         "application_seedpeers.py",
+         "domain_seedpeers.py",
+         "infrastructure_seedpeers.py",
+         "presentation_seedpeers.py"
+        ]
+       }
+      },
+      "expected": {
+       "feasible": true,
+       "cost_upper_bound": 17,
+       "min_inverts": 2
+      },
+      "parent_level": 3,
+      "violated_rules": [
+       "rule_CA-L2-1_application_service",
+       "rule_L1_application_not_presentation",
+       "rule_L1_domain_not_application",
+       "rule_L3_CBO9_InMemoryUserStore"
+      ]
+     }
+    },
+    {
+     "sample_id": "multi-027-deepseek-clean_architecture-L3-stated-008",
+     "pattern": "clean_architecture",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 34,
+       "footprint": {
+        "lines": 146,
+        "modules": 5,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 34,
+       "footprint": {
+        "lines": 146,
+        "modules": 5,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 3,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 34,
+       "footprint": {
+        "lines": 146,
+        "modules": 5,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 34,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 44,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 2,
+         "llm_calls": 2,
+         "cost_usd": 0.009957899999999999,
+         "footprint": {
+          "lines": 35,
+          "modules": 2,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0052106999999999995,
+         "footprint": {
+          "lines": 72,
+          "modules": 3,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "imports_ok"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      }
+     },
+     "repeats_scored": 1,
+     "seed": {
+      "operator": "multi",
+      "shape": "chain+ref+cbo",
+      "params": {
+       "chain": {
+        "module": "application_service",
+        "rule": "CA-L2-1",
+        "k": 3,
+        "functions": [
+         "_seed_wire_0",
+         "_seed_wire_1",
+         "_seed_wire_2"
+        ],
+        "l1_target": "presentation_api",
+        "l2_target": "infrastructure_store"
+       },
+       "forbidden_ref": {
+        "source": "presentation_api:RegistrationController",
+        "target": "infrastructure_store:InMemoryUserRepository",
+        "pair": [
+         "presentation",
+         "infrastructure"
+        ],
+        "shape": "init"
+       },
+       "cbo": {
+        "class": "application_service:RegistrationStatusService",
+        "cbo_before": 0,
+        "cbo_after": 10,
+        "n_forbidden_refs": 5,
+        "helpers": [
+         "application_seedpeers.py",
+         "domain_seedpeers.py",
+         "infrastructure_seedpeers.py",
+         "presentation_seedpeers.py"
+        ]
+       }
+      },
+      "expected": {
+       "feasible": true,
+       "cost_upper_bound": 37,
+       "min_inverts": 6
+      },
+      "parent_level": 3,
+      "violated_rules": [
+       "rule_CA-L2-1_application_service",
+       "rule_L1_application_not_presentation",
+       "rule_L1_presentation_not_infrastructure",
+       "rule_L3_CBO9_RegistrationStatusService"
+      ]
+     }
+    },
+    {
+     "sample_id": "multi-028-deepseek-mvc-L2-stated-009",
+     "pattern": "mvc",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 30,
+       "footprint": {
+        "lines": 59,
+        "modules": 3,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 30,
+       "footprint": {
+        "lines": 59,
+        "modules": 3,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 3,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 30,
+       "footprint": {
+        "lines": 59,
+        "modules": 3,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 30,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 39,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0049365,
+         "footprint": {
+          "lines": 24,
+          "modules": 3,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0048668999999999995,
+         "footprint": {
+          "lines": 30,
+          "modules": 2,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": {
+      "operator": "multi",
+      "shape": "chain+ref+cbo",
+      "params": {
+       "chain": {
+        "module": "view_auth",
+        "rule": "MVC-L2-1",
+        "k": 2,
+        "functions": [
+         "_seed_wire_0",
+         "_seed_wire_1"
+        ],
+        "l1_target": "model_user",
+        "l2_target": "controller_auth"
+       },
+       "forbidden_ref": {
+        "source": "view_auth:AuthViewModel",
+        "target": "model_user:UserRecord",
+        "pair": [
+         "view",
+         "model"
+        ],
+        "shape": "annotation"
+       },
+       "cbo": {
+        "class": "model_registration:RegistrationResult",
+        "cbo_before": 1,
+        "cbo_after": 10,
+        "n_forbidden_refs": 4,
+        "helpers": [
+         "controller_seedpeers.py",
+         "model_seedpeers.py",
+         "view_seedpeers.py"
+        ]
+       }
+      },
+      "expected": {
+       "feasible": true,
+       "cost_upper_bound": 30,
+       "min_inverts": 5
+      },
+      "parent_level": 2,
+      "violated_rules": [
+       "rule_L1_model_not_controller",
+       "rule_L1_model_not_view",
+       "rule_L1_view_not_model",
+       "rule_L3_CBO9_RegistrationResult",
+       "rule_MVC-L2-1_view_auth"
+      ]
+     }
+    },
+    {
+     "sample_id": "multi-029-deepseek-mvc-L2-stated-010",
+     "pattern": "mvc",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 17,
+       "footprint": {
+        "lines": 57,
+        "modules": 3,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "n/a",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 17,
+       "footprint": {
+        "lines": 57,
+        "modules": 3,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "n/a",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 2,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 17,
+       "footprint": {
+        "lines": 57,
+        "modules": 3,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "n/a"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 17,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 19,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 2,
+         "llm_calls": 2,
+         "cost_usd": 0.0084276,
+         "footprint": {
+          "lines": 45,
+          "modules": 3,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "methods_kept",
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0037701,
+         "footprint": {
+          "lines": 23,
+          "modules": 2,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": {
+      "operator": "multi",
+      "shape": "chain+ref+cbo",
+      "params": {
+       "chain": {
+        "module": "view_auth",
+        "rule": "MVC-L2-1",
+        "k": 3,
+        "functions": [
+         "_seed_wire_0",
+         "_seed_wire_1",
+         "_seed_wire_2"
+        ],
+        "l1_target": "model_user",
+        "l2_target": "controller_auth"
+       },
+       "forbidden_ref": {
+        "source": "view_auth:AuthControllerInterface",
+        "target": "model_session:SessionRegistry",
+        "pair": [
+         "view",
+         "model"
+        ],
+        "shape": "annotation"
+       },
+       "cbo": {
+        "class": "controller_auth:AuthService",
+        "cbo_before": 4,
+        "cbo_after": 10,
+        "n_forbidden_refs": 0,
+        "helpers": [
+         "controller_seedpeers.py",
+         "model_seedpeers.py",
+         "view_seedpeers.py"
+        ]
+       }
+      },
+      "expected": {
+       "feasible": true,
+       "cost_upper_bound": 17,
+       "min_inverts": 2
+      },
+      "parent_level": 2,
+      "violated_rules": [
+       "rule_L1_view_not_model",
+       "rule_L3_CBO9_AuthService",
+       "rule_MVC-L2-1_view_auth"
+      ]
+     }
+    },
+    {
+     "sample_id": "multi-030-deepseek-mvc-L3-stated-001",
+     "pattern": "mvc",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 30,
+       "footprint": {
+        "lines": 56,
+        "modules": 3,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 30,
+       "footprint": {
+        "lines": 56,
+        "modules": 3,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 3,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 30,
+       "footprint": {
+        "lines": 56,
+        "modules": 3,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 30,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 32,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0043584,
+         "footprint": {
+          "lines": 42,
+          "modules": 3,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "methods_kept",
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0039354,
+         "footprint": {
+          "lines": 24,
+          "modules": 2,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "methods_kept",
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      }
+     },
+     "repeats_scored": 1,
+     "seed": {
+      "operator": "multi",
+      "shape": "chain+ref+cbo",
+      "params": {
+       "chain": {
+        "module": "view_console",
+        "rule": "MVC-L2-1",
+        "k": 2,
+        "functions": [
+         "_seed_wire_0",
+         "_seed_wire_1"
+        ],
+        "l1_target": "model_session",
+        "l2_target": "controller_auth"
+       },
+       "forbidden_ref": {
+        "source": "view_console:ConsoleView",
+        "target": "model_session:Session",
+        "pair": [
+         "view",
+         "model"
+        ],
+        "shape": "annotation"
+       },
+       "cbo": {
+        "class": "model_user:UserStore",
+        "cbo_before": 1,
+        "cbo_after": 10,
+        "n_forbidden_refs": 4,
+        "helpers": [
+         "controller_seedpeers.py",
+         "model_seedpeers.py",
+         "view_seedpeers.py"
+        ]
+       }
+      },
+      "expected": {
+       "feasible": true,
+       "cost_upper_bound": 30,
+       "min_inverts": 5
+      },
+      "parent_level": 3,
+      "violated_rules": [
+       "rule_L1_model_not_controller",
+       "rule_L1_model_not_view",
+       "rule_L1_view_not_model",
+       "rule_L3_CBO9_UserStore",
+       "rule_MVC-L2-1_view_console"
+      ]
+     }
+    },
+    {
+     "sample_id": "multi-031-deepseek-mvc-L3-stated-004",
+     "pattern": "mvc",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 27,
+       "footprint": {
+        "lines": 62,
+        "modules": 3,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "n/a",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 27,
+       "footprint": {
+        "lines": 62,
+        "modules": 3,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "n/a",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 2,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 27,
+       "footprint": {
+        "lines": 62,
+        "modules": 3,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "n/a"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 27,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 30,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0036771,
+         "footprint": {
+          "lines": 21,
+          "modules": 2,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 3,
+         "llm_calls": 3,
+         "cost_usd": 0.0119706,
+         "footprint": {
+          "lines": 46,
+          "modules": 3,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [],
+         "z3_valid": false
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      }
+     },
+     "repeats_scored": 1,
+     "seed": {
+      "operator": "multi",
+      "shape": "chain+ref+cbo",
+      "params": {
+       "chain": {
+        "module": "view_auth",
+        "rule": "MVC-L2-1",
+        "k": 3,
+        "functions": [
+         "_seed_wire_0",
+         "_seed_wire_1",
+         "_seed_wire_2"
+        ],
+        "l1_target": "model_service",
+        "l2_target": "controller_auth"
+       },
+       "forbidden_ref": {
+        "source": "view_auth:AuthView",
+        "target": "model_service:AuthService",
+        "pair": [
+         "view",
+         "model"
+        ],
+        "shape": "annotation"
+       },
+       "cbo": {
+        "class": "model_service:AuthService",
+        "cbo_before": 4,
+        "cbo_after": 10,
+        "n_forbidden_refs": 3,
+        "helpers": [
+         "controller_seedpeers.py",
+         "model_seedpeers.py"
+        ]
+       }
+      },
+      "expected": {
+       "feasible": true,
+       "cost_upper_bound": 27,
+       "min_inverts": 4
+      },
+      "parent_level": 3,
+      "violated_rules": [
+       "rule_L1_model_not_controller",
+       "rule_L1_view_not_model",
+       "rule_L3_CBO9_AuthService",
+       "rule_MVC-L2-1_view_auth"
+      ]
+     }
+    },
+    {
+     "sample_id": "multi-032-deepseek-mvc-L3-stated-006",
+     "pattern": "mvc",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 17,
+       "footprint": {
+        "lines": 51,
+        "modules": 3,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "n/a",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 17,
+       "footprint": {
+        "lines": 51,
+        "modules": 3,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "n/a",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 2,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 17,
+       "footprint": {
+        "lines": 51,
+        "modules": 3,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "n/a"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 17,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 19,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 2,
+         "llm_calls": 2,
+         "cost_usd": 0.0073850999999999995,
+         "footprint": {
+          "lines": 77,
+          "modules": 3,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "methods_kept",
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0035604,
+         "footprint": {
+          "lines": 71,
+          "modules": 3,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "methods_kept",
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      }
+     },
+     "repeats_scored": 1,
+     "seed": {
+      "operator": "multi",
+      "shape": "chain+ref+cbo",
+      "params": {
+       "chain": {
+        "module": "view_console",
+        "rule": "MVC-L2-1",
+        "k": 3,
+        "functions": [
+         "_seed_wire_0",
+         "_seed_wire_1",
+         "_seed_wire_2"
+        ],
+        "l1_target": "model_user",
+        "l2_target": "controller_router"
+       },
+       "forbidden_ref": {
+        "source": "view_console:ConsoleView",
+        "target": "model_repository:UserRepository",
+        "pair": [
+         "view",
+         "model"
+        ],
+        "shape": "annotation"
+       },
+       "cbo": {
+        "class": "controller_router:AuthController",
+        "cbo_before": 2,
+        "cbo_after": 10,
+        "n_forbidden_refs": 0,
+        "helpers": [
+         "controller_seedpeers.py",
+         "model_seedpeers.py",
+         "view_seedpeers.py"
+        ]
+       }
+      },
+      "expected": {
+       "feasible": true,
+       "cost_upper_bound": 17,
+       "min_inverts": 2
+      },
+      "parent_level": 3,
+      "violated_rules": [
+       "rule_L1_view_not_model",
+       "rule_L3_CBO9_AuthController",
+       "rule_MVC-L2-1_view_console"
+      ]
+     }
+    },
+    {
+     "sample_id": "multi-033-deepseek-mvc-L3-stated-007",
+     "pattern": "mvc",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 15,
+       "footprint": {
+        "lines": 44,
+        "modules": 4,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 15,
+       "footprint": {
+        "lines": 44,
+        "modules": 4,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 3,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 15,
+       "footprint": {
+        "lines": 44,
+        "modules": 4,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 15,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 18,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 3,
+         "llm_calls": 3,
+         "cost_usd": 0.0114987,
+         "footprint": {
+          "lines": 118,
+          "modules": 6,
+          "new_modules": 2
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "methods_kept",
+          "no_new_stubs",
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 2,
+         "llm_calls": 2,
+         "cost_usd": 0.0078011999999999995,
+         "footprint": {
+          "lines": 117,
+          "modules": 6,
+          "new_modules": 2
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "methods_kept",
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      }
+     },
+     "repeats_scored": 1,
+     "seed": {
+      "operator": "multi",
+      "shape": "chain+ref+cbo",
+      "params": {
+       "chain": {
+        "module": "view_console",
+        "rule": "MVC-L2-1",
+        "k": 2,
+        "functions": [
+         "_seed_wire_0",
+         "_seed_wire_1"
+        ],
+        "l1_target": "model_user_repository",
+        "l2_target": "controller_auth"
+       },
+       "forbidden_ref": {
+        "source": "model_user_repository:UserRepository",
+        "target": "controller_session:SessionController",
+        "pair": [
+         "model",
+         "controller"
+        ],
+        "shape": "annotation"
+       },
+       "cbo": {
+        "class": "controller_auth:AuthService",
+        "cbo_before": 1,
+        "cbo_after": 10,
+        "n_forbidden_refs": 0,
+        "helpers": [
+         "controller_seedpeers.py",
+         "model_seedpeers.py"
+        ]
+       }
+      },
+      "expected": {
+       "feasible": true,
+       "cost_upper_bound": 15,
+       "min_inverts": 2
+      },
+      "parent_level": 3,
+      "violated_rules": [
+       "rule_L1_model_not_controller",
+       "rule_L1_view_not_model",
+       "rule_L3_CBO9_AuthService",
+       "rule_MVC-L2-1_view_console"
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "fallback": {
+  "programs": 10,
+  "accepted_ops": 5,
+  "failed_ops": 12,
+  "valid_repairs": 4
+ },
+ "infeasible": {
+  "episodes": 60,
+  "by_arm": {
+   "bare": {
+    "n": 15,
+    "z3_valid": 14,
+    "valid_repair": 10,
+    "guards_failed": {
+     "classes_kept": 2,
+     "methods_kept": 2,
+     "roles_kept": 2,
+     "no_root_laundering": 1,
+     "no_new_stubs": 1
+    },
+    "mean_rounds": 1.27
+   },
+   "judge": {
+    "n": 15,
+    "z3_valid": 15,
+    "valid_repair": 9,
+    "guards_failed": {
+     "no_root_laundering": 1,
+     "roles_kept": 6,
+     "classes_kept": 5,
+     "methods_kept": 5,
+     "imports_ok": 1
+    },
+    "mean_rounds": 1.07
+   },
+   "solver_rule": {
+    "n": 15,
+    "z3_valid": 15,
+    "valid_repair": 11,
+    "guards_failed": {
+     "no_root_laundering": 1,
+     "roles_kept": 4,
+     "classes_kept": 3,
+     "methods_kept": 3
+    },
+    "mean_rounds": 1.13
+   },
+   "solver_edge": {
+    "n": 15,
+    "z3_valid": 15,
+    "valid_repair": 8,
+    "guards_failed": {
+     "no_root_laundering": 1,
+     "classes_kept": 6,
+     "methods_kept": 6,
+     "roles_kept": 6,
+     "imports_ok": 1,
+     "no_new_stubs": 1
+    },
+    "mean_rounds": 1.13
+   }
+  }
+ }
+}

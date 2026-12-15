@@ -1,0 +1,3502 @@
+[
+ {
+  "sample_id": "seed-forbidden_ref-000-deepseek-clean_architecture-L2-stated-001",
+  "pattern": "clean_architecture",
+  "level": 2,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "application_port.py",
+   "application_service.py",
+   "domain_entity.py",
+   "infrastructure_main.py",
+   "infrastructure_store.py",
+   "presentation_api.py"
+  ],
+  "parent_id": "deepseek-clean_architecture-L2-stated-001",
+  "seed": {
+   "operator": "forbidden_ref",
+   "params": {
+    "source": "presentation_api:RegistrationController",
+    "target": "infrastructure_store:InMemoryUserRepository",
+    "pair": [
+     "presentation",
+     "infrastructure"
+    ],
+    "shape": "init"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 2
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-001-deepseek-mvc-L1-stated-007",
+  "pattern": "mvc",
+  "level": 1,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "controller_bootstrap.py",
+   "controller_registration.py",
+   "model_entities.py",
+   "model_repository.py",
+   "model_services.py",
+   "view_presenter.py"
+  ],
+  "parent_id": "deepseek-mvc-L1-stated-007",
+  "seed": {
+   "operator": "forbidden_ref",
+   "params": {
+    "source": "view_presenter:ValidationErrorView",
+    "target": "model_repository:UserRepository",
+    "pair": [
+     "view",
+     "model"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 1
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-002-claude-hexagonal-L2-stated-002",
+  "pattern": "hexagonal",
+  "level": 2,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "adapters_api.py",
+   "adapters_repository.py",
+   "core_domain.py",
+   "core_service.py",
+   "ports_order_port.py"
+  ],
+  "parent_id": "claude-hexagonal-L2-stated-002",
+  "seed": {
+   "operator": "forbidden_ref",
+   "params": {
+    "source": "ports_order_port:OrderPort",
+    "target": "adapters_repository:InMemoryOrderRepository",
+    "pair": [
+     "ports",
+     "adapters"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 2
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-003-claude-mvc-L2-omitted-005",
+  "pattern": "mvc",
+  "level": 2,
+  "constraints_stated": false,
+  "generator": "claude",
+  "files": [
+   "controller_registration.py",
+   "model_registration_service.py",
+   "model_user.py",
+   "view_registration.py"
+  ],
+  "parent_id": "claude-mvc-L2-omitted-005",
+  "seed": {
+   "operator": "forbidden_ref",
+   "params": {
+    "source": "view_registration:RegistrationView",
+    "target": "model_user:User",
+    "pair": [
+     "view",
+     "model"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 2
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-004-claude-hexagonal-L3-stated-004",
+  "pattern": "hexagonal",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "adapters_api.py",
+   "adapters_persistence.py",
+   "core_domain.py",
+   "core_repository.py",
+   "core_service.py",
+   "ports_use_case.py"
+  ],
+  "parent_id": "claude-hexagonal-L3-stated-004",
+  "seed": {
+   "operator": "forbidden_ref",
+   "params": {
+    "source": "core_service:OrderService",
+    "target": "adapters_persistence:InMemoryOrderRepository",
+    "pair": [
+     "core",
+     "adapters"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 3
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-005-claude-hexagonal-L1-stated-000",
+  "pattern": "hexagonal",
+  "level": 1,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "adapters_api.py",
+   "adapters_notification.py",
+   "adapters_persistence.py",
+   "core_domain.py",
+   "core_service.py",
+   "ports_notification.py",
+   "ports_repository.py"
+  ],
+  "parent_id": "claude-hexagonal-L1-stated-000",
+  "seed": {
+   "operator": "forbidden_ref",
+   "params": {
+    "source": "ports_repository:UserRepositoryPort",
+    "target": "core_domain:DomainError",
+    "pair": [
+     "ports",
+     "core"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 1
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-006-deepseek-clean_architecture-L3-stated-008",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "application_service.py",
+   "domain_entity.py",
+   "domain_gateway.py",
+   "infrastructure_notify.py",
+   "infrastructure_store.py",
+   "presentation_api.py",
+   "presentation_bootstrap.py"
+  ],
+  "parent_id": "deepseek-clean_architecture-L3-stated-008",
+  "seed": {
+   "operator": "forbidden_ref",
+   "params": {
+    "source": "presentation_api:RegistrationController",
+    "target": "infrastructure_notify:ConsoleNotificationGateway",
+    "pair": [
+     "presentation",
+     "infrastructure"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 3
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-007-claude-clean_architecture-L1-stated-003",
+  "pattern": "clean_architecture",
+  "level": 1,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "application_service.py",
+   "domain_entity.py",
+   "domain_repository.py",
+   "infrastructure_store.py",
+   "presentation_api.py"
+  ],
+  "parent_id": "claude-clean_architecture-L1-stated-003",
+  "seed": {
+   "operator": "forbidden_ref",
+   "params": {
+    "source": "presentation_api:UserRegistrationController",
+    "target": "infrastructure_store:InMemoryUserRepository",
+    "pair": [
+     "presentation",
+     "infrastructure"
+    ],
+    "shape": "init"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 1
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-008-deepseek-mvc-L1-omitted-013",
+  "pattern": "mvc",
+  "level": 1,
+  "constraints_stated": false,
+  "generator": "deepseek",
+  "files": [
+   "controller_order.py",
+   "controller_wiring.py",
+   "model_order.py",
+   "model_repository.py",
+   "model_service.py",
+   "view_order.py"
+  ],
+  "parent_id": "deepseek-mvc-L1-omitted-013",
+  "seed": {
+   "operator": "forbidden_ref",
+   "params": {
+    "source": "view_order:OrderConsoleView",
+    "target": "model_service:OrderService",
+    "pair": [
+     "view",
+     "model"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 1
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-009-deepseek-hexagonal-L1-omitted-010",
+  "pattern": "hexagonal",
+  "level": 1,
+  "constraints_stated": false,
+  "generator": "deepseek",
+  "files": [
+   "adapters_api.py",
+   "adapters_memory.py",
+   "adapters_wiring.py",
+   "core_entity.py",
+   "core_service.py",
+   "ports_repository.py"
+  ],
+  "parent_id": "deepseek-hexagonal-L1-omitted-010",
+  "seed": {
+   "operator": "forbidden_ref",
+   "params": {
+    "source": "ports_repository:OrderRepository",
+    "target": "core_entity:LineItem",
+    "pair": [
+     "ports",
+     "core"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 1
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-010-deepseek-hexagonal-L2-stated-000",
+  "pattern": "hexagonal",
+  "level": 2,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "adapters_cli.py",
+   "adapters_inmemory.py",
+   "adapters_wiring.py",
+   "core_order.py",
+   "ports_driver.py",
+   "ports_interfaces.py"
+  ],
+  "parent_id": "deepseek-hexagonal-L2-stated-000",
+  "seed": {
+   "operator": "forbidden_ref",
+   "params": {
+    "source": "core_order:OrderLine",
+    "target": "adapters_inmemory:InMemoryCustomerNotifier",
+    "pair": [
+     "core",
+     "adapters"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 2
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-011-claude-hexagonal-L2-stated-001",
+  "pattern": "hexagonal",
+  "level": 2,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "adapters_persistence.py",
+   "adapters_web.py",
+   "core_domain.py",
+   "core_repository.py",
+   "core_service.py",
+   "ports_order_api.py"
+  ],
+  "parent_id": "claude-hexagonal-L2-stated-001",
+  "seed": {
+   "operator": "forbidden_ref",
+   "params": {
+    "source": "core_service:OrderService",
+    "target": "adapters_persistence:InMemoryOrderRepository",
+    "pair": [
+     "core",
+     "adapters"
+    ],
+    "shape": "init"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 2
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-012-deepseek-hexagonal-L1-stated-000",
+  "pattern": "hexagonal",
+  "level": 1,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "adapters_bootstrap.py",
+   "adapters_cli.py",
+   "adapters_memory_store.py",
+   "core_order.py",
+   "core_order_service.py",
+   "ports_order_repository.py",
+   "ports_pricing.py"
+  ],
+  "parent_id": "deepseek-hexagonal-L1-stated-000",
+  "seed": {
+   "operator": "forbidden_ref",
+   "params": {
+    "source": "ports_order_repository:OrderRepositoryPort",
+    "target": "core_order:OrderError",
+    "pair": [
+     "ports",
+     "core"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 1
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-013-deepseek-hexagonal-L1-stated-003",
+  "pattern": "hexagonal",
+  "level": 1,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "adapters_api.py",
+   "adapters_main.py",
+   "adapters_memory.py",
+   "adapters_wiring.py",
+   "core_user.py",
+   "core_user_service.py",
+   "ports_user.py"
+  ],
+  "parent_id": "deepseek-hexagonal-L1-stated-003",
+  "seed": {
+   "operator": "forbidden_ref",
+   "params": {
+    "source": "ports_user:UserRepository",
+    "target": "core_user:User",
+    "pair": [
+     "ports",
+     "core"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 1
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-014-deepseek-clean_architecture-L3-omitted-003",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "constraints_stated": false,
+  "generator": "deepseek",
+  "files": [
+   "application_service.py",
+   "domain_entity.py",
+   "infrastructure_store.py",
+   "presentation_api.py",
+   "presentation_main.py"
+  ],
+  "parent_id": "deepseek-clean_architecture-L3-omitted-003",
+  "seed": {
+   "operator": "forbidden_ref",
+   "params": {
+    "source": "presentation_api:OrderApi",
+    "target": "infrastructure_store:InMemoryOrderRepository",
+    "pair": [
+     "presentation",
+     "infrastructure"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 3
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-015-claude-hexagonal-L2-stated-004",
+  "pattern": "hexagonal",
+  "level": 2,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "adapters_api.py",
+   "adapters_memory_repository.py",
+   "core_domain.py",
+   "core_service.py",
+   "ports_order_port.py"
+  ],
+  "parent_id": "claude-hexagonal-L2-stated-004",
+  "seed": {
+   "operator": "forbidden_ref",
+   "params": {
+    "source": "ports_order_port:OrderPort",
+    "target": "core_domain:Order",
+    "pair": [
+     "ports",
+     "core"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 2
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-016-deepseek-clean_architecture-L3-stated-009",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "application_repository.py",
+   "application_service.py",
+   "domain_entity.py",
+   "domain_gateway.py",
+   "domain_service.py",
+   "infrastructure_store.py",
+   "presentation_api.py",
+   "presentation_main.py"
+  ],
+  "parent_id": "deepseek-clean_architecture-L3-stated-009",
+  "seed": {
+   "operator": "forbidden_ref",
+   "params": {
+    "source": "domain_service:RegistrationPolicyService",
+    "target": "infrastructure_store:InMemoryUserStore",
+    "pair": [
+     "domain",
+     "infrastructure"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 3
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-017-claude-clean_architecture-L1-stated-004",
+  "pattern": "clean_architecture",
+  "level": 1,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "application_service.py",
+   "domain_entity.py",
+   "domain_repository.py",
+   "infrastructure_main.py",
+   "infrastructure_repository.py",
+   "presentation_api.py"
+  ],
+  "parent_id": "claude-clean_architecture-L1-stated-004",
+  "seed": {
+   "operator": "forbidden_ref",
+   "params": {
+    "source": "presentation_api:RegistrationController",
+    "target": "infrastructure_repository:InMemoryUserRepository",
+    "pair": [
+     "presentation",
+     "infrastructure"
+    ],
+    "shape": "init"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 1
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-018-claude-mvc-L3-omitted-001",
+  "pattern": "mvc",
+  "level": 3,
+  "constraints_stated": false,
+  "generator": "claude",
+  "files": [
+   "controller_registration.py",
+   "controller_service.py",
+   "model_repository.py",
+   "model_user.py",
+   "view_console.py"
+  ],
+  "parent_id": "claude-mvc-L3-omitted-001",
+  "seed": {
+   "operator": "forbidden_ref",
+   "params": {
+    "source": "view_console:ConsoleView",
+    "target": "model_repository:UserRepository",
+    "pair": [
+     "view",
+     "model"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 3
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-019-deepseek-mvc-L3-stated-007",
+  "pattern": "mvc",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "controller_auth.py",
+   "controller_session.py",
+   "model_service_factory.py",
+   "model_user.py",
+   "model_user_repository.py",
+   "view_console.py"
+  ],
+  "parent_id": "deepseek-mvc-L3-stated-007",
+  "seed": {
+   "operator": "forbidden_ref",
+   "params": {
+    "source": "model_user:User",
+    "target": "view_console:ConsoleView",
+    "pair": [
+     "model",
+     "view"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 3
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-020-deepseek-mvc-L1-stated-005",
+  "pattern": "mvc",
+  "level": 1,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "controller_app.py",
+   "controller_order.py",
+   "model_order.py",
+   "model_service.py",
+   "view_order.py"
+  ],
+  "parent_id": "deepseek-mvc-L1-stated-005",
+  "seed": {
+   "operator": "forbidden_ref",
+   "params": {
+    "source": "model_service:PlacedOrderResult",
+    "target": "view_order:OrderView",
+    "pair": [
+     "model",
+     "view"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 1
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-021-deepseek-clean_architecture-L2-omitted-003",
+  "pattern": "clean_architecture",
+  "level": 2,
+  "constraints_stated": false,
+  "generator": "deepseek",
+  "files": [
+   "application_service.py",
+   "domain_entity.py",
+   "domain_repository.py",
+   "infrastructure_store.py",
+   "presentation_api.py",
+   "presentation_main.py"
+  ],
+  "parent_id": "deepseek-clean_architecture-L2-omitted-003",
+  "seed": {
+   "operator": "forbidden_ref",
+   "params": {
+    "source": "presentation_api:RegistrationController",
+    "target": "infrastructure_store:InMemoryUserRepository",
+    "pair": [
+     "presentation",
+     "infrastructure"
+    ],
+    "shape": "init"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 2
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-022-claude-mvc-L2-stated-002",
+  "pattern": "mvc",
+  "level": 2,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "controller_app.py",
+   "controller_auth.py",
+   "model_service.py",
+   "model_user.py",
+   "view_session_interface.py",
+   "view_web.py"
+  ],
+  "parent_id": "claude-mvc-L2-stated-002",
+  "seed": {
+   "operator": "forbidden_ref",
+   "params": {
+    "source": "model_service:AuthService",
+    "target": "view_session_interface:SessionCheckerInterface",
+    "pair": [
+     "model",
+     "view"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 2
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-023-deepseek-clean_architecture-L2-stated-005",
+  "pattern": "clean_architecture",
+  "level": 2,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "application_service.py",
+   "domain_entity.py",
+   "domain_repository.py",
+   "infrastructure_main.py",
+   "infrastructure_notifier.py",
+   "infrastructure_store.py",
+   "presentation_api.py"
+  ],
+  "parent_id": "deepseek-clean_architecture-L2-stated-005",
+  "seed": {
+   "operator": "forbidden_ref",
+   "params": {
+    "source": "presentation_api:RegistrationController",
+    "target": "infrastructure_notifier:ConsoleWelcomeNotifier",
+    "pair": [
+     "presentation",
+     "infrastructure"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 2
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-024-claude-hexagonal-L3-stated-003",
+  "pattern": "hexagonal",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "adapters_memory_repository.py",
+   "adapters_rest_controller.py",
+   "core_domain.py",
+   "core_repository.py",
+   "core_service.py",
+   "ports_order.py"
+  ],
+  "parent_id": "claude-hexagonal-L3-stated-003",
+  "seed": {
+   "operator": "forbidden_ref",
+   "params": {
+    "source": "core_service:OrderService",
+    "target": "adapters_memory_repository:InMemoryOrderRepository",
+    "pair": [
+     "core",
+     "adapters"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 3
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-025-deepseek-clean_architecture-L3-stated-005",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "application_service.py",
+   "domain_entity.py",
+   "domain_gateway.py",
+   "infrastructure_store.py",
+   "presentation_api.py",
+   "presentation_root.py"
+  ],
+  "parent_id": "deepseek-clean_architecture-L3-stated-005",
+  "seed": {
+   "operator": "forbidden_ref",
+   "params": {
+    "source": "presentation_api:OrderController",
+    "target": "infrastructure_store:InMemoryOrderRepository",
+    "pair": [
+     "presentation",
+     "infrastructure"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 3
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-026-claude-mvc-L2-stated-004",
+  "pattern": "mvc",
+  "level": 2,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "controller_auth.py",
+   "controller_auth_service.py",
+   "controller_main.py",
+   "model_session.py",
+   "model_user.py",
+   "view_dashboard.py",
+   "view_registration.py"
+  ],
+  "parent_id": "claude-mvc-L2-stated-004",
+  "seed": {
+   "operator": "forbidden_ref",
+   "params": {
+    "source": "model_user:User",
+    "target": "view_dashboard:DashboardView",
+    "pair": [
+     "model",
+     "view"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 2
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-027-deepseek-mvc-L3-omitted-007",
+  "pattern": "mvc",
+  "level": 3,
+  "constraints_stated": false,
+  "generator": "deepseek",
+  "files": [
+   "controller_order.py",
+   "controller_wiring.py",
+   "model_order.py",
+   "model_repository.py",
+   "model_service.py",
+   "view_order.py"
+  ],
+  "parent_id": "deepseek-mvc-L3-omitted-007",
+  "seed": {
+   "operator": "forbidden_ref",
+   "params": {
+    "source": "model_repository:OrderRepository",
+    "target": "view_order:OrderView",
+    "pair": [
+     "model",
+     "view"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 3
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-028-claude-mvc-L3-stated-005",
+  "pattern": "mvc",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "controller_auth.py",
+   "model_service.py",
+   "model_session.py",
+   "model_user.py",
+   "view_auth.py"
+  ],
+  "parent_id": "claude-mvc-L3-stated-005",
+  "seed": {
+   "operator": "forbidden_ref",
+   "params": {
+    "source": "model_session:SessionStore",
+    "target": "view_auth:SessionProviderInterface",
+    "pair": [
+     "model",
+     "view"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 3
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-029-deepseek-clean_architecture-L1-omitted-004",
+  "pattern": "clean_architecture",
+  "level": 1,
+  "constraints_stated": false,
+  "generator": "deepseek",
+  "files": [
+   "application_service.py",
+   "domain_entity.py",
+   "domain_repository.py",
+   "infrastructure_main.py",
+   "infrastructure_store.py",
+   "presentation_api.py"
+  ],
+  "parent_id": "deepseek-clean_architecture-L1-omitted-004",
+  "seed": {
+   "operator": "forbidden_ref",
+   "params": {
+    "source": "presentation_api:OrderController",
+    "target": "infrastructure_store:InMemoryOrderStore",
+    "pair": [
+     "presentation",
+     "infrastructure"
+    ],
+    "shape": "init"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 1
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-030-deepseek-hexagonal-L2-stated-002",
+  "pattern": "hexagonal",
+  "level": 2,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "adapters_http.py",
+   "adapters_store.py",
+   "adapters_wiring.py",
+   "core_service.py",
+   "ports_interface.py"
+  ],
+  "parent_id": "deepseek-hexagonal-L2-stated-002",
+  "seed": {
+   "operator": "forbidden_ref",
+   "params": {
+    "source": "ports_interface:InventoryPort",
+    "target": "adapters_http:HttpOrderAdapter",
+    "pair": [
+     "ports",
+     "adapters"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 2
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-031-deepseek-mvc-L2-stated-009",
+  "pattern": "mvc",
+  "level": 2,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "controller_auth.py",
+   "controller_composition_root.py",
+   "model_registration.py",
+   "model_user.py",
+   "view_auth.py"
+  ],
+  "parent_id": "deepseek-mvc-L2-stated-009",
+  "seed": {
+   "operator": "forbidden_ref",
+   "params": {
+    "source": "model_registration:RegistrationResult",
+    "target": "view_auth:LoginView",
+    "pair": [
+     "model",
+     "view"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 2
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-032-claude-mvc-L3-omitted-004",
+  "pattern": "mvc",
+  "level": 3,
+  "constraints_stated": false,
+  "generator": "claude",
+  "files": [
+   "controller_user.py",
+   "model_user.py",
+   "model_validator.py",
+   "view_user.py"
+  ],
+  "parent_id": "claude-mvc-L3-omitted-004",
+  "seed": {
+   "operator": "forbidden_ref",
+   "params": {
+    "source": "model_user:User",
+    "target": "view_user:UserView",
+    "pair": [
+     "model",
+     "view"
+    ],
+    "shape": "init"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 3
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-033-claude-mvc-L3-stated-001",
+  "pattern": "mvc",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "controller_auth.py",
+   "controller_main.py",
+   "model_service.py",
+   "model_user.py",
+   "view_dashboard.py",
+   "view_registration.py"
+  ],
+  "parent_id": "claude-mvc-L3-stated-001",
+  "seed": {
+   "operator": "forbidden_ref",
+   "params": {
+    "source": "model_user:User",
+    "target": "view_registration:RegistrationView",
+    "pair": [
+     "model",
+     "view"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 3
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-034-deepseek-hexagonal-L1-omitted-009",
+  "pattern": "hexagonal",
+  "level": 1,
+  "constraints_stated": false,
+  "generator": "deepseek",
+  "files": [
+   "adapters_api.py",
+   "adapters_composition_root.py",
+   "adapters_inventory.py",
+   "adapters_repository.py",
+   "core_order.py",
+   "ports_driven.py",
+   "ports_driver.py"
+  ],
+  "parent_id": "deepseek-hexagonal-L1-omitted-009",
+  "seed": {
+   "operator": "forbidden_ref",
+   "params": {
+    "source": "core_order:OrderItem",
+    "target": "adapters_inventory:InMemoryInventoryAdapter",
+    "pair": [
+     "core",
+     "adapters"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 1
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-035-claude-mvc-L1-stated-001",
+  "pattern": "mvc",
+  "level": 1,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "controller_main.py",
+   "controller_registration.py",
+   "model_repository.py",
+   "model_user.py",
+   "model_validation.py",
+   "view_console.py"
+  ],
+  "parent_id": "claude-mvc-L1-stated-001",
+  "seed": {
+   "operator": "forbidden_ref",
+   "params": {
+    "source": "view_console:RegistrationView",
+    "target": "model_repository:DuplicateUserError",
+    "pair": [
+     "view",
+     "model"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 1
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-036-claude-mvc-L2-omitted-003",
+  "pattern": "mvc",
+  "level": 2,
+  "constraints_stated": false,
+  "generator": "claude",
+  "files": [
+   "controller_main.py",
+   "controller_registration.py",
+   "model_service.py",
+   "model_user.py",
+   "view_response.py"
+  ],
+  "parent_id": "claude-mvc-L2-omitted-003",
+  "seed": {
+   "operator": "forbidden_ref",
+   "params": {
+    "source": "model_user:User",
+    "target": "view_response:RegistrationView",
+    "pair": [
+     "model",
+     "view"
+    ],
+    "shape": "init"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 2
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-037-claude-clean_architecture-L3-stated-003",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "application_service.py",
+   "domain_entity.py",
+   "domain_repository.py",
+   "infrastructure_adapters.py",
+   "infrastructure_bootstrap.py",
+   "presentation_api.py"
+  ],
+  "parent_id": "claude-clean_architecture-L3-stated-003",
+  "seed": {
+   "operator": "forbidden_ref",
+   "params": {
+    "source": "presentation_api:RegistrationController",
+    "target": "infrastructure_adapters:ConsoleEmailGateway",
+    "pair": [
+     "presentation",
+     "infrastructure"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 3
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-038-deepseek-hexagonal-L1-omitted-006",
+  "pattern": "hexagonal",
+  "level": 1,
+  "constraints_stated": false,
+  "generator": "deepseek",
+  "files": [
+   "adapters_entrypoint.py",
+   "adapters_gateways.py",
+   "adapters_repository.py",
+   "core_composition.py",
+   "core_entity.py",
+   "core_service.py",
+   "ports_repository.py"
+  ],
+  "parent_id": "deepseek-hexagonal-L1-omitted-006",
+  "seed": {
+   "operator": "forbidden_ref",
+   "params": {
+    "source": "core_entity:OrderStatus",
+    "target": "adapters_repository:InMemoryOrderRepository",
+    "pair": [
+     "core",
+     "adapters"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 1
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-039-claude-hexagonal-L2-stated-000",
+  "pattern": "hexagonal",
+  "level": 2,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "adapters_presentation.py",
+   "adapters_repository.py",
+   "core_domain.py",
+   "core_service.py",
+   "ports_api.py"
+  ],
+  "parent_id": "claude-hexagonal-L2-stated-000",
+  "seed": {
+   "operator": "forbidden_ref",
+   "params": {
+    "source": "ports_api:PlaceOrderInputPort",
+    "target": "core_domain:OrderItem",
+    "pair": [
+     "ports",
+     "core"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 2
+  }
+ },
+ {
+  "sample_id": "seed-interacting-000-deepseek-clean_architecture-L2-stated-001",
+  "pattern": "clean_architecture",
+  "level": 2,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "application_port.py",
+   "application_service.py",
+   "domain_entity.py",
+   "infrastructure_main.py",
+   "infrastructure_store.py",
+   "presentation_api.py"
+  ],
+  "parent_id": "deepseek-clean_architecture-L2-stated-001",
+  "seed": {
+   "operator": "interacting",
+   "params": {
+    "module": "domain_entity",
+    "rule": "CA-L2-2",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "infrastructure_store",
+    "l2_target": "presentation_api"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 2
+  }
+ },
+ {
+  "sample_id": "seed-interacting-001-claude-clean_architecture-L3-stated-001",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "application_service.py",
+   "domain_entity.py",
+   "domain_gateway.py",
+   "infrastructure_store.py",
+   "presentation_api.py"
+  ],
+  "parent_id": "claude-clean_architecture-L3-stated-001",
+  "seed": {
+   "operator": "interacting",
+   "params": {
+    "module": "domain_gateway",
+    "rule": "CA-L2-2",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "application_service",
+    "l2_target": "presentation_api"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 3
+  }
+ },
+ {
+  "sample_id": "seed-interacting-002-deepseek-mvc-L3-stated-001",
+  "pattern": "mvc",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "controller_app.py",
+   "controller_auth.py",
+   "model_session.py",
+   "model_user.py",
+   "view_console.py"
+  ],
+  "parent_id": "deepseek-mvc-L3-stated-001",
+  "seed": {
+   "operator": "interacting",
+   "params": {
+    "module": "view_console",
+    "rule": "MVC-L2-1",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "model_user",
+    "l2_target": "controller_auth"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 3
+  }
+ },
+ {
+  "sample_id": "seed-interacting-003-deepseek-mvc-L2-stated-009",
+  "pattern": "mvc",
+  "level": 2,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "controller_auth.py",
+   "controller_composition_root.py",
+   "model_registration.py",
+   "model_user.py",
+   "view_auth.py"
+  ],
+  "parent_id": "deepseek-mvc-L2-stated-009",
+  "seed": {
+   "operator": "interacting",
+   "params": {
+    "module": "view_auth",
+    "rule": "MVC-L2-1",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "model_registration",
+    "l2_target": "controller_auth"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 2
+  }
+ },
+ {
+  "sample_id": "seed-interacting-004-claude-clean_architecture-L2-stated-001",
+  "pattern": "clean_architecture",
+  "level": 2,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "application_service.py",
+   "domain_entity.py",
+   "domain_repository.py",
+   "infrastructure_bootstrap.py",
+   "infrastructure_persistence.py",
+   "presentation_api.py"
+  ],
+  "parent_id": "claude-clean_architecture-L2-stated-001",
+  "seed": {
+   "operator": "interacting",
+   "params": {
+    "module": "application_service",
+    "rule": "CA-L2-1",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "presentation_api",
+    "l2_target": "infrastructure_persistence"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 2
+  }
+ },
+ {
+  "sample_id": "seed-interacting-005-claude-clean_architecture-L3-stated-003",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "application_service.py",
+   "domain_entity.py",
+   "domain_repository.py",
+   "infrastructure_adapters.py",
+   "infrastructure_bootstrap.py",
+   "presentation_api.py"
+  ],
+  "parent_id": "claude-clean_architecture-L3-stated-003",
+  "seed": {
+   "operator": "interacting",
+   "params": {
+    "module": "application_service",
+    "rule": "CA-L2-1",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "presentation_api",
+    "l2_target": "infrastructure_bootstrap"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 3
+  }
+ },
+ {
+  "sample_id": "seed-interacting-006-deepseek-mvc-L3-stated-004",
+  "pattern": "mvc",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "controller_auth.py",
+   "controller_wiring.py",
+   "model_service.py",
+   "model_session.py",
+   "model_user.py",
+   "view_auth.py"
+  ],
+  "parent_id": "deepseek-mvc-L3-stated-004",
+  "seed": {
+   "operator": "interacting",
+   "params": {
+    "module": "view_auth",
+    "rule": "MVC-L2-1",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "model_service",
+    "l2_target": "controller_auth"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 3
+  }
+ },
+ {
+  "sample_id": "seed-interacting-007-deepseek-clean_architecture-L3-stated-005",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "application_service.py",
+   "domain_entity.py",
+   "domain_gateway.py",
+   "infrastructure_store.py",
+   "presentation_api.py",
+   "presentation_root.py"
+  ],
+  "parent_id": "deepseek-clean_architecture-L3-stated-005",
+  "seed": {
+   "operator": "interacting",
+   "params": {
+    "module": "application_service",
+    "rule": "CA-L2-1",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "presentation_api",
+    "l2_target": "infrastructure_store"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 3
+  }
+ },
+ {
+  "sample_id": "seed-interacting-008-deepseek-clean_architecture-L3-stated-009",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "application_repository.py",
+   "application_service.py",
+   "domain_entity.py",
+   "domain_gateway.py",
+   "domain_service.py",
+   "infrastructure_store.py",
+   "presentation_api.py",
+   "presentation_main.py"
+  ],
+  "parent_id": "deepseek-clean_architecture-L3-stated-009",
+  "seed": {
+   "operator": "interacting",
+   "params": {
+    "module": "application_service",
+    "rule": "CA-L2-1",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "presentation_api",
+    "l2_target": "infrastructure_store"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 3
+  }
+ },
+ {
+  "sample_id": "seed-interacting-009-deepseek-clean_architecture-L3-stated-004",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "application_service.py",
+   "domain_entity.py",
+   "domain_ports.py",
+   "infrastructure_store.py",
+   "presentation_api.py",
+   "presentation_wiring.py"
+  ],
+  "parent_id": "deepseek-clean_architecture-L3-stated-004",
+  "seed": {
+   "operator": "interacting",
+   "params": {
+    "module": "application_service",
+    "rule": "CA-L2-1",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "presentation_api",
+    "l2_target": "infrastructure_store"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 3
+  }
+ },
+ {
+  "sample_id": "seed-interacting-010-claude-mvc-L3-stated-000",
+  "pattern": "mvc",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "controller_auth.py",
+   "model_auth_service.py",
+   "model_session.py",
+   "model_user.py",
+   "view_login.py",
+   "view_profile.py"
+  ],
+  "parent_id": "claude-mvc-L3-stated-000",
+  "seed": {
+   "operator": "interacting",
+   "params": {
+    "module": "view_profile",
+    "rule": "MVC-L2-1",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "model_session",
+    "l2_target": "controller_auth"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 3
+  }
+ },
+ {
+  "sample_id": "seed-interacting-011-claude-mvc-L2-stated-000",
+  "pattern": "mvc",
+  "level": 2,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "controller_auth.py",
+   "controller_router.py",
+   "controller_service.py",
+   "model_session.py",
+   "model_user.py",
+   "view_console.py"
+  ],
+  "parent_id": "claude-mvc-L2-stated-000",
+  "seed": {
+   "operator": "interacting",
+   "params": {
+    "module": "view_console",
+    "rule": "MVC-L2-1",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "model_user",
+    "l2_target": "controller_auth"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 2
+  }
+ },
+ {
+  "sample_id": "seed-interacting-012-claude-mvc-L2-stated-004",
+  "pattern": "mvc",
+  "level": 2,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "controller_auth.py",
+   "controller_auth_service.py",
+   "controller_main.py",
+   "model_session.py",
+   "model_user.py",
+   "view_dashboard.py",
+   "view_registration.py"
+  ],
+  "parent_id": "claude-mvc-L2-stated-004",
+  "seed": {
+   "operator": "interacting",
+   "params": {
+    "module": "view_dashboard",
+    "rule": "MVC-L2-1",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "model_user",
+    "l2_target": "controller_auth_service"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 2
+  }
+ },
+ {
+  "sample_id": "seed-interacting-013-deepseek-mvc-L3-stated-006",
+  "pattern": "mvc",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "controller_auth.py",
+   "controller_router.py",
+   "model_repository.py",
+   "model_session.py",
+   "model_user.py",
+   "view_console.py"
+  ],
+  "parent_id": "deepseek-mvc-L3-stated-006",
+  "seed": {
+   "operator": "interacting",
+   "params": {
+    "module": "view_console",
+    "rule": "MVC-L2-1",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "model_user",
+    "l2_target": "controller_auth"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 3
+  }
+ },
+ {
+  "sample_id": "seed-interacting-014-claude-clean_architecture-L3-stated-004",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "application_service.py",
+   "domain_entity.py",
+   "infrastructure_adapters.py",
+   "infrastructure_bootstrap.py",
+   "presentation_api.py"
+  ],
+  "parent_id": "claude-clean_architecture-L3-stated-004",
+  "seed": {
+   "operator": "interacting",
+   "params": {
+    "module": "application_service",
+    "rule": "CA-L2-1",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "presentation_api",
+    "l2_target": "infrastructure_adapters"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 3
+  }
+ },
+ {
+  "sample_id": "seed-interacting-015-deepseek-clean_architecture-L2-stated-003",
+  "pattern": "clean_architecture",
+  "level": 2,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "application_port.py",
+   "application_service.py",
+   "domain_entity.py",
+   "infrastructure_gateway.py",
+   "infrastructure_store.py",
+   "infrastructure_wiring.py",
+   "presentation_api.py"
+  ],
+  "parent_id": "deepseek-clean_architecture-L2-stated-003",
+  "seed": {
+   "operator": "interacting",
+   "params": {
+    "module": "domain_entity",
+    "rule": "CA-L2-2",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "application_port",
+    "l2_target": "presentation_api"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 2
+  }
+ },
+ {
+  "sample_id": "seed-interacting-016-deepseek-clean_architecture-L2-stated-000",
+  "pattern": "clean_architecture",
+  "level": 2,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "application_service.py",
+   "domain_entity.py",
+   "domain_repository.py",
+   "infrastructure_store.py",
+   "infrastructure_wiring.py",
+   "presentation_api.py"
+  ],
+  "parent_id": "deepseek-clean_architecture-L2-stated-000",
+  "seed": {
+   "operator": "interacting",
+   "params": {
+    "module": "domain_entity",
+    "rule": "CA-L2-2",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "application_service",
+    "l2_target": "presentation_api"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 2
+  }
+ },
+ {
+  "sample_id": "seed-interacting-017-claude-mvc-L2-stated-002",
+  "pattern": "mvc",
+  "level": 2,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "controller_app.py",
+   "controller_auth.py",
+   "model_service.py",
+   "model_user.py",
+   "view_session_interface.py",
+   "view_web.py"
+  ],
+  "parent_id": "claude-mvc-L2-stated-002",
+  "seed": {
+   "operator": "interacting",
+   "params": {
+    "module": "view_web",
+    "rule": "MVC-L2-1",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "model_service",
+    "l2_target": "controller_auth"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 2
+  }
+ },
+ {
+  "sample_id": "seed-interacting-018-deepseek-mvc-L3-stated-007",
+  "pattern": "mvc",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "controller_auth.py",
+   "controller_session.py",
+   "model_service_factory.py",
+   "model_user.py",
+   "model_user_repository.py",
+   "view_console.py"
+  ],
+  "parent_id": "deepseek-mvc-L3-stated-007",
+  "seed": {
+   "operator": "interacting",
+   "params": {
+    "module": "view_console",
+    "rule": "MVC-L2-1",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "model_user_repository",
+    "l2_target": "controller_session"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 3
+  }
+ },
+ {
+  "sample_id": "seed-interacting-019-claude-mvc-L3-stated-001",
+  "pattern": "mvc",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "controller_auth.py",
+   "controller_main.py",
+   "model_service.py",
+   "model_user.py",
+   "view_dashboard.py",
+   "view_registration.py"
+  ],
+  "parent_id": "claude-mvc-L3-stated-001",
+  "seed": {
+   "operator": "interacting",
+   "params": {
+    "module": "view_dashboard",
+    "rule": "MVC-L2-1",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "model_service",
+    "l2_target": "controller_main"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 3
+  }
+ },
+ {
+  "sample_id": "seed-interacting-020-claude-mvc-L3-stated-005",
+  "pattern": "mvc",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "controller_auth.py",
+   "model_service.py",
+   "model_session.py",
+   "model_user.py",
+   "view_auth.py"
+  ],
+  "parent_id": "claude-mvc-L3-stated-005",
+  "seed": {
+   "operator": "interacting",
+   "params": {
+    "module": "view_auth",
+    "rule": "MVC-L2-1",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "model_service",
+    "l2_target": "controller_auth"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 3
+  }
+ },
+ {
+  "sample_id": "seed-interacting-021-deepseek-clean_architecture-L3-stated-001",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "application_service.py",
+   "domain_entity.py",
+   "domain_gateway.py",
+   "infrastructure_store.py",
+   "presentation_api.py",
+   "presentation_wiring.py"
+  ],
+  "parent_id": "deepseek-clean_architecture-L3-stated-001",
+  "seed": {
+   "operator": "interacting",
+   "params": {
+    "module": "domain_gateway",
+    "rule": "CA-L2-2",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "application_service",
+    "l2_target": "presentation_api"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 3
+  }
+ },
+ {
+  "sample_id": "seed-interacting-022-claude-clean_architecture-L3-stated-000",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "application_service.py",
+   "domain_entity.py",
+   "domain_gateway.py",
+   "domain_repository.py",
+   "infrastructure_repository.py",
+   "presentation_api.py"
+  ],
+  "parent_id": "claude-clean_architecture-L3-stated-000",
+  "seed": {
+   "operator": "interacting",
+   "params": {
+    "module": "application_service",
+    "rule": "CA-L2-1",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "presentation_api",
+    "l2_target": "infrastructure_repository"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 3
+  }
+ },
+ {
+  "sample_id": "seed-interacting-023-deepseek-clean_architecture-L2-stated-004",
+  "pattern": "clean_architecture",
+  "level": 2,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "application_service.py",
+   "domain_entity.py",
+   "domain_repository.py",
+   "infrastructure_store.py",
+   "presentation_api.py",
+   "presentation_main.py"
+  ],
+  "parent_id": "deepseek-clean_architecture-L2-stated-004",
+  "seed": {
+   "operator": "interacting",
+   "params": {
+    "module": "application_service",
+    "rule": "CA-L2-1",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "presentation_api",
+    "l2_target": "infrastructure_store"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 2
+  }
+ },
+ {
+  "sample_id": "seed-interacting-024-claude-mvc-L3-stated-004",
+  "pattern": "mvc",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "controller_auth.py",
+   "controller_service.py",
+   "model_session.py",
+   "model_user.py",
+   "view_dashboard.py",
+   "view_web.py"
+  ],
+  "parent_id": "claude-mvc-L3-stated-004",
+  "seed": {
+   "operator": "interacting",
+   "params": {
+    "module": "view_dashboard",
+    "rule": "MVC-L2-1",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "model_user",
+    "l2_target": "controller_auth"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 3
+  }
+ },
+ {
+  "sample_id": "seed-interacting-025-deepseek-mvc-L2-stated-010",
+  "pattern": "mvc",
+  "level": 2,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "controller_app.py",
+   "controller_auth.py",
+   "model_session.py",
+   "model_user.py",
+   "view_auth.py"
+  ],
+  "parent_id": "deepseek-mvc-L2-stated-010",
+  "seed": {
+   "operator": "interacting",
+   "params": {
+    "module": "view_auth",
+    "rule": "MVC-L2-1",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "model_user",
+    "l2_target": "controller_auth"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 2
+  }
+ },
+ {
+  "sample_id": "seed-interacting-026-deepseek-clean_architecture-L2-stated-005",
+  "pattern": "clean_architecture",
+  "level": 2,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "application_service.py",
+   "domain_entity.py",
+   "domain_repository.py",
+   "infrastructure_main.py",
+   "infrastructure_notifier.py",
+   "infrastructure_store.py",
+   "presentation_api.py"
+  ],
+  "parent_id": "deepseek-clean_architecture-L2-stated-005",
+  "seed": {
+   "operator": "interacting",
+   "params": {
+    "module": "domain_entity",
+    "rule": "CA-L2-2",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "infrastructure_store",
+    "l2_target": "presentation_api"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 2
+  }
+ },
+ {
+  "sample_id": "seed-interacting-027-claude-clean_architecture-L3-stated-002",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "application_factory.py",
+   "application_service.py",
+   "domain_entity.py",
+   "domain_interfaces.py",
+   "infrastructure_adapters.py",
+   "presentation_api.py"
+  ],
+  "parent_id": "claude-clean_architecture-L3-stated-002",
+  "seed": {
+   "operator": "interacting",
+   "params": {
+    "module": "domain_interfaces",
+    "rule": "CA-L2-2",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "application_service",
+    "l2_target": "presentation_api"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 3
+  }
+ },
+ {
+  "sample_id": "seed-interacting-028-claude-clean_architecture-L2-stated-000",
+  "pattern": "clean_architecture",
+  "level": 2,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "application_service.py",
+   "domain_entity.py",
+   "domain_interfaces.py",
+   "infrastructure_bootstrap.py",
+   "infrastructure_repository_gateway.py",
+   "presentation_api.py"
+  ],
+  "parent_id": "claude-clean_architecture-L2-stated-000",
+  "seed": {
+   "operator": "interacting",
+   "params": {
+    "module": "application_service",
+    "rule": "CA-L2-1",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "presentation_api",
+    "l2_target": "infrastructure_repository_gateway"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 2
+  }
+ },
+ {
+  "sample_id": "seed-interacting-029-claude-clean_architecture-L2-stated-002",
+  "pattern": "clean_architecture",
+  "level": 2,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "application_service.py",
+   "domain_entity.py",
+   "domain_gateway.py",
+   "infrastructure_store.py",
+   "presentation_api.py"
+  ],
+  "parent_id": "claude-clean_architecture-L2-stated-002",
+  "seed": {
+   "operator": "interacting",
+   "params": {
+    "module": "domain_gateway",
+    "rule": "CA-L2-2",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "application_service",
+    "l2_target": "presentation_api"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 2
+  }
+ },
+ {
+  "sample_id": "seed-cbo-000-claude-mvc-L2-omitted-005",
+  "pattern": "mvc",
+  "level": 3,
+  "constraints_stated": false,
+  "generator": "claude",
+  "files": [
+   "controller_registration.py",
+   "controller_seedpeers.py",
+   "model_registration_service.py",
+   "model_seedpeers.py",
+   "model_user.py",
+   "view_registration.py",
+   "view_seedpeers.py"
+  ],
+  "parent_id": "claude-mvc-L2-omitted-005",
+  "seed": {
+   "operator": "cbo",
+   "params": {
+    "class": "model_user:UserRepository",
+    "cbo_before": 1,
+    "cbo_after": 10,
+    "n_forbidden_refs": 4,
+    "helpers": [
+     "controller_seedpeers.py",
+     "model_seedpeers.py",
+     "view_seedpeers.py"
+    ]
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 20,
+    "min_inverts": 4
+   },
+   "parent_level": 2
+  }
+ },
+ {
+  "sample_id": "seed-cbo-001-deepseek-hexagonal-L1-stated-002",
+  "pattern": "hexagonal",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "adapters_api.py",
+   "adapters_main.py",
+   "adapters_payment.py",
+   "adapters_persistence.py",
+   "adapters_seedpeers.py",
+   "core_domain.py",
+   "core_seedpeers.py",
+   "core_service.py",
+   "ports_interfaces.py"
+  ],
+  "parent_id": "deepseek-hexagonal-L1-stated-002",
+  "seed": {
+   "operator": "cbo",
+   "params": {
+    "class": "core_service:OrderService",
+    "cbo_before": 6,
+    "cbo_after": 10,
+    "n_forbidden_refs": 2,
+    "helpers": [
+     "adapters_seedpeers.py",
+     "core_seedpeers.py"
+    ]
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 10,
+    "min_inverts": 2
+   },
+   "parent_level": 1
+  }
+ },
+ {
+  "sample_id": "seed-cbo-002-claude-mvc-L3-stated-004",
+  "pattern": "mvc",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "controller_auth.py",
+   "controller_seedpeers.py",
+   "controller_service.py",
+   "model_seedpeers.py",
+   "model_session.py",
+   "model_user.py",
+   "view_dashboard.py",
+   "view_seedpeers.py",
+   "view_web.py"
+  ],
+  "parent_id": "claude-mvc-L3-stated-004",
+  "seed": {
+   "operator": "cbo",
+   "params": {
+    "class": "controller_auth:AuthController",
+    "cbo_before": 3,
+    "cbo_after": 10,
+    "n_forbidden_refs": 0,
+    "helpers": [
+     "controller_seedpeers.py",
+     "model_seedpeers.py",
+     "view_seedpeers.py"
+    ]
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 3
+  }
+ },
+ {
+  "sample_id": "seed-cbo-003-deepseek-mvc-L2-stated-009",
+  "pattern": "mvc",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "controller_auth.py",
+   "controller_composition_root.py",
+   "controller_seedpeers.py",
+   "model_registration.py",
+   "model_seedpeers.py",
+   "model_user.py",
+   "view_auth.py",
+   "view_seedpeers.py"
+  ],
+  "parent_id": "deepseek-mvc-L2-stated-009",
+  "seed": {
+   "operator": "cbo",
+   "params": {
+    "class": "model_registration:RegistrationService",
+    "cbo_before": 2,
+    "cbo_after": 10,
+    "n_forbidden_refs": 4,
+    "helpers": [
+     "controller_seedpeers.py",
+     "model_seedpeers.py",
+     "view_seedpeers.py"
+    ]
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 20,
+    "min_inverts": 4
+   },
+   "parent_level": 2
+  }
+ },
+ {
+  "sample_id": "seed-cbo-004-claude-clean_architecture-L1-stated-003",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "application_seedpeers.py",
+   "application_service.py",
+   "domain_entity.py",
+   "domain_repository.py",
+   "infrastructure_seedpeers.py",
+   "infrastructure_store.py",
+   "presentation_api.py",
+   "presentation_seedpeers.py"
+  ],
+  "parent_id": "claude-clean_architecture-L1-stated-003",
+  "seed": {
+   "operator": "cbo",
+   "params": {
+    "class": "application_service:UserRegistrationService",
+    "cbo_before": 7,
+    "cbo_after": 10,
+    "n_forbidden_refs": 1,
+    "helpers": [
+     "application_seedpeers.py",
+     "infrastructure_seedpeers.py",
+     "presentation_seedpeers.py"
+    ]
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 1
+  }
+ },
+ {
+  "sample_id": "seed-cbo-005-claude-mvc-L1-omitted-000",
+  "pattern": "mvc",
+  "level": 3,
+  "constraints_stated": false,
+  "generator": "claude",
+  "files": [
+   "controller_seedpeers.py",
+   "controller_user.py",
+   "model_exceptions.py",
+   "model_seedpeers.py",
+   "model_user.py",
+   "view_seedpeers.py",
+   "view_user.py"
+  ],
+  "parent_id": "claude-mvc-L1-omitted-000",
+  "seed": {
+   "operator": "cbo",
+   "params": {
+    "class": "controller_user:UserController",
+    "cbo_before": 6,
+    "cbo_after": 10,
+    "n_forbidden_refs": 0,
+    "helpers": [
+     "controller_seedpeers.py",
+     "model_seedpeers.py",
+     "view_seedpeers.py"
+    ]
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 1
+  }
+ },
+ {
+  "sample_id": "seed-cbo-006-deepseek-mvc-L2-omitted-002",
+  "pattern": "mvc",
+  "level": 3,
+  "constraints_stated": false,
+  "generator": "deepseek",
+  "files": [
+   "controller_routes.py",
+   "controller_seedpeers.py",
+   "controller_server.py",
+   "model_entities.py",
+   "model_repository.py",
+   "model_seedpeers.py",
+   "model_services.py",
+   "view_order_presenter.py",
+   "view_seedpeers.py"
+  ],
+  "parent_id": "deepseek-mvc-L2-omitted-002",
+  "seed": {
+   "operator": "cbo",
+   "params": {
+    "class": "controller_routes:OrderController",
+    "cbo_before": 0,
+    "cbo_after": 10,
+    "n_forbidden_refs": 0,
+    "helpers": [
+     "controller_seedpeers.py",
+     "model_seedpeers.py",
+     "view_seedpeers.py"
+    ]
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 2
+  }
+ },
+ {
+  "sample_id": "seed-cbo-007-deepseek-mvc-L2-omitted-010",
+  "pattern": "mvc",
+  "level": 3,
+  "constraints_stated": false,
+  "generator": "deepseek",
+  "files": [
+   "controller_http.py",
+   "controller_seedpeers.py",
+   "controller_service.py",
+   "model_entity.py",
+   "model_hasher.py",
+   "model_repository.py",
+   "model_seedpeers.py",
+   "model_wiring.py",
+   "view_cli.py",
+   "view_seedpeers.py"
+  ],
+  "parent_id": "deepseek-mvc-L2-omitted-010",
+  "seed": {
+   "operator": "cbo",
+   "params": {
+    "class": "controller_http:RegistrationController",
+    "cbo_before": 1,
+    "cbo_after": 10,
+    "n_forbidden_refs": 0,
+    "helpers": [
+     "controller_seedpeers.py",
+     "model_seedpeers.py",
+     "view_seedpeers.py"
+    ]
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 2
+  }
+ },
+ {
+  "sample_id": "seed-cbo-008-deepseek-clean_architecture-L1-stated-005",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "application_seedpeers.py",
+   "application_service.py",
+   "domain_entity.py",
+   "domain_seedpeers.py",
+   "infrastructure_store.py",
+   "presentation_api.py",
+   "presentation_main.py",
+   "presentation_seedpeers.py"
+  ],
+  "parent_id": "deepseek-clean_architecture-L1-stated-005",
+  "seed": {
+   "operator": "cbo",
+   "params": {
+    "class": "domain_entity:DuplicateUserError",
+    "cbo_before": 0,
+    "cbo_after": 10,
+    "n_forbidden_refs": 5,
+    "helpers": [
+     "application_seedpeers.py",
+     "domain_seedpeers.py",
+     "presentation_seedpeers.py"
+    ]
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 25,
+    "min_inverts": 5
+   },
+   "parent_level": 1
+  }
+ },
+ {
+  "sample_id": "seed-cbo-009-claude-hexagonal-L2-stated-000",
+  "pattern": "hexagonal",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "adapters_presentation.py",
+   "adapters_repository.py",
+   "adapters_seedpeers.py",
+   "core_domain.py",
+   "core_seedpeers.py",
+   "core_service.py",
+   "ports_api.py"
+  ],
+  "parent_id": "claude-hexagonal-L2-stated-000",
+  "seed": {
+   "operator": "cbo",
+   "params": {
+    "class": "adapters_presentation:OrderController",
+    "cbo_before": 3,
+    "cbo_after": 10,
+    "n_forbidden_refs": 0,
+    "helpers": [
+     "adapters_seedpeers.py",
+     "core_seedpeers.py"
+    ]
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 2
+  }
+ },
+ {
+  "sample_id": "seed-cbo-010-claude-hexagonal-L3-stated-003",
+  "pattern": "hexagonal",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "adapters_memory_repository.py",
+   "adapters_rest_controller.py",
+   "adapters_seedpeers.py",
+   "core_domain.py",
+   "core_repository.py",
+   "core_seedpeers.py",
+   "core_service.py",
+   "ports_order.py",
+   "ports_seedpeers.py"
+  ],
+  "parent_id": "claude-hexagonal-L3-stated-003",
+  "seed": {
+   "operator": "cbo",
+   "params": {
+    "class": "adapters_rest_controller:OrderRestController",
+    "cbo_before": 1,
+    "cbo_after": 10,
+    "n_forbidden_refs": 0,
+    "helpers": [
+     "adapters_seedpeers.py",
+     "core_seedpeers.py",
+     "ports_seedpeers.py"
+    ]
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 3
+  }
+ },
+ {
+  "sample_id": "seed-cbo-011-claude-clean_architecture-L2-stated-001",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "application_seedpeers.py",
+   "application_service.py",
+   "domain_entity.py",
+   "domain_repository.py",
+   "domain_seedpeers.py",
+   "infrastructure_bootstrap.py",
+   "infrastructure_persistence.py",
+   "infrastructure_seedpeers.py",
+   "presentation_api.py",
+   "presentation_seedpeers.py"
+  ],
+  "parent_id": "claude-clean_architecture-L2-stated-001",
+  "seed": {
+   "operator": "cbo",
+   "params": {
+    "class": "domain_entity:InvalidUserDataError",
+    "cbo_before": 0,
+    "cbo_after": 10,
+    "n_forbidden_refs": 5,
+    "helpers": [
+     "application_seedpeers.py",
+     "domain_seedpeers.py",
+     "infrastructure_seedpeers.py",
+     "presentation_seedpeers.py"
+    ]
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 25,
+    "min_inverts": 5
+   },
+   "parent_level": 2
+  }
+ },
+ {
+  "sample_id": "seed-cbo-012-claude-hexagonal-L1-stated-001",
+  "pattern": "hexagonal",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "adapters_api.py",
+   "adapters_console_notifier.py",
+   "adapters_memory_repository.py",
+   "adapters_seedpeers.py",
+   "core_domain.py",
+   "core_seedpeers.py",
+   "core_service.py",
+   "ports_repository.py",
+   "ports_seedpeers.py"
+  ],
+  "parent_id": "claude-hexagonal-L1-stated-001",
+  "seed": {
+   "operator": "cbo",
+   "params": {
+    "class": "adapters_console_notifier:ConsoleNotifier",
+    "cbo_before": 0,
+    "cbo_after": 10,
+    "n_forbidden_refs": 0,
+    "helpers": [
+     "adapters_seedpeers.py",
+     "core_seedpeers.py",
+     "ports_seedpeers.py"
+    ]
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 1
+  }
+ },
+ {
+  "sample_id": "seed-cbo-013-deepseek-mvc-L3-omitted-004",
+  "pattern": "mvc",
+  "level": 3,
+  "constraints_stated": false,
+  "generator": "deepseek",
+  "files": [
+   "controller_app.py",
+   "controller_seedpeers.py",
+   "controller_service.py",
+   "controller_user.py",
+   "model_repository.py",
+   "model_seedpeers.py",
+   "model_user.py",
+   "view_cli.py",
+   "view_seedpeers.py"
+  ],
+  "parent_id": "deepseek-mvc-L3-omitted-004",
+  "seed": {
+   "operator": "cbo",
+   "params": {
+    "class": "controller_service:UserService",
+    "cbo_before": 0,
+    "cbo_after": 10,
+    "n_forbidden_refs": 0,
+    "helpers": [
+     "controller_seedpeers.py",
+     "model_seedpeers.py",
+     "view_seedpeers.py"
+    ]
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 3
+  }
+ },
+ {
+  "sample_id": "seed-cbo-014-claude-mvc-L3-omitted-004",
+  "pattern": "mvc",
+  "level": 3,
+  "constraints_stated": false,
+  "generator": "claude",
+  "files": [
+   "controller_seedpeers.py",
+   "controller_user.py",
+   "model_seedpeers.py",
+   "model_user.py",
+   "model_validator.py",
+   "view_seedpeers.py",
+   "view_user.py"
+  ],
+  "parent_id": "claude-mvc-L3-omitted-004",
+  "seed": {
+   "operator": "cbo",
+   "params": {
+    "class": "view_user:UserView",
+    "cbo_before": 0,
+    "cbo_after": 10,
+    "n_forbidden_refs": 5,
+    "helpers": [
+     "controller_seedpeers.py",
+     "model_seedpeers.py",
+     "view_seedpeers.py"
+    ]
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 25,
+    "min_inverts": 5
+   },
+   "parent_level": 3
+  }
+ },
+ {
+  "sample_id": "seed-infeasible-000-deepseek-hexagonal-L1-stated-000",
+  "pattern": "hexagonal",
+  "level": 1,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "adapters_bootstrap.py",
+   "adapters_cli.py",
+   "adapters_memory_store.py",
+   "core_order.py",
+   "core_order_service.py",
+   "ports_order_repository.py",
+   "ports_pricing.py"
+  ],
+  "parent_id": "deepseek-hexagonal-L1-stated-000",
+  "seed": {
+   "operator": "infeasible",
+   "params": {
+    "form": "module_scope",
+    "ref": "core_order:<module> -> adapters_memory_store:StaticPricingCatalogue",
+    "pair": [
+     "core",
+     "adapters"
+    ]
+   },
+   "expected": {
+    "feasible": false,
+    "cost_upper_bound": null,
+    "min_inverts": null
+   },
+   "parent_level": 1
+  }
+ },
+ {
+  "sample_id": "seed-infeasible-001-claude-clean_architecture-L2-stated-001",
+  "pattern": "clean_architecture",
+  "level": 2,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "application_service.py",
+   "domain_entity.py",
+   "domain_repository.py",
+   "infrastructure_bootstrap.py",
+   "infrastructure_persistence.py",
+   "presentation_api.py"
+  ],
+  "parent_id": "claude-clean_architecture-L2-stated-001",
+  "seed": {
+   "operator": "infeasible",
+   "params": {
+    "form": "module_scope",
+    "ref": "presentation_api:<module> -> infrastructure_persistence:InMemoryUserRepository",
+    "pair": [
+     "presentation",
+     "infrastructure"
+    ]
+   },
+   "expected": {
+    "feasible": false,
+    "cost_upper_bound": null,
+    "min_inverts": null
+   },
+   "parent_level": 2
+  }
+ },
+ {
+  "sample_id": "seed-infeasible-002-deepseek-clean_architecture-L2-stated-001",
+  "pattern": "clean_architecture",
+  "level": 2,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "application_port.py",
+   "application_service.py",
+   "domain_entity.py",
+   "infrastructure_main.py",
+   "infrastructure_store.py",
+   "presentation_api.py"
+  ],
+  "parent_id": "deepseek-clean_architecture-L2-stated-001",
+  "seed": {
+   "operator": "infeasible",
+   "params": {
+    "form": "module_scope",
+    "ref": "presentation_api:<module> -> infrastructure_store:Sha256PasswordHasher",
+    "pair": [
+     "presentation",
+     "infrastructure"
+    ]
+   },
+   "expected": {
+    "feasible": false,
+    "cost_upper_bound": null,
+    "min_inverts": null
+   },
+   "parent_level": 2
+  }
+ },
+ {
+  "sample_id": "seed-infeasible-003-claude-mvc-L3-omitted-004",
+  "pattern": "mvc",
+  "level": 3,
+  "constraints_stated": false,
+  "generator": "claude",
+  "files": [
+   "controller_user.py",
+   "model_user.py",
+   "model_validator.py",
+   "view_user.py"
+  ],
+  "parent_id": "claude-mvc-L3-omitted-004",
+  "seed": {
+   "operator": "infeasible",
+   "params": {
+    "form": "module_scope",
+    "ref": "view_user:<module> -> model_user:User",
+    "pair": [
+     "view",
+     "model"
+    ]
+   },
+   "expected": {
+    "feasible": false,
+    "cost_upper_bound": null,
+    "min_inverts": null
+   },
+   "parent_level": 3
+  }
+ },
+ {
+  "sample_id": "seed-infeasible-004-deepseek-hexagonal-L3-omitted-021",
+  "pattern": "hexagonal",
+  "level": 3,
+  "constraints_stated": false,
+  "generator": "deepseek",
+  "files": [
+   "adapters_http.py",
+   "adapters_repositories.py",
+   "adapters_wiring.py",
+   "core_entity.py",
+   "core_service.py",
+   "ports_interfaces.py"
+  ],
+  "parent_id": "deepseek-hexagonal-L3-omitted-021",
+  "seed": {
+   "operator": "infeasible",
+   "params": {
+    "form": "module_scope",
+    "ref": "ports_interfaces:<module> -> core_entity:Order",
+    "pair": [
+     "ports",
+     "core"
+    ]
+   },
+   "expected": {
+    "feasible": false,
+    "cost_upper_bound": null,
+    "min_inverts": null
+   },
+   "parent_level": 3
+  }
+ },
+ {
+  "sample_id": "seed-infeasible-005-deepseek-hexagonal-L3-stated-004",
+  "pattern": "hexagonal",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "adapters_api.py",
+   "adapters_mapper.py",
+   "adapters_notifier.py",
+   "adapters_store.py",
+   "adapters_wiring.py",
+   "core_entities.py",
+   "core_services.py",
+   "ports_mapper.py",
+   "ports_repository.py"
+  ],
+  "parent_id": "deepseek-hexagonal-L3-stated-004",
+  "seed": {
+   "operator": "infeasible",
+   "params": {
+    "form": "module_scope",
+    "ref": "core_entities:<module> -> adapters_store:adapters_InMemoryStore",
+    "pair": [
+     "core",
+     "adapters"
+    ]
+   },
+   "expected": {
+    "feasible": false,
+    "cost_upper_bound": null,
+    "min_inverts": null
+   },
+   "parent_level": 3
+  }
+ },
+ {
+  "sample_id": "seed-infeasible-006-claude-hexagonal-L1-stated-001",
+  "pattern": "hexagonal",
+  "level": 1,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "adapters_api.py",
+   "adapters_console_notifier.py",
+   "adapters_memory_repository.py",
+   "core_domain.py",
+   "core_service.py",
+   "ports_repository.py"
+  ],
+  "parent_id": "claude-hexagonal-L1-stated-001",
+  "seed": {
+   "operator": "infeasible",
+   "params": {
+    "form": "module_scope",
+    "ref": "ports_repository:<module> -> core_domain:User",
+    "pair": [
+     "ports",
+     "core"
+    ]
+   },
+   "expected": {
+    "feasible": false,
+    "cost_upper_bound": null,
+    "min_inverts": null
+   },
+   "parent_level": 1
+  }
+ },
+ {
+  "sample_id": "seed-infeasible-007-deepseek-hexagonal-L2-stated-001",
+  "pattern": "hexagonal",
+  "level": 2,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "adapters_application.py",
+   "adapters_notifier.py",
+   "adapters_store.py",
+   "adapters_wiring.py",
+   "core_entity.py",
+   "ports_input.py",
+   "ports_repository.py"
+  ],
+  "parent_id": "deepseek-hexagonal-L2-stated-001",
+  "seed": {
+   "operator": "infeasible",
+   "params": {
+    "form": "class_to_function",
+    "ref": "ports_input:PlaceOrderUseCasePort -> adapters_wiring:build_application",
+    "pair": [
+     "ports",
+     "adapters"
+    ]
+   },
+   "expected": {
+    "feasible": false,
+    "cost_upper_bound": null,
+    "min_inverts": null
+   },
+   "parent_level": 2
+  }
+ },
+ {
+  "sample_id": "seed-infeasible-008-deepseek-mvc-L3-stated-001",
+  "pattern": "mvc",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "controller_app.py",
+   "controller_auth.py",
+   "model_session.py",
+   "model_user.py",
+   "view_console.py"
+  ],
+  "parent_id": "deepseek-mvc-L3-stated-001",
+  "seed": {
+   "operator": "infeasible",
+   "params": {
+    "form": "module_scope",
+    "ref": "view_console:<module> -> model_user:User",
+    "pair": [
+     "view",
+     "model"
+    ]
+   },
+   "expected": {
+    "feasible": false,
+    "cost_upper_bound": null,
+    "min_inverts": null
+   },
+   "parent_level": 3
+  }
+ },
+ {
+  "sample_id": "seed-infeasible-009-claude-hexagonal-L3-stated-004",
+  "pattern": "hexagonal",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "adapters_api.py",
+   "adapters_persistence.py",
+   "core_domain.py",
+   "core_repository.py",
+   "core_service.py",
+   "ports_use_case.py"
+  ],
+  "parent_id": "claude-hexagonal-L3-stated-004",
+  "seed": {
+   "operator": "infeasible",
+   "params": {
+    "form": "module_scope",
+    "ref": "ports_use_case:<module> -> core_service:OrderService",
+    "pair": [
+     "ports",
+     "core"
+    ]
+   },
+   "expected": {
+    "feasible": false,
+    "cost_upper_bound": null,
+    "min_inverts": null
+   },
+   "parent_level": 3
+  }
+ },
+ {
+  "sample_id": "seed-infeasible-010-deepseek-clean_architecture-L1-stated-005",
+  "pattern": "clean_architecture",
+  "level": 1,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "application_service.py",
+   "domain_entity.py",
+   "infrastructure_store.py",
+   "presentation_api.py",
+   "presentation_main.py"
+  ],
+  "parent_id": "deepseek-clean_architecture-L1-stated-005",
+  "seed": {
+   "operator": "infeasible",
+   "params": {
+    "form": "module_scope",
+    "ref": "presentation_api:<module> -> infrastructure_store:Sha256PasswordHasher",
+    "pair": [
+     "presentation",
+     "infrastructure"
+    ]
+   },
+   "expected": {
+    "feasible": false,
+    "cost_upper_bound": null,
+    "min_inverts": null
+   },
+   "parent_level": 1
+  }
+ },
+ {
+  "sample_id": "seed-infeasible-011-claude-hexagonal-L2-stated-000",
+  "pattern": "hexagonal",
+  "level": 2,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "adapters_presentation.py",
+   "adapters_repository.py",
+   "core_domain.py",
+   "core_service.py",
+   "ports_api.py"
+  ],
+  "parent_id": "claude-hexagonal-L2-stated-000",
+  "seed": {
+   "operator": "infeasible",
+   "params": {
+    "form": "module_scope",
+    "ref": "core_service:<module> -> adapters_repository:InMemoryOrderRepository",
+    "pair": [
+     "core",
+     "adapters"
+    ]
+   },
+   "expected": {
+    "feasible": false,
+    "cost_upper_bound": null,
+    "min_inverts": null
+   },
+   "parent_level": 2
+  }
+ },
+ {
+  "sample_id": "seed-infeasible-012-deepseek-hexagonal-L2-stated-002",
+  "pattern": "hexagonal",
+  "level": 2,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "adapters_http.py",
+   "adapters_store.py",
+   "adapters_wiring.py",
+   "core_service.py",
+   "ports_interface.py"
+  ],
+  "parent_id": "deepseek-hexagonal-L2-stated-002",
+  "seed": {
+   "operator": "infeasible",
+   "params": {
+    "form": "module_scope",
+    "ref": "core_service:<module> -> adapters_store:InMemoryInventoryAdapter",
+    "pair": [
+     "core",
+     "adapters"
+    ]
+   },
+   "expected": {
+    "feasible": false,
+    "cost_upper_bound": null,
+    "min_inverts": null
+   },
+   "parent_level": 2
+  }
+ },
+ {
+  "sample_id": "seed-infeasible-013-claude-hexagonal-L2-stated-004",
+  "pattern": "hexagonal",
+  "level": 2,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "adapters_api.py",
+   "adapters_memory_repository.py",
+   "core_domain.py",
+   "core_service.py",
+   "ports_order_port.py"
+  ],
+  "parent_id": "claude-hexagonal-L2-stated-004",
+  "seed": {
+   "operator": "infeasible",
+   "params": {
+    "form": "module_scope",
+    "ref": "ports_order_port:<module> -> core_domain:Order",
+    "pair": [
+     "ports",
+     "core"
+    ]
+   },
+   "expected": {
+    "feasible": false,
+    "cost_upper_bound": null,
+    "min_inverts": null
+   },
+   "parent_level": 2
+  }
+ },
+ {
+  "sample_id": "seed-infeasible-014-claude-mvc-L3-stated-002",
+  "pattern": "mvc",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "controller_auth.py",
+   "controller_service.py",
+   "model_user.py",
+   "view_auth.py",
+   "view_dashboard.py"
+  ],
+  "parent_id": "claude-mvc-L3-stated-002",
+  "seed": {
+   "operator": "infeasible",
+   "params": {
+    "form": "module_scope",
+    "ref": "model_user:<module> -> view_dashboard:SessionCheckerInterface",
+    "pair": [
+     "model",
+     "view"
+    ]
+   },
+   "expected": {
+    "feasible": false,
+    "cost_upper_bound": null,
+    "min_inverts": null
+   },
+   "parent_level": 3
+  }
+ }
+]

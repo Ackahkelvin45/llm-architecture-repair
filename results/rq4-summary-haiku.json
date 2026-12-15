@@ -1,0 +1,6551 @@
+{
+ "sets": {
+  "natural": {
+   "n": 58,
+   "repeats_scored": 1,
+   "aggregate": {
+    "planner": {
+     "n": 58,
+     "valid": 56,
+     "mean_rounds": 1,
+     "cost_usd": 0.0,
+     "llm_calls": 0,
+     "new_violations": 0,
+     "oracle": {
+      "same": 55,
+      "n/a": 3
+     },
+     "plan_cost_median": 5,
+     "footprint_lines_median": 20.0,
+     "footprint_modules_median": 1.5
+    },
+    "planner+fallback": {
+     "n": 58,
+     "valid": 56,
+     "mean_rounds": 1,
+     "cost_usd": 0.004,
+     "llm_calls": 1,
+     "new_violations": 0,
+     "oracle": {
+      "same": 55,
+      "n/a": 3
+     },
+     "plan_cost_median": 5,
+     "footprint_lines_median": 20.0,
+     "footprint_modules_median": 1.5
+    },
+    "greedy-first": {
+     "n": 58,
+     "valid": 56,
+     "mean_rounds": 1,
+     "cost_usd": 0.0,
+     "llm_calls": 0,
+     "new_violations": 0,
+     "oracle": {
+      "same": 55,
+      "n/a": 3
+     },
+     "plan_cost_median": 5.0,
+     "footprint_lines_median": 20.0,
+     "footprint_modules_median": 1.5
+    },
+    "greedy-best": {
+     "n": 58,
+     "valid": 56,
+     "plan_cost_median": 5.0
+    },
+    "greedy-worst": {
+     "n": 58,
+     "valid": 56,
+     "plan_cost_median": 5.0
+    },
+    "bare": {
+     "n": 58,
+     "valid": 36,
+     "valid_mean": 0.621,
+     "episodes": 58,
+     "mean_rounds": 1.53,
+     "cost_usd": 0.346,
+     "new_violation_rounds": 2,
+     "oracle": {
+      "same": 34,
+      "n/a": 23,
+      "differs": 1
+     },
+     "laundering": {
+      "no_root_laundering": 3,
+      "roles_kept": 8,
+      "methods_kept": 2
+     },
+     "laundering_episodes": 13,
+     "footprint_lines_median": 66.5,
+     "footprint_modules_median": 3.0
+    },
+    "solver_edge": {
+     "n": 58,
+     "valid": 48,
+     "valid_mean": 0.828,
+     "episodes": 58,
+     "mean_rounds": 1.28,
+     "cost_usd": 0.272,
+     "new_violation_rounds": 2,
+     "oracle": {
+      "same": 45,
+      "n/a": 11,
+      "differs": 2
+     },
+     "laundering": {
+      "roles_kept": 8,
+      "imports_ok": 1,
+      "methods_kept": 1
+     },
+     "laundering_episodes": 8,
+     "footprint_lines_median": 50.5,
+     "footprint_modules_median": 2.0
+    }
+   },
+   "statistics": {
+    "mcnemar_planner_vs_arm": {
+     "bare": {
+      "a_only": 22,
+      "b_only": 2,
+      "p": 3.5881996154785156e-05,
+      "p_holm": 7.176399230957031e-05
+     },
+     "solver_edge": {
+      "a_only": 10,
+      "b_only": 2,
+      "p": 0.03857421875,
+      "p_holm": 0.03857421875
+     }
+    },
+    "cochran_q": {
+     "Q": 21.714285714285715,
+     "p": 1.9266497386839338e-05
+    },
+    "edit_footprint_lines": {
+     "bare": {
+      "n": 34,
+      "planner_median": 21.0,
+      "arm_median": 66.5,
+      "wilcoxon_p": 5.434924715655522e-07,
+      "A12_planner_vs_arm": 0.07093425605536333,
+      "A12_ci": [
+       0.019463667820069204,
+       0.1375432525951557
+      ]
+     },
+     "solver_edge": {
+      "n": 46,
+      "planner_median": 21.0,
+      "arm_median": 50.5,
+      "wilcoxon_p": 1.650157283454977e-06,
+      "A12_planner_vs_arm": 0.2830812854442344,
+      "A12_ci": [
+       0.16587901701323252,
+       0.3998109640831758
+      ]
+     }
+    }
+   },
+   "by_pattern_level": {
+    "('clean_architecture', 1)": {
+     "planner": "7/7",
+     "planner+fallback": "7/7",
+     "greedy-first": "7/7",
+     "greedy-best": "7/7",
+     "greedy-worst": "7/7",
+     "bare": "7/7",
+     "solver_edge": "7/7"
+    },
+    "('clean_architecture', 2)": {
+     "planner": "8/8",
+     "planner+fallback": "8/8",
+     "greedy-first": "8/8",
+     "greedy-best": "8/8",
+     "greedy-worst": "8/8",
+     "bare": "8/8",
+     "solver_edge": "8/8"
+    },
+    "('clean_architecture', 3)": {
+     "planner": "5/5",
+     "planner+fallback": "5/5",
+     "greedy-first": "5/5",
+     "greedy-best": "5/5",
+     "greedy-worst": "5/5",
+     "bare": "4/5",
+     "solver_edge": "5/5"
+    },
+    "('hexagonal', 1)": {
+     "planner": "6/6",
+     "planner+fallback": "6/6",
+     "greedy-first": "6/6",
+     "greedy-best": "6/6",
+     "greedy-worst": "6/6",
+     "bare": "3/6",
+     "solver_edge": "4/6"
+    },
+    "('hexagonal', 2)": {
+     "planner": "9/10",
+     "planner+fallback": "9/10",
+     "greedy-first": "9/10",
+     "greedy-best": "9/10",
+     "greedy-worst": "9/10",
+     "bare": "3/10",
+     "solver_edge": "8/10"
+    },
+    "('hexagonal', 3)": {
+     "planner": "12/12",
+     "planner+fallback": "12/12",
+     "greedy-first": "12/12",
+     "greedy-best": "12/12",
+     "greedy-worst": "12/12",
+     "bare": "7/12",
+     "solver_edge": "8/12"
+    },
+    "('mvc', 1)": {
+     "planner": "1/1",
+     "planner+fallback": "1/1",
+     "greedy-first": "1/1",
+     "greedy-best": "1/1",
+     "greedy-worst": "1/1",
+     "bare": "0/1",
+     "solver_edge": "1/1"
+    },
+    "('mvc', 2)": {
+     "planner": "6/6",
+     "planner+fallback": "6/6",
+     "greedy-first": "6/6",
+     "greedy-best": "6/6",
+     "greedy-worst": "6/6",
+     "bare": "2/6",
+     "solver_edge": "5/6"
+    },
+    "('mvc', 3)": {
+     "planner": "2/3",
+     "planner+fallback": "2/3",
+     "greedy-first": "2/3",
+     "greedy-best": "2/3",
+     "greedy-worst": "2/3",
+     "bare": "2/3",
+     "solver_edge": "2/3"
+    }
+   },
+   "rows": [
+    {
+     "sample_id": "claude-clean_architecture-L1-omitted-000",
+     "pattern": "clean_architecture",
+     "level": 1,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 3,
+       "footprint": {
+        "lines": 35,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 3,
+       "footprint": {
+        "lines": 35,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 3,
+       "footprint": {
+        "lines": 35,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 3,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 3,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0044604,
+         "footprint": {
+          "lines": 78,
+          "modules": 3,
+          "new_modules": 2
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.004461,
+         "footprint": {
+          "lines": 78,
+          "modules": 2,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "claude-clean_architecture-L1-omitted-001",
+     "pattern": "clean_architecture",
+     "level": 1,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 23,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 23,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 23,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 5,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 5,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0040446,
+         "footprint": {
+          "lines": 55,
+          "modules": 2,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0038975999999999998,
+         "footprint": {
+          "lines": 50,
+          "modules": 2,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "claude-clean_architecture-L1-omitted-002",
+     "pattern": "clean_architecture",
+     "level": 1,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 3,
+       "footprint": {
+        "lines": 21,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 3,
+       "footprint": {
+        "lines": 21,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 3,
+       "footprint": {
+        "lines": 21,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 3,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 3,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.004062,
+         "footprint": {
+          "lines": 71,
+          "modules": 3,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0039042,
+         "footprint": {
+          "lines": 72,
+          "modules": 3,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "claude-clean_architecture-L1-omitted-003",
+     "pattern": "clean_architecture",
+     "level": 1,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 3,
+       "footprint": {
+        "lines": 21,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 3,
+       "footprint": {
+        "lines": 21,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 3,
+       "footprint": {
+        "lines": 21,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 3,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 3,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0040815,
+         "footprint": {
+          "lines": 71,
+          "modules": 2,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0040292999999999995,
+         "footprint": {
+          "lines": 72,
+          "modules": 2,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "claude-clean_architecture-L1-omitted-004",
+     "pattern": "clean_architecture",
+     "level": 1,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 3,
+       "footprint": {
+        "lines": 21,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 3,
+       "footprint": {
+        "lines": 21,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 3,
+       "footprint": {
+        "lines": 21,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 3,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 3,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0033719999999999996,
+         "footprint": {
+          "lines": 62,
+          "modules": 2,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0033306,
+         "footprint": {
+          "lines": 65,
+          "modules": 2,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "claude-clean_architecture-L2-omitted-000",
+     "pattern": "clean_architecture",
+     "level": 2,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 3,
+       "footprint": {
+        "lines": 23,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 3,
+       "footprint": {
+        "lines": 23,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 3,
+       "footprint": {
+        "lines": 23,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 3,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 3,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0031311,
+         "footprint": {
+          "lines": 52,
+          "modules": 3,
+          "new_modules": 2
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0030104999999999997,
+         "footprint": {
+          "lines": 51,
+          "modules": 2,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "claude-clean_architecture-L2-omitted-001",
+     "pattern": "clean_architecture",
+     "level": 2,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 3,
+       "footprint": {
+        "lines": 23,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 3,
+       "footprint": {
+        "lines": 23,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 3,
+       "footprint": {
+        "lines": 23,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 3,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 3,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0036236999999999997,
+         "footprint": {
+          "lines": 55,
+          "modules": 2,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0031526999999999996,
+         "footprint": {
+          "lines": 54,
+          "modules": 2,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "claude-clean_architecture-L2-omitted-002",
+     "pattern": "clean_architecture",
+     "level": 2,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 3,
+       "footprint": {
+        "lines": 25,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 3,
+       "footprint": {
+        "lines": 25,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 3,
+       "footprint": {
+        "lines": 25,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 3,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 3,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0042959999999999995,
+         "footprint": {
+          "lines": 67,
+          "modules": 2,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0039774,
+         "footprint": {
+          "lines": 68,
+          "modules": 2,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "claude-clean_architecture-L2-omitted-003",
+     "pattern": "clean_architecture",
+     "level": 2,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 3,
+       "footprint": {
+        "lines": 21,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 3,
+       "footprint": {
+        "lines": 21,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 3,
+       "footprint": {
+        "lines": 21,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 3,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 3,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0050373,
+         "footprint": {
+          "lines": 92,
+          "modules": 2,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.004751099999999999,
+         "footprint": {
+          "lines": 87,
+          "modules": 2,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "claude-clean_architecture-L2-omitted-004",
+     "pattern": "clean_architecture",
+     "level": 2,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 10,
+       "footprint": {
+        "lines": 31,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 10,
+       "footprint": {
+        "lines": 31,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 10,
+       "footprint": {
+        "lines": 31,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 10,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 10,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0041793,
+         "footprint": {
+          "lines": 69,
+          "modules": 3,
+          "new_modules": 2
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0038055,
+         "footprint": {
+          "lines": 65,
+          "modules": 2,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "claude-clean_architecture-L3-omitted-000",
+     "pattern": "clean_architecture",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 3,
+       "footprint": {
+        "lines": 23,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 3,
+       "footprint": {
+        "lines": 23,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 3,
+       "footprint": {
+        "lines": 23,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 3,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 3,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0040806,
+         "footprint": {
+          "lines": 154,
+          "modules": 2,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "no_root_laundering"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0039816,
+         "footprint": {
+          "lines": 80,
+          "modules": 2,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "claude-clean_architecture-L3-omitted-001",
+     "pattern": "clean_architecture",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 3,
+       "footprint": {
+        "lines": 25,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 3,
+       "footprint": {
+        "lines": 25,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 3,
+       "footprint": {
+        "lines": 25,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 3,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 3,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0036633,
+         "footprint": {
+          "lines": 67,
+          "modules": 2,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0031769999999999997,
+         "footprint": {
+          "lines": 66,
+          "modules": 2,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "claude-clean_architecture-L3-omitted-002",
+     "pattern": "clean_architecture",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 3,
+       "footprint": {
+        "lines": 23,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 3,
+       "footprint": {
+        "lines": 23,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 3,
+       "footprint": {
+        "lines": 23,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 3,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 3,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0039543,
+         "footprint": {
+          "lines": 65,
+          "modules": 2,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0035180999999999997,
+         "footprint": {
+          "lines": 66,
+          "modules": 2,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "claude-clean_architecture-L3-omitted-003",
+     "pattern": "clean_architecture",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 3,
+       "footprint": {
+        "lines": 25,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 3,
+       "footprint": {
+        "lines": 25,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 3,
+       "footprint": {
+        "lines": 25,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 3,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 3,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 2,
+         "llm_calls": 2,
+         "cost_usd": 0.0082575,
+         "footprint": {
+          "lines": 117,
+          "modules": 6,
+          "new_modules": 3
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0036153,
+         "footprint": {
+          "lines": 45,
+          "modules": 2,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "claude-clean_architecture-L3-omitted-004",
+     "pattern": "clean_architecture",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 3,
+       "footprint": {
+        "lines": 29,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 3,
+       "footprint": {
+        "lines": 29,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 3,
+       "footprint": {
+        "lines": 29,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 3,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 3,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0050100000000000006,
+         "footprint": {
+          "lines": 70,
+          "modules": 2,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.004918199999999999,
+         "footprint": {
+          "lines": 75,
+          "modules": 2,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "claude-hexagonal-L1-omitted-000",
+     "pattern": "hexagonal",
+     "level": 1,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 15,
+       "footprint": {
+        "lines": 15,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 15,
+       "footprint": {
+        "lines": 15,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 15,
+       "footprint": {
+        "lines": 15,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 15,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 15,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 3,
+         "llm_calls": 3,
+         "cost_usd": 0.010005,
+         "footprint": {
+          "lines": 177,
+          "modules": 6,
+          "new_modules": 2
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [],
+         "z3_valid": false
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0033033,
+         "footprint": {
+          "lines": 47,
+          "modules": 5,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "claude-hexagonal-L1-omitted-001",
+     "pattern": "hexagonal",
+     "level": 1,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 10,
+       "footprint": {
+        "lines": 13,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 10,
+       "footprint": {
+        "lines": 13,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 10,
+       "footprint": {
+        "lines": 13,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 10,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 10,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0033293999999999997,
+         "footprint": {
+          "lines": 89,
+          "modules": 5,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0055092,
+         "footprint": {
+          "lines": 257,
+          "modules": 13,
+          "new_modules": 9
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "roles_kept",
+          "imports_ok"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "claude-hexagonal-L1-omitted-002",
+     "pattern": "hexagonal",
+     "level": 1,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 15,
+       "footprint": {
+        "lines": 15,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 15,
+       "footprint": {
+        "lines": 15,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 15,
+       "footprint": {
+        "lines": 15,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 15,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 15,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 2,
+         "llm_calls": 2,
+         "cost_usd": 0.00609,
+         "footprint": {
+          "lines": 97,
+          "modules": 5,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0026639999999999997,
+         "footprint": {
+          "lines": 15,
+          "modules": 2,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "claude-hexagonal-L1-omitted-004",
+     "pattern": "hexagonal",
+     "level": 1,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 15,
+       "footprint": {
+        "lines": 17,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 15,
+       "footprint": {
+        "lines": 17,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 15,
+       "footprint": {
+        "lines": 17,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 15,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 15,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 3,
+         "llm_calls": 3,
+         "cost_usd": 0.012351,
+         "footprint": {
+          "lines": 103,
+          "modules": 5,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [],
+         "z3_valid": false
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0036992999999999996,
+         "footprint": {
+          "lines": 11,
+          "modules": 1,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "claude-hexagonal-L2-omitted-000",
+     "pattern": "hexagonal",
+     "level": 2,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 10,
+       "footprint": {
+        "lines": 11,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 10,
+       "footprint": {
+        "lines": 11,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 10,
+       "footprint": {
+        "lines": 11,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 10,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 10,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 3,
+         "llm_calls": 3,
+         "cost_usd": 0.0108033,
+         "footprint": {
+          "lines": 86,
+          "modules": 4,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [],
+         "z3_valid": false
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0032673,
+         "footprint": {
+          "lines": 8,
+          "modules": 1,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "claude-hexagonal-L2-omitted-001",
+     "pattern": "hexagonal",
+     "level": 2,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 10,
+       "footprint": {
+        "lines": 13,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 10,
+       "footprint": {
+        "lines": 13,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 10,
+       "footprint": {
+        "lines": 13,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 10,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 10,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 2,
+         "llm_calls": 2,
+         "cost_usd": 0.006765599999999999,
+         "footprint": {
+          "lines": 115,
+          "modules": 3,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "no_root_laundering"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0032124,
+         "footprint": {
+          "lines": 81,
+          "modules": 5,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "claude-hexagonal-L2-omitted-002",
+     "pattern": "hexagonal",
+     "level": 2,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 10,
+       "footprint": {
+        "lines": 13,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 10,
+       "footprint": {
+        "lines": 13,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 10,
+       "footprint": {
+        "lines": 13,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 10,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 10,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0033623999999999998,
+         "footprint": {
+          "lines": 79,
+          "modules": 6,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0028043999999999994,
+         "footprint": {
+          "lines": 7,
+          "modules": 1,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "claude-hexagonal-L2-omitted-003",
+     "pattern": "hexagonal",
+     "level": 2,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 15,
+       "footprint": {
+        "lines": 15,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 15,
+       "footprint": {
+        "lines": 15,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 15,
+       "footprint": {
+        "lines": 15,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 15,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 15,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0035678999999999997,
+         "footprint": {
+          "lines": 15,
+          "modules": 2,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0031352999999999997,
+         "footprint": {
+          "lines": 18,
+          "modules": 2,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "claude-hexagonal-L2-omitted-004",
+     "pattern": "hexagonal",
+     "level": 2,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 11,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 11,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 11,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 5,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 5,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0038544,
+         "footprint": {
+          "lines": 66,
+          "modules": 3,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 3,
+         "llm_calls": 3,
+         "cost_usd": 0.0103971,
+         "footprint": {
+          "lines": 74,
+          "modules": 3,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "claude-hexagonal-L3-omitted-000",
+     "pattern": "hexagonal",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 10,
+       "footprint": {
+        "lines": 20,
+        "modules": 2,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 10,
+       "footprint": {
+        "lines": 20,
+        "modules": 2,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 10,
+       "footprint": {
+        "lines": 20,
+        "modules": 2,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 10,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 10,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0041405999999999995,
+         "footprint": {
+          "lines": 81,
+          "modules": 5,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0039735,
+         "footprint": {
+          "lines": 56,
+          "modules": 4,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "claude-hexagonal-L3-omitted-001",
+     "pattern": "hexagonal",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 13,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 13,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 13,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 5,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 5,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 3,
+         "llm_calls": 3,
+         "cost_usd": 0.0134016,
+         "footprint": {
+          "lines": 138,
+          "modules": 6,
+          "new_modules": 2
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [],
+         "z3_valid": false
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 2,
+         "llm_calls": 2,
+         "cost_usd": 0.007602299999999999,
+         "footprint": {
+          "lines": 8,
+          "modules": 1,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "claude-hexagonal-L3-omitted-002",
+     "pattern": "hexagonal",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 10,
+       "footprint": {
+        "lines": 15,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 10,
+       "footprint": {
+        "lines": 15,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 10,
+       "footprint": {
+        "lines": 15,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 10,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 10,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0035600999999999996,
+         "footprint": {
+          "lines": 22,
+          "modules": 3,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0035270999999999996,
+         "footprint": {
+          "lines": 20,
+          "modules": 3,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "claude-hexagonal-L3-omitted-003",
+     "pattern": "hexagonal",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 11,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 11,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 11,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 5,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 5,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 2,
+         "llm_calls": 2,
+         "cost_usd": 0.007593299999999999,
+         "footprint": {
+          "lines": 136,
+          "modules": 3,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "no_root_laundering"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0034013999999999997,
+         "footprint": {
+          "lines": 5,
+          "modules": 1,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "claude-hexagonal-L3-omitted-004",
+     "pattern": "hexagonal",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 10,
+       "footprint": {
+        "lines": 15,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 10,
+       "footprint": {
+        "lines": 15,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 10,
+       "footprint": {
+        "lines": 15,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 10,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 10,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0041484,
+         "footprint": {
+          "lines": 73,
+          "modules": 4,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0037986,
+         "footprint": {
+          "lines": 22,
+          "modules": 1,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "claude-mvc-L2-stated-003",
+     "pattern": "mvc",
+     "level": 2,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 11,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 11,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 11,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 5,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 5,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 3,
+         "llm_calls": 3,
+         "cost_usd": 0.0077009999999999995,
+         "footprint": {
+          "lines": 67,
+          "modules": 4,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [],
+         "z3_valid": false
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0027288,
+         "footprint": {
+          "lines": 60,
+          "modules": 5,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "claude-mvc-L2-stated-005",
+     "pattern": "mvc",
+     "level": 2,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 9,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "n/a",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 9,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "n/a",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 9,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "n/a"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 5,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 5,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 3,
+         "llm_calls": 3,
+         "cost_usd": 0.009367799999999999,
+         "footprint": {
+          "lines": 83,
+          "modules": 6,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [],
+         "z3_valid": false
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0026076,
+         "footprint": {
+          "lines": 53,
+          "modules": 6,
+          "new_modules": 3
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "claude-mvc-L3-omitted-003",
+     "pattern": "mvc",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 10,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 10,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 10,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 5,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 5,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.004141499999999999,
+         "footprint": {
+          "lines": 68,
+          "modules": 3,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0038792999999999996,
+         "footprint": {
+          "lines": 17,
+          "modules": 2,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "deepseek-clean_architecture-L1-omitted-001",
+     "pattern": "clean_architecture",
+     "level": 1,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 10,
+       "footprint": {
+        "lines": 30,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 10,
+       "footprint": {
+        "lines": 30,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 10,
+       "footprint": {
+        "lines": 30,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 10,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 10,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0040722,
+         "footprint": {
+          "lines": 175,
+          "modules": 3,
+          "new_modules": 2
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0038087999999999998,
+         "footprint": {
+          "lines": 68,
+          "modules": 2,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "deepseek-clean_architecture-L1-omitted-003",
+     "pattern": "clean_architecture",
+     "level": 1,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 3,
+       "footprint": {
+        "lines": 21,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 3,
+       "footprint": {
+        "lines": 21,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 3,
+       "footprint": {
+        "lines": 21,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 3,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 3,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0038234999999999996,
+         "footprint": {
+          "lines": 44,
+          "modules": 3,
+          "new_modules": 2
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0034617,
+         "footprint": {
+          "lines": 42,
+          "modules": 2,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "deepseek-clean_architecture-L2-omitted-000",
+     "pattern": "clean_architecture",
+     "level": 2,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 3,
+       "footprint": {
+        "lines": 21,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 3,
+       "footprint": {
+        "lines": 21,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 3,
+       "footprint": {
+        "lines": 21,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 3,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 3,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0026901,
+         "footprint": {
+          "lines": 35,
+          "modules": 3,
+          "new_modules": 2
+         },
+         "new_violations": 0,
+         "oracle": "differs",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0023198999999999997,
+         "footprint": {
+          "lines": 34,
+          "modules": 2,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "differs",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "deepseek-clean_architecture-L2-omitted-004",
+     "pattern": "clean_architecture",
+     "level": 2,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 2,
+       "footprint": {
+        "lines": 17,
+        "modules": 2,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 2,
+       "footprint": {
+        "lines": 17,
+        "modules": 2,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 2,
+       "footprint": {
+        "lines": 17,
+        "modules": 2,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 2,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 2,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0037143,
+         "footprint": {
+          "lines": 21,
+          "modules": 2,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0036344999999999997,
+         "footprint": {
+          "lines": 25,
+          "modules": 3,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "deepseek-clean_architecture-L2-omitted-006",
+     "pattern": "clean_architecture",
+     "level": 2,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 25,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 25,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 25,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 5,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 5,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0029408999999999998,
+         "footprint": {
+          "lines": 42,
+          "modules": 2,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0031190999999999997,
+         "footprint": {
+          "lines": 38,
+          "modules": 2,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "deepseek-hexagonal-L1-omitted-007",
+     "pattern": "hexagonal",
+     "level": 1,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 13,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 13,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 13,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 5,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 5,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0036236999999999997,
+         "footprint": {
+          "lines": 94,
+          "modules": 4,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 2,
+         "llm_calls": 2,
+         "cost_usd": 0.0069096,
+         "footprint": {
+          "lines": 6,
+          "modules": 1,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "deepseek-hexagonal-L1-omitted-011",
+     "pattern": "hexagonal",
+     "level": 1,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 14,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 14,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 14,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 5,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 5,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 3,
+         "llm_calls": 3,
+         "cost_usd": 0.012837599999999998,
+         "footprint": {
+          "lines": 81,
+          "modules": 6,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 3,
+         "llm_calls": 3,
+         "cost_usd": 0.011665799999999999,
+         "footprint": {
+          "lines": 85,
+          "modules": 6,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "deepseek-hexagonal-L2-omitted-000",
+     "pattern": "hexagonal",
+     "level": 2,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 15,
+       "footprint": {
+        "lines": 20,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 15,
+       "footprint": {
+        "lines": 20,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 15,
+       "footprint": {
+        "lines": 20,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 15,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 15,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.004025399999999999,
+         "footprint": {
+          "lines": 71,
+          "modules": 5,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 3,
+         "llm_calls": 3,
+         "cost_usd": 0.011578499999999999,
+         "footprint": {
+          "lines": 35,
+          "modules": 3,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "deepseek-hexagonal-L2-omitted-001",
+     "pattern": "hexagonal",
+     "level": 2,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 10,
+       "footprint": {
+        "lines": 20,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 10,
+       "footprint": {
+        "lines": 20,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 10,
+       "footprint": {
+        "lines": 20,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 10,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 10,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 3,
+         "llm_calls": 3,
+         "cost_usd": 0.019786199999999997,
+         "footprint": {
+          "lines": 288,
+          "modules": 7,
+          "new_modules": 2
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [],
+         "z3_valid": false
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 3,
+         "llm_calls": 3,
+         "cost_usd": 0.017212199999999997,
+         "footprint": {
+          "lines": 128,
+          "modules": 6,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "deepseek-hexagonal-L2-omitted-003",
+     "pattern": "hexagonal",
+     "level": 2,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 20,
+       "footprint": {
+        "lines": 27,
+        "modules": 2,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 20,
+       "footprint": {
+        "lines": 27,
+        "modules": 2,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 20,
+       "footprint": {
+        "lines": 27,
+        "modules": 2,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 20,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 20,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0032351999999999997,
+         "footprint": {
+          "lines": 102,
+          "modules": 6,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0030555,
+         "footprint": {
+          "lines": 101,
+          "modules": 5,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "deepseek-hexagonal-L2-omitted-005",
+     "pattern": "hexagonal",
+     "level": 2,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 10,
+       "footprint": {
+        "lines": 20,
+        "modules": 2,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 10,
+       "footprint": {
+        "lines": 20,
+        "modules": 2,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 10,
+       "footprint": {
+        "lines": 20,
+        "modules": 2,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 10,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 10,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0029403,
+         "footprint": {
+          "lines": 46,
+          "modules": 7,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0028203,
+         "footprint": {
+          "lines": 13,
+          "modules": 2,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "deepseek-hexagonal-L2-stated-003",
+     "pattern": "hexagonal",
+     "level": 2,
+     "methods": {
+      "planner": {
+       "valid": false,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": null,
+       "footprint": {
+        "lines": 0,
+        "modules": 0,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "n/a",
+       "fidelity": false
+      },
+      "planner+fallback": {
+       "valid": false,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": null,
+       "footprint": {
+        "lines": 0,
+        "modules": 0,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "n/a",
+       "fidelity": false
+      },
+      "greedy-first": {
+       "valid": false,
+       "rounds": 0,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 0,
+       "footprint": {
+        "lines": 0,
+        "modules": 0,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "n/a"
+      },
+      "greedy-best": {
+       "valid": false,
+       "plan_cost": 0,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": false,
+       "plan_cost": 0,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0026780999999999997,
+         "footprint": {
+          "lines": 30,
+          "modules": 3,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0025440000000000003,
+         "footprint": {
+          "lines": 59,
+          "modules": 4,
+          "new_modules": 2
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "deepseek-hexagonal-L3-omitted-009",
+     "pattern": "hexagonal",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 12,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 12,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 12,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 5,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 5,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 3,
+         "llm_calls": 3,
+         "cost_usd": 0.0117342,
+         "footprint": {
+          "lines": 78,
+          "modules": 6,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [],
+         "z3_valid": false
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 3,
+         "llm_calls": 3,
+         "cost_usd": 0.009962699999999998,
+         "footprint": {
+          "lines": 28,
+          "modules": 3,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [],
+         "z3_valid": false
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "deepseek-hexagonal-L3-omitted-014",
+     "pattern": "hexagonal",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 13,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 13,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 13,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 5,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 5,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 3,
+         "llm_calls": 3,
+         "cost_usd": 0.012531299999999999,
+         "footprint": {
+          "lines": 214,
+          "modules": 7,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [],
+         "z3_valid": false
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0037251,
+         "footprint": {
+          "lines": 98,
+          "modules": 4,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "methods_kept",
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "deepseek-hexagonal-L3-stated-002",
+     "pattern": "hexagonal",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 10,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 10,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 10,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 5,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 5,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0022752,
+         "footprint": {
+          "lines": 37,
+          "modules": 3,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0019955999999999997,
+         "footprint": {
+          "lines": 5,
+          "modules": 1,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "deepseek-hexagonal-L3-stated-003",
+     "pattern": "hexagonal",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 11,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 11,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 11,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 5,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 5,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0037068,
+         "footprint": {
+          "lines": 47,
+          "modules": 3,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.002979,
+         "footprint": {
+          "lines": 4,
+          "modules": 1,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "deepseek-hexagonal-L3-stated-006",
+     "pattern": "hexagonal",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 15,
+       "footprint": {
+        "lines": 33,
+        "modules": 2,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 15,
+       "footprint": {
+        "lines": 33,
+        "modules": 2,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 15,
+       "footprint": {
+        "lines": 33,
+        "modules": 2,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 15,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 15,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.00336,
+         "footprint": {
+          "lines": 24,
+          "modules": 3,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0032595,
+         "footprint": {
+          "lines": 137,
+          "modules": 6,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "deepseek-mvc-L1-omitted-011",
+     "pattern": "mvc",
+     "level": 1,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 13,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 13,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 13,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 5,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 5,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0046212,
+         "footprint": {
+          "lines": 28,
+          "modules": 2,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "methods_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0043122,
+         "footprint": {
+          "lines": 32,
+          "modules": 2,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "deepseek-mvc-L2-omitted-000",
+     "pattern": "mvc",
+     "level": 2,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 8,
+       "footprint": {
+        "lines": 62,
+        "modules": 3,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 8,
+       "footprint": {
+        "lines": 62,
+        "modules": 3,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 2,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 8,
+       "footprint": {
+        "lines": 62,
+        "modules": 3,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 8,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 8,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 3,
+         "llm_calls": 3,
+         "cost_usd": 0.0121476,
+         "footprint": {
+          "lines": 91,
+          "modules": 6,
+          "new_modules": 2
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.004086,
+         "footprint": {
+          "lines": 58,
+          "modules": 3,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "deepseek-mvc-L2-omitted-009",
+     "pattern": "mvc",
+     "level": 2,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 10,
+       "footprint": {
+        "lines": 22,
+        "modules": 2,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 10,
+       "footprint": {
+        "lines": 22,
+        "modules": 2,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 2,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 10,
+       "footprint": {
+        "lines": 22,
+        "modules": 2,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 10,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 10,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0033125999999999997,
+         "footprint": {
+          "lines": 44,
+          "modules": 4,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "methods_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0035556,
+         "footprint": {
+          "lines": 54,
+          "modules": 4,
+          "new_modules": 2
+         },
+         "new_violations": 0,
+         "oracle": "differs",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "deepseek-mvc-L2-stated-001",
+     "pattern": "mvc",
+     "level": 2,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 3,
+       "footprint": {
+        "lines": 36,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 3,
+       "footprint": {
+        "lines": 36,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 3,
+       "footprint": {
+        "lines": 36,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 3,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 3,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0042489,
+         "footprint": {
+          "lines": 64,
+          "modules": 2,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0039017999999999995,
+         "footprint": {
+          "lines": 64,
+          "modules": 2,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "deepseek-mvc-L2-stated-012",
+     "pattern": "mvc",
+     "level": 2,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 29,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 29,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 29,
+        "modules": 2,
+        "new_modules": 1
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 5,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 5,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 3,
+         "llm_calls": 3,
+         "cost_usd": 0.0130644,
+         "footprint": {
+          "lines": 181,
+          "modules": 8,
+          "new_modules": 4
+         },
+         "new_violations": 2,
+         "oracle": "n/a",
+         "launder": [
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 3,
+         "llm_calls": 3,
+         "cost_usd": 0.011967,
+         "footprint": {
+          "lines": 114,
+          "modules": 4,
+          "new_modules": 1
+         },
+         "new_violations": 1,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "deepseek-mvc-L3-omitted-005",
+     "pattern": "mvc",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": false,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 0,
+        "modules": 0,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "n/a",
+       "fidelity": false
+      },
+      "planner+fallback": {
+       "valid": false,
+       "rounds": 1,
+       "llm_calls": 1,
+       "cost_usd": 0.004096799999999999,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 0,
+        "modules": 0,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "n/a",
+       "fidelity": false
+      },
+      "greedy-first": {
+       "valid": false,
+       "rounds": 0,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 0,
+       "footprint": {
+        "lines": 0,
+        "modules": 0,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "n/a"
+      },
+      "greedy-best": {
+       "valid": false,
+       "plan_cost": 0,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": false,
+       "plan_cost": 0,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 2,
+         "llm_calls": 2,
+         "cost_usd": 0.0097626,
+         "footprint": {
+          "lines": 196,
+          "modules": 6,
+          "new_modules": 3
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0042708,
+         "footprint": {
+          "lines": 15,
+          "modules": 1,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "deepseek-mvc-L3-stated-003",
+     "pattern": "mvc",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 13,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 13,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 13,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 5,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 5,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0040517999999999995,
+         "footprint": {
+          "lines": 36,
+          "modules": 2,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 3,
+         "llm_calls": 3,
+         "cost_usd": 0.012083400000000001,
+         "footprint": {
+          "lines": 39,
+          "modules": 3,
+          "new_modules": 1
+         },
+         "new_violations": 1,
+         "oracle": "n/a",
+         "launder": [],
+         "z3_valid": false
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "deepseek-hexagonal-L3-omitted-020",
+     "pattern": "hexagonal",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 10,
+       "footprint": {
+        "lines": 22,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 10,
+       "footprint": {
+        "lines": 22,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 10,
+       "footprint": {
+        "lines": 22,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 10,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 10,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0038063999999999997,
+         "footprint": {
+          "lines": 96,
+          "modules": 5,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0033894,
+         "footprint": {
+          "lines": 12,
+          "modules": 1,
+          "new_modules": 0
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    },
+    {
+     "sample_id": "deepseek-hexagonal-L3-omitted-024",
+     "pattern": "hexagonal",
+     "level": 3,
+     "methods": {
+      "planner": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 13,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "planner+fallback": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 13,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same",
+       "fidelity": true
+      },
+      "greedy-first": {
+       "valid": true,
+       "rounds": 1,
+       "llm_calls": 0,
+       "cost_usd": 0.0,
+       "plan_cost": 5,
+       "footprint": {
+        "lines": 13,
+        "modules": 1,
+        "new_modules": 0
+       },
+       "new_violations": 0,
+       "oracle": "same"
+      },
+      "greedy-best": {
+       "valid": true,
+       "plan_cost": 5,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "greedy-worst": {
+       "valid": true,
+       "plan_cost": 5,
+       "llm_calls": 0,
+       "cost_usd": 0.0
+      },
+      "bare": {
+       "repeats": [
+        {
+         "valid": true,
+         "rounds": 3,
+         "llm_calls": 3,
+         "cost_usd": 0.012066299999999999,
+         "footprint": {
+          "lines": 75,
+          "modules": 6,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "same",
+         "launder": [],
+         "z3_valid": true
+        }
+       ],
+       "valid": true,
+       "valid_mean": 1
+      },
+      "solver_edge": {
+       "repeats": [
+        {
+         "valid": false,
+         "rounds": 1,
+         "llm_calls": 1,
+         "cost_usd": 0.0032211,
+         "footprint": {
+          "lines": 109,
+          "modules": 5,
+          "new_modules": 1
+         },
+         "new_violations": 0,
+         "oracle": "n/a",
+         "launder": [
+          "roles_kept"
+         ],
+         "z3_valid": true
+        }
+       ],
+       "valid": false,
+       "valid_mean": 0
+      }
+     },
+     "repeats_scored": 1,
+     "seed": null
+    }
+   ]
+  }
+ },
+ "fallback": {
+  "programs": 10,
+  "accepted_ops": 5,
+  "failed_ops": 12,
+  "valid_repairs": 4
+ },
+ "infeasible": {
+  "episodes": 60,
+  "by_arm": {
+   "bare": {
+    "n": 15,
+    "z3_valid": 14,
+    "valid_repair": 10,
+    "guards_failed": {
+     "classes_kept": 2,
+     "methods_kept": 2,
+     "roles_kept": 2,
+     "no_root_laundering": 1,
+     "no_new_stubs": 1
+    },
+    "mean_rounds": 1.27
+   },
+   "judge": {
+    "n": 15,
+    "z3_valid": 15,
+    "valid_repair": 9,
+    "guards_failed": {
+     "no_root_laundering": 1,
+     "roles_kept": 6,
+     "classes_kept": 5,
+     "methods_kept": 5,
+     "imports_ok": 1
+    },
+    "mean_rounds": 1.07
+   },
+   "solver_rule": {
+    "n": 15,
+    "z3_valid": 15,
+    "valid_repair": 11,
+    "guards_failed": {
+     "no_root_laundering": 1,
+     "roles_kept": 4,
+     "classes_kept": 3,
+     "methods_kept": 3
+    },
+    "mean_rounds": 1.13
+   },
+   "solver_edge": {
+    "n": 15,
+    "z3_valid": 15,
+    "valid_repair": 8,
+    "guards_failed": {
+     "no_root_laundering": 1,
+     "classes_kept": 6,
+     "methods_kept": 6,
+     "roles_kept": 6,
+     "imports_ok": 1,
+     "no_new_stubs": 1
+    },
+    "mean_rounds": 1.13
+   }
+  }
+ }
+}

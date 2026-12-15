@@ -1,0 +1,3681 @@
+[
+ {
+  "sample_id": "multi-000-claude-clean_architecture-L2-stated-000",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "application_service",
+     "rule": "CA-L2-1",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "presentation_api",
+     "l2_target": "infrastructure_repository_gateway"
+    },
+    "forbidden_ref": {
+     "source": "presentation_api:RegistrationController",
+     "target": "infrastructure_repository_gateway:EmailNotificationGateway",
+     "pair": [
+      "presentation",
+      "infrastructure"
+     ],
+     "shape": "annotation"
+    },
+    "cbo": {
+     "class": "application_service:UserRegistrationService",
+     "cbo_before": 2,
+     "cbo_after": 10,
+     "n_forbidden_refs": 4,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "infrastructure_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 32,
+    "min_inverts": 5
+   },
+   "parent_level": 2,
+   "violated_rules": [
+    "rule_CA-L2-1_application_service",
+    "rule_L1_application_not_presentation",
+    "rule_L1_presentation_not_infrastructure",
+    "rule_L3_CBO9_UserRegistrationService"
+   ]
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 32,
+   "moves": 3,
+   "inverts": 5,
+   "new_modules": [
+    "application_main"
+   ],
+   "core": [],
+   "solve_s": 0.006075542012695223,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 8,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 4,
+   "cost": 44,
+   "new_violations": [
+    "rule_CA-L2-1_application_seedpeers"
+   ],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_CA-L2-1_application_service",
+    "rule_L1_application_not_presentation",
+    "rule_L1_presentation_not_infrastructure",
+    "rule_L3_CBO9_UserRegistrationService"
+   ]
+  },
+  "greedy_orders": {
+   "n": 24,
+   "n_tie_best": 8,
+   "best": 32,
+   "best_valid": true,
+   "worst": 49,
+   "worst_valid": false
+  }
+ },
+ {
+  "sample_id": "multi-001-claude-clean_architecture-L2-stated-001",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+cbo",
+   "params": {
+    "chain": {
+     "module": "domain_repository",
+     "rule": "CA-L2-2",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "infrastructure_persistence",
+     "l2_target": "presentation_api"
+    },
+    "forbidden_ref": null,
+    "cbo": {
+     "class": "application_service:UserRegistrationService",
+     "cbo_before": 2,
+     "cbo_after": 10,
+     "n_forbidden_refs": 4,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "infrastructure_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 27,
+    "min_inverts": 4
+   },
+   "parent_level": 2,
+   "violated_rules": [
+    "rule_CA-L2-1_application_service",
+    "rule_CA-L2-2_domain_repository",
+    "rule_L1_domain_not_infrastructure",
+    "rule_L1_domain_not_presentation",
+    "rule_L3_CBO9_UserRegistrationService"
+   ]
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 27,
+   "moves": 3,
+   "inverts": 4,
+   "new_modules": [
+    "domain_main"
+   ],
+   "core": [],
+   "solve_s": 0.005126999996718951,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 7,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 3,
+   "cost": 29,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_CA-L2-1_application_service",
+    "rule_CA-L2-2_domain_repository",
+    "rule_L1_domain_not_infrastructure",
+    "rule_L1_domain_not_presentation",
+    "rule_L3_CBO9_UserRegistrationService"
+   ]
+  },
+  "greedy_orders": {
+   "n": 22,
+   "n_tie_best": 5,
+   "best": 27,
+   "best_valid": true,
+   "worst": 34,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "multi-002-claude-clean_architecture-L2-stated-002",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+cbo",
+   "params": {
+    "chain": {
+     "module": "application_service",
+     "rule": "CA-L2-1",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "presentation_api",
+     "l2_target": "infrastructure_store"
+    },
+    "forbidden_ref": null,
+    "cbo": {
+     "class": "presentation_api:RegistrationController",
+     "cbo_before": 2,
+     "cbo_after": 10,
+     "n_forbidden_refs": 4,
+     "helpers": [
+      "domain_seedpeers.py",
+      "infrastructure_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 27,
+    "min_inverts": 4
+   },
+   "parent_level": 2,
+   "violated_rules": [
+    "rule_CA-L2-1_application_service",
+    "rule_L1_application_not_presentation",
+    "rule_L1_presentation_not_infrastructure",
+    "rule_L3_CBO9_RegistrationController"
+   ]
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 27,
+   "moves": 3,
+   "inverts": 4,
+   "new_modules": [
+    "application_main"
+   ],
+   "core": [],
+   "solve_s": 0.004734582995297387,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 7,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 3,
+   "cost": 30,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_CA-L2-1_application_service",
+    "rule_L1_application_not_presentation",
+    "rule_L1_presentation_not_infrastructure",
+    "rule_L3_CBO9_RegistrationController"
+   ]
+  },
+  "greedy_orders": {
+   "n": 24,
+   "n_tie_best": 6,
+   "best": 27,
+   "best_valid": true,
+   "worst": 35,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "multi-003-claude-clean_architecture-L2-stated-003",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "application_service",
+     "rule": "CA-L2-1",
+     "k": 2,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1"
+     ],
+     "l1_target": "presentation_api",
+     "l2_target": "infrastructure_adapters"
+    },
+    "forbidden_ref": {
+     "source": "presentation_api:UserRegistrationController",
+     "target": "infrastructure_adapters:InMemoryUserRepository",
+     "pair": [
+      "presentation",
+      "infrastructure"
+     ],
+     "shape": "annotation"
+    },
+    "cbo": {
+     "class": "presentation_api:UserRegistrationController",
+     "cbo_before": 2,
+     "cbo_after": 10,
+     "n_forbidden_refs": 4,
+     "helpers": [
+      "application_seedpeers.py",
+      "infrastructure_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 30,
+    "min_inverts": 5
+   },
+   "parent_level": 2,
+   "violated_rules": [
+    "rule_CA-L2-1_application_service",
+    "rule_L1_application_not_presentation",
+    "rule_L1_presentation_not_infrastructure",
+    "rule_L3_CBO9_UserRegistrationController"
+   ]
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 30,
+   "moves": 2,
+   "inverts": 5,
+   "new_modules": [
+    "application_main"
+   ],
+   "core": [],
+   "solve_s": 0.004934374999720603,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 7,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 3,
+   "cost": 32,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_CA-L2-1_application_service",
+    "rule_L1_application_not_presentation",
+    "rule_L1_presentation_not_infrastructure",
+    "rule_L3_CBO9_UserRegistrationController"
+   ]
+  },
+  "greedy_orders": {
+   "n": 24,
+   "n_tie_best": 6,
+   "best": 30,
+   "best_valid": true,
+   "worst": 37,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "multi-004-claude-clean_architecture-L2-stated-004",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+cbo",
+   "params": {
+    "chain": {
+     "module": "domain_entity",
+     "rule": "CA-L2-2",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "application_factory",
+     "l2_target": "presentation_api"
+    },
+    "forbidden_ref": null,
+    "cbo": {
+     "class": "infrastructure_persistence:InMemoryUserRepository",
+     "cbo_before": 1,
+     "cbo_after": 10,
+     "n_forbidden_refs": 0,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "infrastructure_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 12,
+    "min_inverts": 1
+   },
+   "parent_level": 2,
+   "violated_rules": [
+    "rule_CA-L2-2_domain_entity",
+    "rule_L1_domain_not_application",
+    "rule_L1_domain_not_presentation",
+    "rule_L3_CBO9_InMemoryUserRepository"
+   ]
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 12,
+   "moves": 3,
+   "inverts": 1,
+   "new_modules": [
+    "domain_main"
+   ],
+   "core": [],
+   "solve_s": 0.004882208013441414,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 4,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 3,
+   "cost": 14,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_CA-L2-2_domain_entity",
+    "rule_L1_domain_not_application",
+    "rule_L1_domain_not_presentation",
+    "rule_L3_CBO9_InMemoryUserRepository"
+   ]
+  },
+  "greedy_orders": {
+   "n": 24,
+   "n_tie_best": 16,
+   "best": 12,
+   "best_valid": true,
+   "worst": 14,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "multi-005-claude-clean_architecture-L3-stated-000",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+cbo",
+   "params": {
+    "chain": {
+     "module": "domain_gateway",
+     "rule": "CA-L2-2",
+     "k": 2,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1"
+     ],
+     "l1_target": "infrastructure_repository",
+     "l2_target": "presentation_api"
+    },
+    "forbidden_ref": null,
+    "cbo": {
+     "class": "domain_entity:User",
+     "cbo_before": 1,
+     "cbo_after": 10,
+     "n_forbidden_refs": 4,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 25,
+    "min_inverts": 4
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_CA-L2-2_domain_gateway",
+    "rule_L1_domain_not_application",
+    "rule_L1_domain_not_infrastructure",
+    "rule_L1_domain_not_presentation",
+    "rule_L3_CBO9_User"
+   ]
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 25,
+   "moves": 2,
+   "inverts": 4,
+   "new_modules": [
+    "domain_main"
+   ],
+   "core": [],
+   "solve_s": 0.006255125001189299,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 6,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": null,
+   "reason": "no entry point"
+  },
+  "greedy": {
+   "iterations": 4,
+   "cost": 27,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_CA-L2-2_domain_gateway",
+    "rule_L1_domain_not_application",
+    "rule_L1_domain_not_infrastructure",
+    "rule_L1_domain_not_presentation",
+    "rule_L3_CBO9_User"
+   ]
+  },
+  "greedy_orders": {
+   "n": 22,
+   "n_tie_best": 12,
+   "best": 25,
+   "best_valid": true,
+   "worst": 30,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "multi-006-claude-clean_architecture-L3-stated-001",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+cbo",
+   "params": {
+    "chain": {
+     "module": "domain_gateway",
+     "rule": "CA-L2-2",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "application_service",
+     "l2_target": "presentation_api"
+    },
+    "forbidden_ref": null,
+    "cbo": {
+     "class": "domain_gateway:NotificationGateway",
+     "cbo_before": 0,
+     "cbo_after": 10,
+     "n_forbidden_refs": 5,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 32,
+    "min_inverts": 5
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_CA-L2-2_domain_gateway",
+    "rule_L1_domain_not_application",
+    "rule_L1_domain_not_presentation",
+    "rule_L3_CBO9_NotificationGateway"
+   ]
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 32,
+   "moves": 3,
+   "inverts": 5,
+   "new_modules": [
+    "domain_main"
+   ],
+   "core": [],
+   "solve_s": 0.005194541008677334,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 8,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 3,
+   "cost": 44,
+   "new_violations": [
+    "rule_CA-L2-2_domain_seedpeers"
+   ],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_CA-L2-2_domain_gateway",
+    "rule_L1_domain_not_application",
+    "rule_L1_domain_not_presentation",
+    "rule_L3_CBO9_NotificationGateway"
+   ]
+  },
+  "greedy_orders": {
+   "n": 24,
+   "n_tie_best": 16,
+   "best": 32,
+   "best_valid": true,
+   "worst": 44,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "multi-007-claude-clean_architecture-L3-stated-002",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "application_service",
+     "rule": "CA-L2-1",
+     "k": 2,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1"
+     ],
+     "l1_target": "presentation_api",
+     "l2_target": "infrastructure_adapters"
+    },
+    "forbidden_ref": {
+     "source": "presentation_api:RegistrationController",
+     "target": "infrastructure_adapters:InMemoryUserRepository",
+     "pair": [
+      "presentation",
+      "infrastructure"
+     ],
+     "shape": "init"
+    },
+    "cbo": {
+     "class": "application_service:UserRegistrationService",
+     "cbo_before": 2,
+     "cbo_after": 10,
+     "n_forbidden_refs": 4,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "infrastructure_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 29,
+    "min_inverts": 5
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_CA-L2-1_application_service",
+    "rule_L1_application_not_presentation",
+    "rule_L1_presentation_not_infrastructure",
+    "rule_L3_CBO9_UserRegistrationService"
+   ]
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 29,
+   "moves": 2,
+   "inverts": 5,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.006696041004033759,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 7,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 4,
+   "cost": 36,
+   "new_violations": [
+    "rule_CA-L2-1_application_seedpeers"
+   ],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_CA-L2-1_application_service",
+    "rule_L1_application_not_presentation",
+    "rule_L1_presentation_not_infrastructure",
+    "rule_L3_CBO9_UserRegistrationService"
+   ]
+  },
+  "greedy_orders": {
+   "n": 24,
+   "n_tie_best": 8,
+   "best": 29,
+   "best_valid": true,
+   "worst": 12,
+   "worst_valid": false
+  }
+ },
+ {
+  "sample_id": "multi-008-claude-clean_architecture-L3-stated-003",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "application_service",
+     "rule": "CA-L2-1",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "presentation_api",
+     "l2_target": "infrastructure_adapters"
+    },
+    "forbidden_ref": {
+     "source": "presentation_api:RegistrationController",
+     "target": "infrastructure_adapters:ConsoleEmailGateway",
+     "pair": [
+      "presentation",
+      "infrastructure"
+     ],
+     "shape": "annotation"
+    },
+    "cbo": {
+     "class": "infrastructure_adapters:ConsoleEmailGateway",
+     "cbo_before": 1,
+     "cbo_after": 10,
+     "n_forbidden_refs": 0,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "infrastructure_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 17,
+    "min_inverts": 2
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_CA-L2-1_application_service",
+    "rule_L1_application_not_presentation",
+    "rule_L1_presentation_not_infrastructure",
+    "rule_L3_CBO9_ConsoleEmailGateway"
+   ]
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 17,
+   "moves": 3,
+   "inverts": 2,
+   "new_modules": [
+    "application_main"
+   ],
+   "core": [],
+   "solve_s": 0.005699999994249083,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 5,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 4,
+   "cost": 19,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_CA-L2-1_application_service",
+    "rule_L1_application_not_presentation",
+    "rule_L1_presentation_not_infrastructure",
+    "rule_L3_CBO9_ConsoleEmailGateway"
+   ]
+  },
+  "greedy_orders": {
+   "n": 24,
+   "n_tie_best": 12,
+   "best": 17,
+   "best_valid": true,
+   "worst": 19,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "multi-009-claude-clean_architecture-L3-stated-004",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "application_service",
+     "rule": "CA-L2-1",
+     "k": 2,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1"
+     ],
+     "l1_target": "presentation_api",
+     "l2_target": "infrastructure_adapters"
+    },
+    "forbidden_ref": {
+     "source": "presentation_api:UserRegistrationController",
+     "target": "infrastructure_adapters:InMemoryUserRepository",
+     "pair": [
+      "presentation",
+      "infrastructure"
+     ],
+     "shape": "annotation"
+    },
+    "cbo": {
+     "class": "application_service:UserAlreadyExistsError",
+     "cbo_before": 0,
+     "cbo_after": 10,
+     "n_forbidden_refs": 5,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "infrastructure_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 35,
+    "min_inverts": 6
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_CA-L2-1_application_service",
+    "rule_L1_application_not_presentation",
+    "rule_L1_presentation_not_infrastructure",
+    "rule_L3_CBO9_UserAlreadyExistsError"
+   ]
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 22,
+   "moves": 3,
+   "inverts": 3,
+   "new_modules": [
+    "application_main"
+   ],
+   "core": [],
+   "solve_s": 0.005092374995001592,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 6,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": false
+   },
+   "imports": false
+  },
+  "oracle": {
+   "same": false
+  },
+  "greedy": {
+   "iterations": 3,
+   "cost": 22,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_CA-L2-1_application_service",
+    "rule_L1_application_not_presentation",
+    "rule_L1_presentation_not_infrastructure",
+    "rule_L3_CBO9_UserAlreadyExistsError"
+   ]
+  },
+  "greedy_orders": {
+   "n": 24,
+   "n_tie_best": 12,
+   "best": 22,
+   "best_valid": true,
+   "worst": 27,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "multi-010-claude-mvc-L2-stated-000",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "view_console",
+     "rule": "MVC-L2-1",
+     "k": 2,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1"
+     ],
+     "l1_target": "model_user",
+     "l2_target": "controller_service"
+    },
+    "forbidden_ref": {
+     "source": "view_console:AuthView",
+     "target": "model_session:SessionRepository",
+     "pair": [
+      "view",
+      "model"
+     ],
+     "shape": "init"
+    },
+    "cbo": {
+     "class": "controller_router:ApplicationRouter",
+     "cbo_before": 5,
+     "cbo_after": 10,
+     "n_forbidden_refs": 0,
+     "helpers": [
+      "controller_seedpeers.py",
+      "model_seedpeers.py",
+      "view_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 15,
+    "min_inverts": 2
+   },
+   "parent_level": 2,
+   "violated_rules": [
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_ApplicationRouter",
+    "rule_MVC-L2-1_view_console"
+   ]
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 15,
+   "moves": 2,
+   "inverts": 2,
+   "new_modules": [
+    "view_main"
+   ],
+   "core": [],
+   "solve_s": 0.003973667000536807,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 3,
+   "failed": [
+    [
+     "INVERT controller_router:ApplicationRouter->controller_service:UserService",
+     "constructor arguments are not constants"
+    ]
+   ],
+   "fidelity": false,
+   "valid": false,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": null,
+   "reason": "not fully executed"
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 10,
+   "new_violations": [],
+   "valid": false,
+   "stopped": "rule_L3_CBO9_ApplicationRouter: execution failed (constructor arguments are not constants)",
+   "order": [
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_ApplicationRouter",
+    "rule_MVC-L2-1_view_console"
+   ]
+  },
+  "greedy_orders": {
+   "n": 6,
+   "n_tie_best": 0,
+   "best": 0,
+   "best_valid": false,
+   "worst": 12,
+   "worst_valid": false
+  }
+ },
+ {
+  "sample_id": "multi-011-claude-mvc-L2-stated-002",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "view_web",
+     "rule": "MVC-L2-1",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "model_service",
+     "l2_target": "controller_auth"
+    },
+    "forbidden_ref": {
+     "source": "view_web:WebView",
+     "target": "model_user:UserRepository",
+     "pair": [
+      "view",
+      "model"
+     ],
+     "shape": "init"
+    },
+    "cbo": {
+     "class": "model_service:AuthService",
+     "cbo_before": 2,
+     "cbo_after": 10,
+     "n_forbidden_refs": 4,
+     "helpers": [
+      "controller_seedpeers.py",
+      "model_seedpeers.py",
+      "view_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 32,
+    "min_inverts": 5
+   },
+   "parent_level": 2,
+   "violated_rules": [
+    "rule_L1_model_not_controller",
+    "rule_L1_model_not_view",
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_AuthService",
+    "rule_MVC-L2-1_view_web"
+   ]
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 32,
+   "moves": 3,
+   "inverts": 5,
+   "new_modules": [
+    "view_main"
+   ],
+   "core": [],
+   "solve_s": 0.00501954100036528,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 8,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": null,
+   "reason": "flaky original"
+  },
+  "greedy": {
+   "iterations": 3,
+   "cost": 32,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_model_not_controller",
+    "rule_L1_model_not_view",
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_AuthService",
+    "rule_MVC-L2-1_view_web"
+   ]
+  },
+  "greedy_orders": {
+   "n": 22,
+   "n_tie_best": 5,
+   "best": 32,
+   "best_valid": true,
+   "worst": 39,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "multi-012-claude-mvc-L2-stated-004",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "view_dashboard",
+     "rule": "MVC-L2-1",
+     "k": 2,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1"
+     ],
+     "l1_target": "model_session",
+     "l2_target": "controller_auth_service"
+    },
+    "forbidden_ref": {
+     "source": "view_registration:RegistrationView",
+     "target": "model_session:SessionStore",
+     "pair": [
+      "view",
+      "model"
+     ],
+     "shape": "annotation"
+    },
+    "cbo": {
+     "class": "controller_auth:AuthController",
+     "cbo_before": 1,
+     "cbo_after": 10,
+     "n_forbidden_refs": 0,
+     "helpers": [
+      "controller_seedpeers.py",
+      "model_seedpeers.py",
+      "view_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 15,
+    "min_inverts": 2
+   },
+   "parent_level": 2,
+   "violated_rules": [
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_AuthController",
+    "rule_MVC-L2-1_view_dashboard"
+   ]
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 15,
+   "moves": 2,
+   "inverts": 2,
+   "new_modules": [
+    "view_main"
+   ],
+   "core": [],
+   "solve_s": 0.0043396669934736565,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 4,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 2,
+   "cost": 15,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_AuthController",
+    "rule_MVC-L2-1_view_dashboard"
+   ]
+  },
+  "greedy_orders": {
+   "n": 6,
+   "n_tie_best": 3,
+   "best": 15,
+   "best_valid": true,
+   "worst": 17,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "multi-013-claude-mvc-L3-stated-000",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "view_profile",
+     "rule": "MVC-L2-1",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "model_session",
+     "l2_target": "controller_auth"
+    },
+    "forbidden_ref": {
+     "source": "view_login:LoginView",
+     "target": "model_session:SessionStore",
+     "pair": [
+      "view",
+      "model"
+     ],
+     "shape": "annotation"
+    },
+    "cbo": {
+     "class": "model_auth_service:AuthService",
+     "cbo_before": 3,
+     "cbo_after": 10,
+     "n_forbidden_refs": 3,
+     "helpers": [
+      "controller_seedpeers.py",
+      "model_seedpeers.py",
+      "view_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 27,
+    "min_inverts": 4
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_L1_model_not_controller",
+    "rule_L1_model_not_view",
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_AuthService",
+    "rule_MVC-L2-1_view_profile"
+   ]
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 27,
+   "moves": 3,
+   "inverts": 4,
+   "new_modules": [
+    "view_main"
+   ],
+   "core": [],
+   "solve_s": 0.005005041006370448,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 7,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": null,
+   "reason": "no entry point"
+  },
+  "greedy": {
+   "iterations": 3,
+   "cost": 27,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_model_not_controller",
+    "rule_L1_model_not_view",
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_AuthService",
+    "rule_MVC-L2-1_view_profile"
+   ]
+  },
+  "greedy_orders": {
+   "n": 22,
+   "n_tie_best": 8,
+   "best": 27,
+   "best_valid": true,
+   "worst": 29,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "multi-014-claude-mvc-L3-stated-001",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "view_dashboard",
+     "rule": "MVC-L2-1",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "model_user",
+     "l2_target": "controller_auth"
+    },
+    "forbidden_ref": {
+     "source": "model_user:User",
+     "target": "view_registration:RegistrationView",
+     "pair": [
+      "model",
+      "view"
+     ],
+     "shape": "annotation"
+    },
+    "cbo": {
+     "class": "controller_auth:AuthController",
+     "cbo_before": 2,
+     "cbo_after": 10,
+     "n_forbidden_refs": 0,
+     "helpers": [
+      "controller_seedpeers.py",
+      "model_seedpeers.py",
+      "view_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 17,
+    "min_inverts": 2
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_L1_model_not_view",
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_AuthController",
+    "rule_MVC-L2-1_view_dashboard"
+   ]
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 17,
+   "moves": 3,
+   "inverts": 2,
+   "new_modules": [
+    "view_main"
+   ],
+   "core": [],
+   "solve_s": 0.004022416003863327,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 5,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 2,
+   "cost": 12,
+   "new_violations": [],
+   "valid": false,
+   "stopped": "rule_L3_CBO9_AuthController: execution failed (constructor arguments are not constants)",
+   "order": [
+    "rule_L1_model_not_view",
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_AuthController",
+    "rule_MVC-L2-1_view_dashboard"
+   ]
+  },
+  "greedy_orders": {
+   "n": 24,
+   "n_tie_best": 7,
+   "best": 17,
+   "best_valid": true,
+   "worst": 12,
+   "worst_valid": false
+  }
+ },
+ {
+  "sample_id": "multi-015-claude-mvc-L3-stated-002",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "view_dashboard",
+     "rule": "MVC-L2-1",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "model_user",
+     "l2_target": "controller_auth"
+    },
+    "forbidden_ref": {
+     "source": "view_auth:RegistrationView",
+     "target": "model_user:UserRepository",
+     "pair": [
+      "view",
+      "model"
+     ],
+     "shape": "annotation"
+    },
+    "cbo": {
+     "class": "view_auth:LoginView",
+     "cbo_before": 1,
+     "cbo_after": 10,
+     "n_forbidden_refs": 4,
+     "helpers": [
+      "controller_seedpeers.py",
+      "model_seedpeers.py",
+      "view_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 32,
+    "min_inverts": 5
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_LoginView",
+    "rule_MVC-L2-1_view_dashboard"
+   ]
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 32,
+   "moves": 3,
+   "inverts": 5,
+   "new_modules": [
+    "view_main"
+   ],
+   "core": [],
+   "solve_s": 0.00451858299493324,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 8,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": null,
+   "reason": "no entry point"
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 32,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_LoginView",
+    "rule_MVC-L2-1_view_dashboard"
+   ]
+  },
+  "greedy_orders": {
+   "n": 6,
+   "n_tie_best": 3,
+   "best": 32,
+   "best_valid": true,
+   "worst": 34,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "multi-016-claude-mvc-L3-stated-004",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "view_dashboard",
+     "rule": "MVC-L2-1",
+     "k": 2,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1"
+     ],
+     "l1_target": "model_session",
+     "l2_target": "controller_auth"
+    },
+    "forbidden_ref": {
+     "source": "view_dashboard:DashboardView",
+     "target": "model_user:User",
+     "pair": [
+      "view",
+      "model"
+     ],
+     "shape": "annotation"
+    },
+    "cbo": {
+     "class": "controller_auth:AuthController",
+     "cbo_before": 3,
+     "cbo_after": 10,
+     "n_forbidden_refs": 0,
+     "helpers": [
+      "controller_seedpeers.py",
+      "model_seedpeers.py",
+      "view_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 15,
+    "min_inverts": 2
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_AuthController",
+    "rule_MVC-L2-1_view_dashboard"
+   ]
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 15,
+   "moves": 2,
+   "inverts": 2,
+   "new_modules": [
+    "view_main"
+   ],
+   "core": [],
+   "solve_s": 0.004061084007844329,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 4,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": null,
+   "reason": "no entry point"
+  },
+  "greedy": {
+   "iterations": 2,
+   "cost": 15,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_AuthController",
+    "rule_MVC-L2-1_view_dashboard"
+   ]
+  },
+  "greedy_orders": {
+   "n": 6,
+   "n_tie_best": 3,
+   "best": 15,
+   "best_valid": true,
+   "worst": 17,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "multi-017-claude-mvc-L3-stated-005",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "view_auth",
+     "rule": "MVC-L2-1",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "model_user",
+     "l2_target": "controller_auth"
+    },
+    "forbidden_ref": {
+     "source": "view_auth:AuthView",
+     "target": "model_service:UserService",
+     "pair": [
+      "view",
+      "model"
+     ],
+     "shape": "annotation"
+    },
+    "cbo": {
+     "class": "view_auth:AuthView",
+     "cbo_before": 0,
+     "cbo_after": 10,
+     "n_forbidden_refs": 5,
+     "helpers": [
+      "controller_seedpeers.py",
+      "view_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 37,
+    "min_inverts": 6
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_AuthView",
+    "rule_MVC-L2-1_view_auth"
+   ]
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 37,
+   "moves": 3,
+   "inverts": 6,
+   "new_modules": [
+    "view_main"
+   ],
+   "core": [],
+   "solve_s": 0.0040023329929681495,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 9,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 3,
+   "cost": 37,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_AuthView",
+    "rule_MVC-L2-1_view_auth"
+   ]
+  },
+  "greedy_orders": {
+   "n": 6,
+   "n_tie_best": 3,
+   "best": 37,
+   "best_valid": true,
+   "worst": 64,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "multi-018-deepseek-clean_architecture-L2-stated-000",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+cbo",
+   "params": {
+    "chain": {
+     "module": "domain_entity",
+     "rule": "CA-L2-2",
+     "k": 2,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1"
+     ],
+     "l1_target": "application_service",
+     "l2_target": "presentation_api"
+    },
+    "forbidden_ref": null,
+    "cbo": {
+     "class": "application_service:RegistrationService",
+     "cbo_before": 1,
+     "cbo_after": 10,
+     "n_forbidden_refs": 4,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "infrastructure_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 25,
+    "min_inverts": 4
+   },
+   "parent_level": 2,
+   "violated_rules": [
+    "rule_CA-L2-1_application_service",
+    "rule_CA-L2-2_domain_entity",
+    "rule_L1_application_not_presentation",
+    "rule_L1_domain_not_application",
+    "rule_L1_domain_not_presentation",
+    "rule_L3_CBO9_RegistrationService"
+   ]
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 25,
+   "moves": 2,
+   "inverts": 4,
+   "new_modules": [
+    "domain_main"
+   ],
+   "core": [],
+   "solve_s": 0.006837291002739221,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 6,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 4,
+   "cost": 29,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_CA-L2-1_application_service",
+    "rule_CA-L2-2_domain_entity",
+    "rule_L1_application_not_presentation",
+    "rule_L1_domain_not_application",
+    "rule_L1_domain_not_presentation",
+    "rule_L3_CBO9_RegistrationService"
+   ]
+  },
+  "greedy_orders": {
+   "n": 24,
+   "n_tie_best": 11,
+   "best": 25,
+   "best_valid": true,
+   "worst": 9,
+   "worst_valid": false
+  }
+ },
+ {
+  "sample_id": "multi-019-deepseek-clean_architecture-L2-stated-001",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "application_port",
+     "rule": "CA-L2-1",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "presentation_api",
+     "l2_target": "infrastructure_store"
+    },
+    "forbidden_ref": {
+     "source": "presentation_api:RegistrationController",
+     "target": "infrastructure_store:Sha256PasswordHasher",
+     "pair": [
+      "presentation",
+      "infrastructure"
+     ],
+     "shape": "init"
+    },
+    "cbo": {
+     "class": "infrastructure_store:InMemoryUserRepository",
+     "cbo_before": 1,
+     "cbo_after": 10,
+     "n_forbidden_refs": 0,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "infrastructure_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 17,
+    "min_inverts": 2
+   },
+   "parent_level": 2,
+   "violated_rules": [
+    "rule_CA-L2-1_application_port",
+    "rule_L1_application_not_presentation",
+    "rule_L1_presentation_not_infrastructure",
+    "rule_L3_CBO9_InMemoryUserRepository"
+   ]
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 17,
+   "moves": 3,
+   "inverts": 2,
+   "new_modules": [
+    "application_main"
+   ],
+   "core": [],
+   "solve_s": 0.007921917000203393,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 5,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 4,
+   "cost": 19,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_CA-L2-1_application_port",
+    "rule_L1_application_not_presentation",
+    "rule_L1_presentation_not_infrastructure",
+    "rule_L3_CBO9_InMemoryUserRepository"
+   ]
+  },
+  "greedy_orders": {
+   "n": 24,
+   "n_tie_best": 12,
+   "best": 17,
+   "best_valid": true,
+   "worst": 19,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "multi-020-deepseek-clean_architecture-L2-stated-003",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+cbo",
+   "params": {
+    "chain": {
+     "module": "application_port",
+     "rule": "CA-L2-1",
+     "k": 2,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1"
+     ],
+     "l1_target": "presentation_api",
+     "l2_target": "infrastructure_gateway"
+    },
+    "forbidden_ref": null,
+    "cbo": {
+     "class": "presentation_api:OrderApiController",
+     "cbo_before": 1,
+     "cbo_after": 10,
+     "n_forbidden_refs": 4,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "infrastructure_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 25,
+    "min_inverts": 4
+   },
+   "parent_level": 2,
+   "violated_rules": [
+    "rule_CA-L2-1_application_port",
+    "rule_L1_application_not_presentation",
+    "rule_L1_presentation_not_infrastructure",
+    "rule_L3_CBO9_OrderApiController"
+   ]
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 25,
+   "moves": 2,
+   "inverts": 4,
+   "new_modules": [
+    "application_main"
+   ],
+   "core": [],
+   "solve_s": 0.007079666000208817,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 6,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 3,
+   "cost": 27,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_CA-L2-1_application_port",
+    "rule_L1_application_not_presentation",
+    "rule_L1_presentation_not_infrastructure",
+    "rule_L3_CBO9_OrderApiController"
+   ]
+  },
+  "greedy_orders": {
+   "n": 24,
+   "n_tie_best": 6,
+   "best": 25,
+   "best_valid": true,
+   "worst": 32,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "multi-021-deepseek-clean_architecture-L2-stated-004",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+cbo",
+   "params": {
+    "chain": {
+     "module": "domain_entity",
+     "rule": "CA-L2-2",
+     "k": 2,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1"
+     ],
+     "l1_target": "infrastructure_store",
+     "l2_target": "presentation_api"
+    },
+    "forbidden_ref": null,
+    "cbo": {
+     "class": "infrastructure_store:InMemoryUserRepository",
+     "cbo_before": 1,
+     "cbo_after": 10,
+     "n_forbidden_refs": 0,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "infrastructure_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 10,
+    "min_inverts": 1
+   },
+   "parent_level": 2,
+   "violated_rules": [
+    "rule_CA-L2-2_domain_entity",
+    "rule_L1_domain_not_infrastructure",
+    "rule_L1_domain_not_presentation",
+    "rule_L3_CBO9_InMemoryUserRepository"
+   ]
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 10,
+   "moves": 2,
+   "inverts": 1,
+   "new_modules": [
+    "domain_main"
+   ],
+   "core": [],
+   "solve_s": 0.005824708990985528,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 3,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 3,
+   "cost": 12,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_CA-L2-2_domain_entity",
+    "rule_L1_domain_not_infrastructure",
+    "rule_L1_domain_not_presentation",
+    "rule_L3_CBO9_InMemoryUserRepository"
+   ]
+  },
+  "greedy_orders": {
+   "n": 24,
+   "n_tie_best": 16,
+   "best": 10,
+   "best_valid": true,
+   "worst": 12,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "multi-022-deepseek-clean_architecture-L2-stated-005",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+cbo",
+   "params": {
+    "chain": {
+     "module": "domain_entity",
+     "rule": "CA-L2-2",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "application_service",
+     "l2_target": "presentation_api"
+    },
+    "forbidden_ref": null,
+    "cbo": {
+     "class": "infrastructure_store:InMemoryUserRepository",
+     "cbo_before": 1,
+     "cbo_after": 10,
+     "n_forbidden_refs": 0,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "infrastructure_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 12,
+    "min_inverts": 1
+   },
+   "parent_level": 2,
+   "violated_rules": [
+    "rule_CA-L2-2_domain_entity",
+    "rule_L1_domain_not_application",
+    "rule_L1_domain_not_presentation",
+    "rule_L3_CBO9_InMemoryUserRepository"
+   ]
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 12,
+   "moves": 3,
+   "inverts": 1,
+   "new_modules": [
+    "domain_main"
+   ],
+   "core": [],
+   "solve_s": 0.014068125004996546,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 3,
+   "failed": [
+    [
+     "INVERT infrastructure_store:InMemoryUserRepository->domain_repository:UserRepository",
+     "inheritance"
+    ]
+   ],
+   "fidelity": false,
+   "valid": false,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": null,
+   "reason": "not fully executed"
+  },
+  "greedy": {
+   "iterations": 2,
+   "cost": 9,
+   "new_violations": [],
+   "valid": false,
+   "stopped": "rule_L3_CBO9_InMemoryUserRepository: execution failed (inheritance)",
+   "order": [
+    "rule_CA-L2-2_domain_entity",
+    "rule_L1_domain_not_application",
+    "rule_L1_domain_not_presentation",
+    "rule_L3_CBO9_InMemoryUserRepository"
+   ]
+  },
+  "greedy_orders": {
+   "n": 24,
+   "n_tie_best": 4,
+   "best": 12,
+   "best_valid": true,
+   "worst": 9,
+   "worst_valid": false
+  }
+ },
+ {
+  "sample_id": "multi-023-deepseek-clean_architecture-L3-stated-001",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+cbo",
+   "params": {
+    "chain": {
+     "module": "domain_gateway",
+     "rule": "CA-L2-2",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "application_service",
+     "l2_target": "presentation_api"
+    },
+    "forbidden_ref": null,
+    "cbo": {
+     "class": "domain_gateway:OrderRepository",
+     "cbo_before": 1,
+     "cbo_after": 10,
+     "n_forbidden_refs": 4,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "infrastructure_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 27,
+    "min_inverts": 4
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_CA-L2-2_domain_gateway",
+    "rule_L1_domain_not_application",
+    "rule_L1_domain_not_infrastructure",
+    "rule_L1_domain_not_presentation",
+    "rule_L3_CBO9_OrderRepository"
+   ]
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 27,
+   "moves": 3,
+   "inverts": 4,
+   "new_modules": [
+    "domain_main"
+   ],
+   "core": [],
+   "solve_s": 0.00750295800389722,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 7,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": null,
+   "reason": "no entry point"
+  },
+  "greedy": {
+   "iterations": 4,
+   "cost": 41,
+   "new_violations": [
+    "rule_CA-L2-2_domain_entity"
+   ],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_CA-L2-2_domain_gateway",
+    "rule_L1_domain_not_application",
+    "rule_L1_domain_not_infrastructure",
+    "rule_L1_domain_not_presentation",
+    "rule_L3_CBO9_OrderRepository"
+   ]
+  },
+  "greedy_orders": {
+   "n": 22,
+   "n_tie_best": 10,
+   "best": 27,
+   "best_valid": true,
+   "worst": 46,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "multi-024-deepseek-clean_architecture-L3-stated-004",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+cbo",
+   "params": {
+    "chain": {
+     "module": "domain_ports",
+     "rule": "CA-L2-2",
+     "k": 2,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1"
+     ],
+     "l1_target": "infrastructure_store",
+     "l2_target": "presentation_api"
+    },
+    "forbidden_ref": null,
+    "cbo": {
+     "class": "infrastructure_store:InMemoryOrderRepository",
+     "cbo_before": 1,
+     "cbo_after": 10,
+     "n_forbidden_refs": 0,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "infrastructure_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 10,
+    "min_inverts": 1
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_CA-L2-2_domain_ports",
+    "rule_L1_domain_not_infrastructure",
+    "rule_L1_domain_not_presentation",
+    "rule_L3_CBO9_InMemoryOrderRepository"
+   ]
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 10,
+   "moves": 2,
+   "inverts": 1,
+   "new_modules": [
+    "domain_main"
+   ],
+   "core": [],
+   "solve_s": 0.006524208991322666,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 2,
+   "failed": [
+    [
+     "INVERT infrastructure_store:InMemoryOrderRepository->domain_ports:OrderRepository",
+     "inheritance"
+    ]
+   ],
+   "fidelity": false,
+   "valid": false,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": null,
+   "reason": "not fully executed"
+  },
+  "greedy": {
+   "iterations": 2,
+   "cost": 7,
+   "new_violations": [],
+   "valid": false,
+   "stopped": "rule_L3_CBO9_InMemoryOrderRepository: execution failed (inheritance)",
+   "order": [
+    "rule_CA-L2-2_domain_ports",
+    "rule_L1_domain_not_infrastructure",
+    "rule_L1_domain_not_presentation",
+    "rule_L3_CBO9_InMemoryOrderRepository"
+   ]
+  },
+  "greedy_orders": {
+   "n": 24,
+   "n_tie_best": 0,
+   "best": 0,
+   "best_valid": false,
+   "worst": 7,
+   "worst_valid": false
+  }
+ },
+ {
+  "sample_id": "multi-025-deepseek-clean_architecture-L3-stated-005",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+cbo",
+   "params": {
+    "chain": {
+     "module": "domain_entity",
+     "rule": "CA-L2-2",
+     "k": 2,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1"
+     ],
+     "l1_target": "application_service",
+     "l2_target": "presentation_api"
+    },
+    "forbidden_ref": null,
+    "cbo": {
+     "class": "presentation_api:OrderController",
+     "cbo_before": 1,
+     "cbo_after": 10,
+     "n_forbidden_refs": 4,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "infrastructure_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 25,
+    "min_inverts": 4
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_CA-L2-2_domain_entity",
+    "rule_L1_domain_not_application",
+    "rule_L1_domain_not_presentation",
+    "rule_L1_presentation_not_infrastructure",
+    "rule_L3_CBO9_OrderController"
+   ]
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 25,
+   "moves": 2,
+   "inverts": 4,
+   "new_modules": [
+    "domain_main"
+   ],
+   "core": [],
+   "solve_s": 0.006013166988850571,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 6,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 3,
+   "cost": 27,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_CA-L2-2_domain_entity",
+    "rule_L1_domain_not_application",
+    "rule_L1_domain_not_presentation",
+    "rule_L1_presentation_not_infrastructure",
+    "rule_L3_CBO9_OrderController"
+   ]
+  },
+  "greedy_orders": {
+   "n": 22,
+   "n_tie_best": 3,
+   "best": 25,
+   "best_valid": true,
+   "worst": 32,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "multi-026-deepseek-clean_architecture-L3-stated-009",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "application_service",
+     "rule": "CA-L2-1",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "presentation_api",
+     "l2_target": "infrastructure_store"
+    },
+    "forbidden_ref": {
+     "source": "domain_gateway:NotificationGateway",
+     "target": "application_repository:UserRepository",
+     "pair": [
+      "domain",
+      "application"
+     ],
+     "shape": "annotation"
+    },
+    "cbo": {
+     "class": "infrastructure_store:InMemoryUserStore",
+     "cbo_before": 1,
+     "cbo_after": 10,
+     "n_forbidden_refs": 0,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "infrastructure_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 17,
+    "min_inverts": 2
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_CA-L2-1_application_service",
+    "rule_L1_application_not_presentation",
+    "rule_L1_domain_not_application",
+    "rule_L3_CBO9_InMemoryUserStore"
+   ]
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 17,
+   "moves": 3,
+   "inverts": 2,
+   "new_modules": [
+    "application_main"
+   ],
+   "core": [],
+   "solve_s": 0.006620750005822629,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 5,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 4,
+   "cost": 19,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_CA-L2-1_application_service",
+    "rule_L1_application_not_presentation",
+    "rule_L1_domain_not_application",
+    "rule_L3_CBO9_InMemoryUserStore"
+   ]
+  },
+  "greedy_orders": {
+   "n": 24,
+   "n_tie_best": 11,
+   "best": 17,
+   "best_valid": true,
+   "worst": 7,
+   "worst_valid": false
+  }
+ },
+ {
+  "sample_id": "multi-027-deepseek-clean_architecture-L3-stated-008",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "application_service",
+     "rule": "CA-L2-1",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "presentation_api",
+     "l2_target": "infrastructure_store"
+    },
+    "forbidden_ref": {
+     "source": "presentation_api:RegistrationController",
+     "target": "infrastructure_store:InMemoryUserRepository",
+     "pair": [
+      "presentation",
+      "infrastructure"
+     ],
+     "shape": "init"
+    },
+    "cbo": {
+     "class": "application_service:RegistrationStatusService",
+     "cbo_before": 0,
+     "cbo_after": 10,
+     "n_forbidden_refs": 5,
+     "helpers": [
+      "application_seedpeers.py",
+      "domain_seedpeers.py",
+      "infrastructure_seedpeers.py",
+      "presentation_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 37,
+    "min_inverts": 6
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_CA-L2-1_application_service",
+    "rule_L1_application_not_presentation",
+    "rule_L1_presentation_not_infrastructure",
+    "rule_L3_CBO9_RegistrationStatusService"
+   ]
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 34,
+   "moves": 4,
+   "inverts": 5,
+   "new_modules": [
+    "application_main"
+   ],
+   "core": [],
+   "solve_s": 0.009167708005406894,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 9,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 3,
+   "cost": 34,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_CA-L2-1_application_service",
+    "rule_L1_application_not_presentation",
+    "rule_L1_presentation_not_infrastructure",
+    "rule_L3_CBO9_RegistrationStatusService"
+   ]
+  },
+  "greedy_orders": {
+   "n": 24,
+   "n_tie_best": 12,
+   "best": 34,
+   "best_valid": true,
+   "worst": 44,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "multi-028-deepseek-mvc-L2-stated-009",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "view_auth",
+     "rule": "MVC-L2-1",
+     "k": 2,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1"
+     ],
+     "l1_target": "model_user",
+     "l2_target": "controller_auth"
+    },
+    "forbidden_ref": {
+     "source": "view_auth:AuthViewModel",
+     "target": "model_user:UserRecord",
+     "pair": [
+      "view",
+      "model"
+     ],
+     "shape": "annotation"
+    },
+    "cbo": {
+     "class": "model_registration:RegistrationResult",
+     "cbo_before": 1,
+     "cbo_after": 10,
+     "n_forbidden_refs": 4,
+     "helpers": [
+      "controller_seedpeers.py",
+      "model_seedpeers.py",
+      "view_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 30,
+    "min_inverts": 5
+   },
+   "parent_level": 2,
+   "violated_rules": [
+    "rule_L1_model_not_controller",
+    "rule_L1_model_not_view",
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_RegistrationResult",
+    "rule_MVC-L2-1_view_auth"
+   ]
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 30,
+   "moves": 2,
+   "inverts": 5,
+   "new_modules": [
+    "view_main"
+   ],
+   "core": [],
+   "solve_s": 0.0051201250025769696,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 7,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 3,
+   "cost": 30,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_model_not_controller",
+    "rule_L1_model_not_view",
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_RegistrationResult",
+    "rule_MVC-L2-1_view_auth"
+   ]
+  },
+  "greedy_orders": {
+   "n": 22,
+   "n_tie_best": 5,
+   "best": 30,
+   "best_valid": true,
+   "worst": 39,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "multi-029-deepseek-mvc-L2-stated-010",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "view_auth",
+     "rule": "MVC-L2-1",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "model_user",
+     "l2_target": "controller_auth"
+    },
+    "forbidden_ref": {
+     "source": "view_auth:AuthControllerInterface",
+     "target": "model_session:SessionRegistry",
+     "pair": [
+      "view",
+      "model"
+     ],
+     "shape": "annotation"
+    },
+    "cbo": {
+     "class": "controller_auth:AuthService",
+     "cbo_before": 4,
+     "cbo_after": 10,
+     "n_forbidden_refs": 0,
+     "helpers": [
+      "controller_seedpeers.py",
+      "model_seedpeers.py",
+      "view_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 17,
+    "min_inverts": 2
+   },
+   "parent_level": 2,
+   "violated_rules": [
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_AuthService",
+    "rule_MVC-L2-1_view_auth"
+   ]
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 17,
+   "moves": 3,
+   "inverts": 2,
+   "new_modules": [
+    "view_main"
+   ],
+   "core": [],
+   "solve_s": 0.00420345900056418,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 5,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": null,
+   "reason": "no entry point"
+  },
+  "greedy": {
+   "iterations": 2,
+   "cost": 17,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_AuthService",
+    "rule_MVC-L2-1_view_auth"
+   ]
+  },
+  "greedy_orders": {
+   "n": 6,
+   "n_tie_best": 3,
+   "best": 17,
+   "best_valid": true,
+   "worst": 19,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "multi-030-deepseek-mvc-L3-stated-001",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "view_console",
+     "rule": "MVC-L2-1",
+     "k": 2,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1"
+     ],
+     "l1_target": "model_session",
+     "l2_target": "controller_auth"
+    },
+    "forbidden_ref": {
+     "source": "view_console:ConsoleView",
+     "target": "model_session:Session",
+     "pair": [
+      "view",
+      "model"
+     ],
+     "shape": "annotation"
+    },
+    "cbo": {
+     "class": "model_user:UserStore",
+     "cbo_before": 1,
+     "cbo_after": 10,
+     "n_forbidden_refs": 4,
+     "helpers": [
+      "controller_seedpeers.py",
+      "model_seedpeers.py",
+      "view_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 30,
+    "min_inverts": 5
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_L1_model_not_controller",
+    "rule_L1_model_not_view",
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_UserStore",
+    "rule_MVC-L2-1_view_console"
+   ]
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 30,
+   "moves": 2,
+   "inverts": 5,
+   "new_modules": [
+    "view_main"
+   ],
+   "core": [],
+   "solve_s": 0.004501375005929731,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 7,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 3,
+   "cost": 30,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_model_not_controller",
+    "rule_L1_model_not_view",
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_UserStore",
+    "rule_MVC-L2-1_view_console"
+   ]
+  },
+  "greedy_orders": {
+   "n": 22,
+   "n_tie_best": 8,
+   "best": 30,
+   "best_valid": true,
+   "worst": 32,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "multi-031-deepseek-mvc-L3-stated-004",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "view_auth",
+     "rule": "MVC-L2-1",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "model_service",
+     "l2_target": "controller_auth"
+    },
+    "forbidden_ref": {
+     "source": "view_auth:AuthView",
+     "target": "model_service:AuthService",
+     "pair": [
+      "view",
+      "model"
+     ],
+     "shape": "annotation"
+    },
+    "cbo": {
+     "class": "model_service:AuthService",
+     "cbo_before": 4,
+     "cbo_after": 10,
+     "n_forbidden_refs": 3,
+     "helpers": [
+      "controller_seedpeers.py",
+      "model_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 27,
+    "min_inverts": 4
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_L1_model_not_controller",
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_AuthService",
+    "rule_MVC-L2-1_view_auth"
+   ]
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 27,
+   "moves": 3,
+   "inverts": 4,
+   "new_modules": [
+    "view_main"
+   ],
+   "core": [],
+   "solve_s": 0.003989290999015793,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 7,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": null,
+   "reason": "no entry point"
+  },
+  "greedy": {
+   "iterations": 2,
+   "cost": 27,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_model_not_controller",
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_AuthService",
+    "rule_MVC-L2-1_view_auth"
+   ]
+  },
+  "greedy_orders": {
+   "n": 24,
+   "n_tie_best": 12,
+   "best": 27,
+   "best_valid": true,
+   "worst": 30,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "multi-032-deepseek-mvc-L3-stated-006",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "view_console",
+     "rule": "MVC-L2-1",
+     "k": 3,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1",
+      "_seed_wire_2"
+     ],
+     "l1_target": "model_user",
+     "l2_target": "controller_router"
+    },
+    "forbidden_ref": {
+     "source": "view_console:ConsoleView",
+     "target": "model_repository:UserRepository",
+     "pair": [
+      "view",
+      "model"
+     ],
+     "shape": "annotation"
+    },
+    "cbo": {
+     "class": "controller_router:AuthController",
+     "cbo_before": 2,
+     "cbo_after": 10,
+     "n_forbidden_refs": 0,
+     "helpers": [
+      "controller_seedpeers.py",
+      "model_seedpeers.py",
+      "view_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 17,
+    "min_inverts": 2
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_AuthController",
+    "rule_MVC-L2-1_view_console"
+   ]
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 17,
+   "moves": 3,
+   "inverts": 2,
+   "new_modules": [
+    "view_main"
+   ],
+   "core": [],
+   "solve_s": 0.004262416987330653,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 5,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": null,
+   "reason": "no entry point"
+  },
+  "greedy": {
+   "iterations": 2,
+   "cost": 17,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_AuthController",
+    "rule_MVC-L2-1_view_console"
+   ]
+  },
+  "greedy_orders": {
+   "n": 6,
+   "n_tie_best": 3,
+   "best": 17,
+   "best_valid": true,
+   "worst": 19,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "multi-033-deepseek-mvc-L3-stated-007",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": {
+   "operator": "multi",
+   "shape": "chain+ref+cbo",
+   "params": {
+    "chain": {
+     "module": "view_console",
+     "rule": "MVC-L2-1",
+     "k": 2,
+     "functions": [
+      "_seed_wire_0",
+      "_seed_wire_1"
+     ],
+     "l1_target": "model_user_repository",
+     "l2_target": "controller_auth"
+    },
+    "forbidden_ref": {
+     "source": "model_user_repository:UserRepository",
+     "target": "controller_session:SessionController",
+     "pair": [
+      "model",
+      "controller"
+     ],
+     "shape": "annotation"
+    },
+    "cbo": {
+     "class": "controller_auth:AuthService",
+     "cbo_before": 1,
+     "cbo_after": 10,
+     "n_forbidden_refs": 0,
+     "helpers": [
+      "controller_seedpeers.py",
+      "model_seedpeers.py"
+     ]
+    }
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 15,
+    "min_inverts": 2
+   },
+   "parent_level": 3,
+   "violated_rules": [
+    "rule_L1_model_not_controller",
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_AuthService",
+    "rule_MVC-L2-1_view_console"
+   ]
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 15,
+   "moves": 2,
+   "inverts": 2,
+   "new_modules": [
+    "view_main"
+   ],
+   "core": [],
+   "solve_s": 0.003817666001850739,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 4,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 3,
+   "cost": 15,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_model_not_controller",
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_AuthService",
+    "rule_MVC-L2-1_view_console"
+   ]
+  },
+  "greedy_orders": {
+   "n": 24,
+   "n_tie_best": 12,
+   "best": 15,
+   "best_valid": true,
+   "worst": 18,
+   "worst_valid": true
+  }
+ }
+]

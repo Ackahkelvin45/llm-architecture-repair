@@ -1,0 +1,1 @@
+Extended Level 3 set: 8-12 modules, Claude only, constraints omitted. NOT part of the 177-sample benchmark. See docs/writeup/EXTENDED_L3_PLAN.md

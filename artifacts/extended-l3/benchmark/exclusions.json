@@ -1,0 +1,246 @@
+{
+  "exclusions": [
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-107",
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-114",
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-115",
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-117",
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-120",
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-123",
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-124",
+      "issues": [
+        "response truncated at the token cap (finish_reason=length)"
+      ]
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-126",
+      "issues": [
+        "response truncated at the token cap (finish_reason=length)"
+      ]
+    }
+  ],
+  "attempt_log": [
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-100",
+      "attempt": 1,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-101",
+      "attempt": 2,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-102",
+      "attempt": 3,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-103",
+      "attempt": 4,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-104",
+      "attempt": 5,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-105",
+      "attempt": 6,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-106",
+      "attempt": 7,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-107",
+      "attempt": 8,
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-108",
+      "attempt": 9,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-109",
+      "attempt": 10,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-110",
+      "attempt": 11,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-111",
+      "attempt": 12,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-112",
+      "attempt": 13,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-113",
+      "attempt": 14,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-114",
+      "attempt": 15,
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-115",
+      "attempt": 16,
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-116",
+      "attempt": 17,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-117",
+      "attempt": 18,
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-118",
+      "attempt": 19,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-119",
+      "attempt": 20,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-120",
+      "attempt": 21,
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-121",
+      "attempt": 22,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-122",
+      "attempt": 23,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-123",
+      "attempt": 24,
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-124",
+      "attempt": 25,
+      "issues": [
+        "response truncated at the token cap (finish_reason=length)"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-125",
+      "attempt": 26,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-126",
+      "attempt": 27,
+      "issues": [
+        "response truncated at the token cap (finish_reason=length)"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-127",
+      "attempt": 28,
+      "issues": [],
+      "outcome": "accepted"
+    }
+  ],
+  "cell_summaries": [
+    {
+      "cell": "claude-clean_architecture-L3-omitted",
+      "accepted": 20,
+      "attempts": 28,
+      "attempts_per_accepted": 1.4
+    }
+  ]
+}

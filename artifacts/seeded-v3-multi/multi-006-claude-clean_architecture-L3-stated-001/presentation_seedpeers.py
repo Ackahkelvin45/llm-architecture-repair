@@ -1,0 +1,15 @@
+"""Seeded coupling peers (helper module, imports nothing)."""
+
+
+class SeedPeerPresentation0:
+    """Seeded coupling peer."""
+
+    def ping(self):
+        return 0
+
+
+class SeedPeerPresentation1:
+    """Seeded coupling peer."""
+
+    def ping(self):
+        return 1

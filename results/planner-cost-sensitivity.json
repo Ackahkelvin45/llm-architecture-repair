@@ -1,0 +1,35 @@
+{
+ "sensitivity": {
+  "invert3": {
+   "status_changed": 0,
+   "plan_changed": 0
+  },
+  "invert10": {
+   "status_changed": 0,
+   "plan_changed": 0
+  },
+  "move1": {
+   "status_changed": 0,
+   "plan_changed": 0
+  },
+  "move4": {
+   "status_changed": 0,
+   "plan_changed": 0
+  },
+  "fresh0": {
+   "status_changed": 0,
+   "plan_changed": 0
+  },
+  "fresh5": {
+   "status_changed": 0,
+   "plan_changed": 0
+  }
+ },
+ "l2_instances": {
+  "natural|L1/L3 only": 54,
+  "natural|has L2 violation": 4,
+  "seeded-v2|L1/L3 only": 68,
+  "seeded-v2|has L2 violation": 17,
+  "infeasible|L1/L3 only": 15
+ }
+}

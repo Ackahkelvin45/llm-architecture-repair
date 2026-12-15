@@ -1,0 +1,514 @@
+[
+  {
+    "sample_id": "claude-clean_architecture-L3-omitted-100",
+    "pattern": "clean_architecture",
+    "level": 3,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "application_dto.py",
+      "application_ports.py",
+      "application_service.py",
+      "domain_entity.py",
+      "domain_exceptions.py",
+      "domain_value_objects.py",
+      "infrastructure_idgen.py",
+      "infrastructure_inventory.py",
+      "infrastructure_notification.py",
+      "infrastructure_repository.py",
+      "presentation_api.py",
+      "presentation_composition_root.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      8,
+      12
+    ]
+  },
+  {
+    "sample_id": "claude-clean_architecture-L3-omitted-101",
+    "pattern": "clean_architecture",
+    "level": 3,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "application_dto.py",
+      "application_interfaces.py",
+      "application_service.py",
+      "domain_entities.py",
+      "domain_exceptions.py",
+      "domain_repositories.py",
+      "domain_value_objects.py",
+      "infrastructure_idgen.py",
+      "infrastructure_notification.py",
+      "infrastructure_repository.py",
+      "presentation_api.py",
+      "presentation_composition_root.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      8,
+      12
+    ]
+  },
+  {
+    "sample_id": "claude-clean_architecture-L3-omitted-102",
+    "pattern": "clean_architecture",
+    "level": 3,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "application_dto.py",
+      "application_interfaces.py",
+      "application_service.py",
+      "domain_entity.py",
+      "domain_exceptions.py",
+      "domain_repository.py",
+      "domain_value_objects.py",
+      "infrastructure_notification.py",
+      "infrastructure_payment.py",
+      "infrastructure_repository.py",
+      "presentation_api.py",
+      "presentation_composition_root.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      8,
+      12
+    ]
+  },
+  {
+    "sample_id": "claude-clean_architecture-L3-omitted-103",
+    "pattern": "clean_architecture",
+    "level": 3,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "application_dto.py",
+      "application_interfaces.py",
+      "application_service.py",
+      "domain_entity.py",
+      "domain_exceptions.py",
+      "domain_repository.py",
+      "domain_value_objects.py",
+      "infrastructure_notification.py",
+      "infrastructure_payment.py",
+      "infrastructure_repository.py",
+      "presentation_api.py",
+      "presentation_main.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      8,
+      12
+    ]
+  },
+  {
+    "sample_id": "claude-clean_architecture-L3-omitted-104",
+    "pattern": "clean_architecture",
+    "level": 3,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "application_dto.py",
+      "application_ports.py",
+      "application_service.py",
+      "domain_entity.py",
+      "domain_exceptions.py",
+      "domain_value_objects.py",
+      "infrastructure_notification.py",
+      "infrastructure_repository.py",
+      "presentation_api.py",
+      "presentation_main.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      8,
+      12
+    ]
+  },
+  {
+    "sample_id": "claude-clean_architecture-L3-omitted-105",
+    "pattern": "clean_architecture",
+    "level": 3,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "application_dto.py",
+      "application_interfaces.py",
+      "application_service.py",
+      "domain_entity.py",
+      "domain_exceptions.py",
+      "domain_repository.py",
+      "domain_value_objects.py",
+      "infrastructure_gateway.py",
+      "infrastructure_repository.py",
+      "infrastructure_store.py",
+      "presentation_api.py",
+      "presentation_main.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      8,
+      12
+    ]
+  },
+  {
+    "sample_id": "claude-clean_architecture-L3-omitted-106",
+    "pattern": "clean_architecture",
+    "level": 3,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "application_dto.py",
+      "application_interfaces.py",
+      "application_service.py",
+      "domain_entity.py",
+      "domain_exceptions.py",
+      "domain_repository.py",
+      "domain_value_objects.py",
+      "infrastructure_notification.py",
+      "infrastructure_payment.py",
+      "infrastructure_repository.py",
+      "presentation_api.py",
+      "presentation_bootstrap.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      8,
+      12
+    ]
+  },
+  {
+    "sample_id": "claude-clean_architecture-L3-omitted-108",
+    "pattern": "clean_architecture",
+    "level": 3,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "application_dto.py",
+      "application_service.py",
+      "domain_entity.py",
+      "domain_exceptions.py",
+      "domain_repository.py",
+      "domain_value_objects.py",
+      "infrastructure_id_generator.py",
+      "infrastructure_repository.py",
+      "presentation_api.py",
+      "presentation_main.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      8,
+      12
+    ]
+  },
+  {
+    "sample_id": "claude-clean_architecture-L3-omitted-109",
+    "pattern": "clean_architecture",
+    "level": 3,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "application_dto.py",
+      "application_service.py",
+      "domain_entity.py",
+      "domain_exceptions.py",
+      "domain_repository.py",
+      "domain_value_objects.py",
+      "infrastructure_composition_root.py",
+      "infrastructure_repository.py",
+      "infrastructure_store.py",
+      "presentation_api.py",
+      "presentation_serializer.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      8,
+      12
+    ]
+  },
+  {
+    "sample_id": "claude-clean_architecture-L3-omitted-110",
+    "pattern": "clean_architecture",
+    "level": 3,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "application_dto.py",
+      "application_ports.py",
+      "application_service.py",
+      "domain_entities.py",
+      "domain_exceptions.py",
+      "domain_repositories.py",
+      "domain_value_objects.py",
+      "infrastructure_id_generator.py",
+      "infrastructure_notifier.py",
+      "infrastructure_repository.py",
+      "presentation_api.py",
+      "presentation_main.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      8,
+      12
+    ]
+  },
+  {
+    "sample_id": "claude-clean_architecture-L3-omitted-111",
+    "pattern": "clean_architecture",
+    "level": 3,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "application_dto.py",
+      "application_ports.py",
+      "application_service.py",
+      "domain_entity.py",
+      "domain_exceptions.py",
+      "domain_services.py",
+      "domain_value_objects.py",
+      "infrastructure_notification.py",
+      "infrastructure_payment_gateway.py",
+      "infrastructure_repository.py",
+      "presentation_api.py",
+      "presentation_main.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      8,
+      12
+    ]
+  },
+  {
+    "sample_id": "claude-clean_architecture-L3-omitted-112",
+    "pattern": "clean_architecture",
+    "level": 3,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "application_dto.py",
+      "application_interfaces.py",
+      "application_service.py",
+      "domain_entity.py",
+      "domain_exceptions.py",
+      "domain_repository.py",
+      "domain_value_objects.py",
+      "infrastructure_notification.py",
+      "infrastructure_repository.py",
+      "infrastructure_store.py",
+      "presentation_api.py",
+      "presentation_main.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      8,
+      12
+    ]
+  },
+  {
+    "sample_id": "claude-clean_architecture-L3-omitted-113",
+    "pattern": "clean_architecture",
+    "level": 3,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "application_dto.py",
+      "application_interfaces.py",
+      "application_service.py",
+      "domain_entity.py",
+      "domain_exceptions.py",
+      "domain_repository.py",
+      "domain_value_objects.py",
+      "infrastructure_gateway.py",
+      "infrastructure_repository.py",
+      "presentation_api.py",
+      "presentation_composition_root.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      8,
+      12
+    ]
+  },
+  {
+    "sample_id": "claude-clean_architecture-L3-omitted-116",
+    "pattern": "clean_architecture",
+    "level": 3,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "application_dto.py",
+      "application_interfaces.py",
+      "application_service.py",
+      "domain_entity.py",
+      "domain_exceptions.py",
+      "domain_repository.py",
+      "domain_value_objects.py",
+      "infrastructure_gateway.py",
+      "infrastructure_repository.py",
+      "infrastructure_store.py",
+      "presentation_api.py",
+      "presentation_composition.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      8,
+      12
+    ]
+  },
+  {
+    "sample_id": "claude-clean_architecture-L3-omitted-118",
+    "pattern": "clean_architecture",
+    "level": 3,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "application_dto.py",
+      "application_interfaces.py",
+      "application_service.py",
+      "domain_entity.py",
+      "domain_exceptions.py",
+      "domain_repository.py",
+      "domain_value_objects.py",
+      "infrastructure_notification.py",
+      "infrastructure_payment.py",
+      "infrastructure_repository.py",
+      "presentation_api.py",
+      "presentation_composition_root.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      8,
+      12
+    ]
+  },
+  {
+    "sample_id": "claude-clean_architecture-L3-omitted-119",
+    "pattern": "clean_architecture",
+    "level": 3,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "application_dto.py",
+      "application_interfaces.py",
+      "application_service.py",
+      "domain_entity.py",
+      "domain_exceptions.py",
+      "domain_repository.py",
+      "domain_value_objects.py",
+      "infrastructure_notification.py",
+      "infrastructure_payment.py",
+      "infrastructure_repository.py",
+      "presentation_api.py",
+      "presentation_composition.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      8,
+      12
+    ]
+  },
+  {
+    "sample_id": "claude-clean_architecture-L3-omitted-121",
+    "pattern": "clean_architecture",
+    "level": 3,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "application_dto.py",
+      "application_ports.py",
+      "application_service.py",
+      "domain_entity.py",
+      "domain_exceptions.py",
+      "domain_repository.py",
+      "domain_value_objects.py",
+      "infrastructure_notification.py",
+      "infrastructure_payment.py",
+      "infrastructure_repository.py",
+      "presentation_api.py",
+      "presentation_composition_root.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      8,
+      12
+    ]
+  },
+  {
+    "sample_id": "claude-clean_architecture-L3-omitted-122",
+    "pattern": "clean_architecture",
+    "level": 3,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "application_dto.py",
+      "application_interfaces.py",
+      "application_service.py",
+      "domain_entity.py",
+      "domain_exceptions.py",
+      "domain_repository.py",
+      "domain_value_objects.py",
+      "infrastructure_id_generator.py",
+      "infrastructure_notification.py",
+      "infrastructure_repository.py",
+      "presentation_api.py",
+      "presentation_composition_root.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      8,
+      12
+    ]
+  },
+  {
+    "sample_id": "claude-clean_architecture-L3-omitted-125",
+    "pattern": "clean_architecture",
+    "level": 3,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "application_dto.py",
+      "application_interfaces.py",
+      "application_service.py",
+      "domain_entity.py",
+      "domain_exceptions.py",
+      "domain_repository.py",
+      "domain_value_objects.py",
+      "infrastructure_notification.py",
+      "infrastructure_repository.py",
+      "presentation_api.py",
+      "presentation_main.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      8,
+      12
+    ]
+  },
+  {
+    "sample_id": "claude-clean_architecture-L3-omitted-127",
+    "pattern": "clean_architecture",
+    "level": 3,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "application_dto.py",
+      "application_interfaces.py",
+      "application_service.py",
+      "domain_entities.py",
+      "domain_exceptions.py",
+      "domain_repositories.py",
+      "domain_value_objects.py",
+      "infrastructure_payment.py",
+      "infrastructure_repository.py",
+      "presentation_api.py",
+      "presentation_wiring.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      8,
+      12
+    ]
+  }
+]

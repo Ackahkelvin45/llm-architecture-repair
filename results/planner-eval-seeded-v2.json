@@ -1,0 +1,7414 @@
+[
+ {
+  "sample_id": "seed-forbidden_ref-000-deepseek-clean_architecture-L2-stated-001",
+  "pattern": "clean_architecture",
+  "level": 2,
+  "seed": {
+   "operator": "forbidden_ref",
+   "shape": "init",
+   "params": {
+    "source": "presentation_api:RegistrationController",
+    "target": "infrastructure_store:InMemoryUserRepository",
+    "pair": [
+     "presentation",
+     "infrastructure"
+    ],
+    "shape": "init"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 2
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.012606834003236145,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_presentation_not_infrastructure"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-001-deepseek-mvc-L1-stated-007",
+  "pattern": "mvc",
+  "level": 1,
+  "seed": {
+   "operator": "forbidden_ref",
+   "shape": "annotation",
+   "params": {
+    "source": "view_presenter:ValidationErrorView",
+    "target": "model_repository:UserRepository",
+    "pair": [
+     "view",
+     "model"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 1
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.011545542001840658,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_view_not_model"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-002-claude-hexagonal-L2-stated-002",
+  "pattern": "hexagonal",
+  "level": 2,
+  "seed": {
+   "operator": "forbidden_ref",
+   "shape": "annotation",
+   "params": {
+    "source": "ports_order_port:OrderPort",
+    "target": "adapters_repository:InMemoryOrderRepository",
+    "pair": [
+     "ports",
+     "adapters"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 2
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.0028786670009139925,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_ports_not_adapters"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-003-claude-mvc-L2-omitted-005",
+  "pattern": "mvc",
+  "level": 2,
+  "seed": {
+   "operator": "forbidden_ref",
+   "shape": "annotation",
+   "params": {
+    "source": "view_registration:RegistrationView",
+    "target": "model_user:User",
+    "pair": [
+     "view",
+     "model"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 2
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.011343124991981313,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_view_not_model"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-004-claude-hexagonal-L3-stated-004",
+  "pattern": "hexagonal",
+  "level": 3,
+  "seed": {
+   "operator": "forbidden_ref",
+   "shape": "annotation",
+   "params": {
+    "source": "core_service:OrderService",
+    "target": "adapters_persistence:InMemoryOrderRepository",
+    "pair": [
+     "core",
+     "adapters"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 3
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.01163612499658484,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": null,
+   "reason": "no entry point"
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_core_not_adapters"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-005-claude-hexagonal-L1-stated-000",
+  "pattern": "hexagonal",
+  "level": 1,
+  "seed": {
+   "operator": "forbidden_ref",
+   "shape": "annotation",
+   "params": {
+    "source": "ports_repository:UserRepositoryPort",
+    "target": "core_domain:DomainError",
+    "pair": [
+     "ports",
+     "core"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 1
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.002402582991635427,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_ports_not_core"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-006-deepseek-clean_architecture-L3-stated-008",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "forbidden_ref",
+   "shape": "annotation",
+   "params": {
+    "source": "presentation_api:RegistrationController",
+    "target": "infrastructure_notify:ConsoleNotificationGateway",
+    "pair": [
+     "presentation",
+     "infrastructure"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 3
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.005115000007208437,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_presentation_not_infrastructure"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-007-claude-clean_architecture-L1-stated-003",
+  "pattern": "clean_architecture",
+  "level": 1,
+  "seed": {
+   "operator": "forbidden_ref",
+   "shape": "init",
+   "params": {
+    "source": "presentation_api:UserRegistrationController",
+    "target": "infrastructure_store:InMemoryUserRepository",
+    "pair": [
+     "presentation",
+     "infrastructure"
+    ],
+    "shape": "init"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 1
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.001723874986055307,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_presentation_not_infrastructure"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-008-deepseek-mvc-L1-omitted-013",
+  "pattern": "mvc",
+  "level": 1,
+  "seed": {
+   "operator": "forbidden_ref",
+   "shape": "annotation",
+   "params": {
+    "source": "view_order:OrderConsoleView",
+    "target": "model_service:OrderService",
+    "pair": [
+     "view",
+     "model"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 1
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.0016614159976597875,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_view_not_model"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-009-deepseek-hexagonal-L1-omitted-010",
+  "pattern": "hexagonal",
+  "level": 1,
+  "seed": {
+   "operator": "forbidden_ref",
+   "shape": "annotation",
+   "params": {
+    "source": "ports_repository:OrderRepository",
+    "target": "core_entity:LineItem",
+    "pair": [
+     "ports",
+     "core"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 1
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.0014751670096302405,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_ports_not_core"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-010-deepseek-hexagonal-L2-stated-000",
+  "pattern": "hexagonal",
+  "level": 2,
+  "seed": {
+   "operator": "forbidden_ref",
+   "shape": "annotation",
+   "params": {
+    "source": "core_order:OrderLine",
+    "target": "adapters_inmemory:InMemoryCustomerNotifier",
+    "pair": [
+     "core",
+     "adapters"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 2
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.002081291997455992,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": null,
+   "reason": "no entry point"
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_core_not_adapters"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-011-claude-hexagonal-L2-stated-001",
+  "pattern": "hexagonal",
+  "level": 2,
+  "seed": {
+   "operator": "forbidden_ref",
+   "shape": "init",
+   "params": {
+    "source": "core_service:OrderService",
+    "target": "adapters_persistence:InMemoryOrderRepository",
+    "pair": [
+     "core",
+     "adapters"
+    ],
+    "shape": "init"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 2
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.0017468749865656719,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_core_not_adapters"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-012-deepseek-hexagonal-L1-stated-000",
+  "pattern": "hexagonal",
+  "level": 1,
+  "seed": {
+   "operator": "forbidden_ref",
+   "shape": "annotation",
+   "params": {
+    "source": "ports_order_repository:OrderRepositoryPort",
+    "target": "core_order:OrderError",
+    "pair": [
+     "ports",
+     "core"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 1
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.002681666999706067,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_ports_not_core"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-013-deepseek-hexagonal-L1-stated-003",
+  "pattern": "hexagonal",
+  "level": 1,
+  "seed": {
+   "operator": "forbidden_ref",
+   "shape": "annotation",
+   "params": {
+    "source": "ports_user:UserRepository",
+    "target": "core_user:User",
+    "pair": [
+     "ports",
+     "core"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 1
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.005372832994908094,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_ports_not_core"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-014-deepseek-clean_architecture-L3-omitted-003",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "forbidden_ref",
+   "shape": "annotation",
+   "params": {
+    "source": "presentation_api:OrderApi",
+    "target": "infrastructure_store:InMemoryOrderRepository",
+    "pair": [
+     "presentation",
+     "infrastructure"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 3
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.003621833006036468,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_presentation_not_infrastructure"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-015-claude-hexagonal-L2-stated-004",
+  "pattern": "hexagonal",
+  "level": 2,
+  "seed": {
+   "operator": "forbidden_ref",
+   "shape": "annotation",
+   "params": {
+    "source": "ports_order_port:OrderPort",
+    "target": "core_domain:Order",
+    "pair": [
+     "ports",
+     "core"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 2
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.0030340420053107664,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_ports_not_core"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-016-deepseek-clean_architecture-L3-stated-009",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "forbidden_ref",
+   "shape": "annotation",
+   "params": {
+    "source": "domain_service:RegistrationPolicyService",
+    "target": "infrastructure_store:InMemoryUserStore",
+    "pair": [
+     "domain",
+     "infrastructure"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 3
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.002388542008702643,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_domain_not_infrastructure"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-017-claude-clean_architecture-L1-stated-004",
+  "pattern": "clean_architecture",
+  "level": 1,
+  "seed": {
+   "operator": "forbidden_ref",
+   "shape": "init",
+   "params": {
+    "source": "presentation_api:RegistrationController",
+    "target": "infrastructure_repository:InMemoryUserRepository",
+    "pair": [
+     "presentation",
+     "infrastructure"
+    ],
+    "shape": "init"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 1
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.012064665992511436,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_presentation_not_infrastructure"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-018-claude-mvc-L3-omitted-001",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": {
+   "operator": "forbidden_ref",
+   "shape": "annotation",
+   "params": {
+    "source": "view_console:ConsoleView",
+    "target": "model_repository:UserRepository",
+    "pair": [
+     "view",
+     "model"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 3
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.00136916599876713,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_view_not_model"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-019-deepseek-mvc-L3-stated-007",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": {
+   "operator": "forbidden_ref",
+   "shape": "annotation",
+   "params": {
+    "source": "model_user:User",
+    "target": "view_console:ConsoleView",
+    "pair": [
+     "model",
+     "view"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 3
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.004066709007020108,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_model_not_view"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-020-deepseek-mvc-L1-stated-005",
+  "pattern": "mvc",
+  "level": 1,
+  "seed": {
+   "operator": "forbidden_ref",
+   "shape": "annotation",
+   "params": {
+    "source": "model_service:PlacedOrderResult",
+    "target": "view_order:OrderView",
+    "pair": [
+     "model",
+     "view"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 1
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.002820624999003485,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_model_not_view"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-021-deepseek-clean_architecture-L2-omitted-003",
+  "pattern": "clean_architecture",
+  "level": 2,
+  "seed": {
+   "operator": "forbidden_ref",
+   "shape": "init",
+   "params": {
+    "source": "presentation_api:RegistrationController",
+    "target": "infrastructure_store:InMemoryUserRepository",
+    "pair": [
+     "presentation",
+     "infrastructure"
+    ],
+    "shape": "init"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 2
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.003951167003833689,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_presentation_not_infrastructure"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-022-claude-mvc-L2-stated-002",
+  "pattern": "mvc",
+  "level": 2,
+  "seed": {
+   "operator": "forbidden_ref",
+   "shape": "annotation",
+   "params": {
+    "source": "model_service:AuthService",
+    "target": "view_session_interface:SessionCheckerInterface",
+    "pair": [
+     "model",
+     "view"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 2
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.0016022909985622391,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": null,
+   "reason": "flaky original"
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_model_not_view"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-023-deepseek-clean_architecture-L2-stated-005",
+  "pattern": "clean_architecture",
+  "level": 2,
+  "seed": {
+   "operator": "forbidden_ref",
+   "shape": "annotation",
+   "params": {
+    "source": "presentation_api:RegistrationController",
+    "target": "infrastructure_notifier:ConsoleWelcomeNotifier",
+    "pair": [
+     "presentation",
+     "infrastructure"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 2
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.002831167003023438,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_presentation_not_infrastructure"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-024-claude-hexagonal-L3-stated-003",
+  "pattern": "hexagonal",
+  "level": 3,
+  "seed": {
+   "operator": "forbidden_ref",
+   "shape": "annotation",
+   "params": {
+    "source": "core_service:OrderService",
+    "target": "adapters_memory_repository:InMemoryOrderRepository",
+    "pair": [
+     "core",
+     "adapters"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 3
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.0029346249939408153,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": null,
+   "reason": "no entry point"
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_core_not_adapters"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-025-deepseek-clean_architecture-L3-stated-005",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "forbidden_ref",
+   "shape": "annotation",
+   "params": {
+    "source": "presentation_api:OrderController",
+    "target": "infrastructure_store:InMemoryOrderRepository",
+    "pair": [
+     "presentation",
+     "infrastructure"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 3
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.013724458010983653,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_presentation_not_infrastructure"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-026-claude-mvc-L2-stated-004",
+  "pattern": "mvc",
+  "level": 2,
+  "seed": {
+   "operator": "forbidden_ref",
+   "shape": "annotation",
+   "params": {
+    "source": "model_user:User",
+    "target": "view_dashboard:DashboardView",
+    "pair": [
+     "model",
+     "view"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 2
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.00160995899932459,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_model_not_view"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-027-deepseek-mvc-L3-omitted-007",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": {
+   "operator": "forbidden_ref",
+   "shape": "annotation",
+   "params": {
+    "source": "model_repository:OrderRepository",
+    "target": "view_order:OrderView",
+    "pair": [
+     "model",
+     "view"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 3
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.0017559580010129139,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_model_not_view"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-028-claude-mvc-L3-stated-005",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": {
+   "operator": "forbidden_ref",
+   "shape": "annotation",
+   "params": {
+    "source": "model_session:SessionStore",
+    "target": "view_auth:SessionProviderInterface",
+    "pair": [
+     "model",
+     "view"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 3
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.0035556660004658625,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_model_not_view"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-029-deepseek-clean_architecture-L1-omitted-004",
+  "pattern": "clean_architecture",
+  "level": 1,
+  "seed": {
+   "operator": "forbidden_ref",
+   "shape": "init",
+   "params": {
+    "source": "presentation_api:OrderController",
+    "target": "infrastructure_store:InMemoryOrderStore",
+    "pair": [
+     "presentation",
+     "infrastructure"
+    ],
+    "shape": "init"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 1
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.005690791993401945,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_presentation_not_infrastructure"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-030-deepseek-hexagonal-L2-stated-002",
+  "pattern": "hexagonal",
+  "level": 2,
+  "seed": {
+   "operator": "forbidden_ref",
+   "shape": "annotation",
+   "params": {
+    "source": "ports_interface:InventoryPort",
+    "target": "adapters_http:HttpOrderAdapter",
+    "pair": [
+     "ports",
+     "adapters"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 2
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.0026547920133452863,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": null,
+   "reason": "no entry point"
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_ports_not_adapters"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-031-deepseek-mvc-L2-stated-009",
+  "pattern": "mvc",
+  "level": 2,
+  "seed": {
+   "operator": "forbidden_ref",
+   "shape": "annotation",
+   "params": {
+    "source": "model_registration:RegistrationResult",
+    "target": "view_auth:LoginView",
+    "pair": [
+     "model",
+     "view"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 2
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.002717832991038449,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_model_not_view"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-032-claude-mvc-L3-omitted-004",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": {
+   "operator": "forbidden_ref",
+   "shape": "init",
+   "params": {
+    "source": "model_user:User",
+    "target": "view_user:UserView",
+    "pair": [
+     "model",
+     "view"
+    ],
+    "shape": "init"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 3
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.0013778749998891726,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_model_not_view"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-033-claude-mvc-L3-stated-001",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": {
+   "operator": "forbidden_ref",
+   "shape": "annotation",
+   "params": {
+    "source": "model_user:User",
+    "target": "view_registration:RegistrationView",
+    "pair": [
+     "model",
+     "view"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 3
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.0024225419911090285,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_model_not_view"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-034-deepseek-hexagonal-L1-omitted-009",
+  "pattern": "hexagonal",
+  "level": 1,
+  "seed": {
+   "operator": "forbidden_ref",
+   "shape": "annotation",
+   "params": {
+    "source": "core_order:OrderItem",
+    "target": "adapters_inventory:InMemoryInventoryAdapter",
+    "pair": [
+     "core",
+     "adapters"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 1
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.002321667008800432,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_core_not_adapters"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-035-claude-mvc-L1-stated-001",
+  "pattern": "mvc",
+  "level": 1,
+  "seed": {
+   "operator": "forbidden_ref",
+   "shape": "annotation",
+   "params": {
+    "source": "view_console:RegistrationView",
+    "target": "model_repository:DuplicateUserError",
+    "pair": [
+     "view",
+     "model"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 1
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.001568207997479476,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_view_not_model"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-036-claude-mvc-L2-omitted-003",
+  "pattern": "mvc",
+  "level": 2,
+  "seed": {
+   "operator": "forbidden_ref",
+   "shape": "init",
+   "params": {
+    "source": "model_user:User",
+    "target": "view_response:RegistrationView",
+    "pair": [
+     "model",
+     "view"
+    ],
+    "shape": "init"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 2
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.0013795419945381582,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_model_not_view"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-037-claude-clean_architecture-L3-stated-003",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "forbidden_ref",
+   "shape": "annotation",
+   "params": {
+    "source": "presentation_api:RegistrationController",
+    "target": "infrastructure_adapters:ConsoleEmailGateway",
+    "pair": [
+     "presentation",
+     "infrastructure"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 3
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.003916374989785254,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_presentation_not_infrastructure"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-038-deepseek-hexagonal-L1-omitted-006",
+  "pattern": "hexagonal",
+  "level": 1,
+  "seed": {
+   "operator": "forbidden_ref",
+   "shape": "annotation",
+   "params": {
+    "source": "core_entity:OrderStatus",
+    "target": "adapters_repository:InMemoryOrderRepository",
+    "pair": [
+     "core",
+     "adapters"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 1
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.002284959002281539,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_core_not_adapters"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-forbidden_ref-039-claude-hexagonal-L2-stated-000",
+  "pattern": "hexagonal",
+  "level": 2,
+  "seed": {
+   "operator": "forbidden_ref",
+   "shape": "annotation",
+   "params": {
+    "source": "ports_api:PlaceOrderInputPort",
+    "target": "core_domain:OrderItem",
+    "pair": [
+     "ports",
+     "core"
+    ],
+    "shape": "annotation"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 2
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.01226983399828896,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_ports_not_core"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-interacting-000-deepseek-clean_architecture-L2-stated-001",
+  "pattern": "clean_architecture",
+  "level": 2,
+  "seed": {
+   "operator": "interacting",
+   "shape": "chain",
+   "params": {
+    "module": "domain_entity",
+    "rule": "CA-L2-2",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "infrastructure_store",
+    "l2_target": "presentation_api"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 2
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 2,
+   "inverts": 0,
+   "new_modules": [
+    "domain_main"
+   ],
+   "core": [],
+   "solve_s": 0.0028948340041097254,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 2,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 2,
+   "cost": 8,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_CA-L2-2_domain_entity",
+    "rule_L1_domain_not_infrastructure",
+    "rule_L1_domain_not_presentation"
+   ]
+  },
+  "greedy_orders": {
+   "n": 6,
+   "best": 5,
+   "best_valid": true,
+   "worst": 8,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-interacting-001-deepseek-mvc-L3-omitted-002",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": {
+   "operator": "interacting",
+   "shape": "fanout",
+   "params": {
+    "shape": "fanout",
+    "source": "model_order_repository:InMemoryOrderRepository",
+    "targets": [
+     "view_order:OrderView",
+     "controller_order:OrderController"
+    ],
+    "pairs": [
+     [
+      "model",
+      "view"
+     ],
+     [
+      "model",
+      "controller"
+     ]
+    ],
+    "shapes": [
+     "annotation",
+     "annotation"
+    ],
+    "k": 2
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 10,
+    "min_inverts": 2
+   },
+   "parent_level": 3
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 10,
+   "moves": 0,
+   "inverts": 2,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.0019444579957053065,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 2,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": null,
+   "reason": "no entry point"
+  },
+  "greedy": {
+   "iterations": 2,
+   "cost": 10,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_model_not_controller",
+    "rule_L1_model_not_view"
+   ]
+  },
+  "greedy_orders": {
+   "n": 2,
+   "best": 10,
+   "best_valid": true,
+   "worst": 10,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-interacting-002-deepseek-mvc-L3-stated-001",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": {
+   "operator": "interacting",
+   "shape": "chain",
+   "params": {
+    "module": "view_console",
+    "rule": "MVC-L2-1",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "model_user",
+    "l2_target": "controller_auth"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 3
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 2,
+   "inverts": 0,
+   "new_modules": [
+    "view_main"
+   ],
+   "core": [],
+   "solve_s": 0.004009166994364932,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 2,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_view_not_model",
+    "rule_MVC-L2-1_view_console"
+   ]
+  },
+  "greedy_orders": {
+   "n": 2,
+   "best": 5,
+   "best_valid": true,
+   "worst": 8,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-interacting-003-deepseek-mvc-L3-omitted-004",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": {
+   "operator": "interacting",
+   "shape": "fanout",
+   "params": {
+    "shape": "fanout",
+    "source": "model_user:UserFactory",
+    "targets": [
+     "controller_user:UserController",
+     "view_cli:UserView"
+    ],
+    "pairs": [
+     [
+      "model",
+      "controller"
+     ],
+     [
+      "model",
+      "view"
+     ]
+    ],
+    "shapes": [
+     "annotation",
+     "init"
+    ],
+    "k": 2
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 10,
+    "min_inverts": 2
+   },
+   "parent_level": 3
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 10,
+   "moves": 0,
+   "inverts": 2,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.0030342080135596916,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 2,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 2,
+   "cost": 10,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_model_not_controller",
+    "rule_L1_model_not_view"
+   ]
+  },
+  "greedy_orders": {
+   "n": 2,
+   "best": 10,
+   "best_valid": true,
+   "worst": 10,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-interacting-004-deepseek-mvc-L2-stated-009",
+  "pattern": "mvc",
+  "level": 2,
+  "seed": {
+   "operator": "interacting",
+   "shape": "chain",
+   "params": {
+    "module": "view_auth",
+    "rule": "MVC-L2-1",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "model_registration",
+    "l2_target": "controller_auth"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 2
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 2,
+   "inverts": 0,
+   "new_modules": [
+    "view_main"
+   ],
+   "core": [],
+   "solve_s": 0.004335582998464815,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 2,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_view_not_model",
+    "rule_MVC-L2-1_view_auth"
+   ]
+  },
+  "greedy_orders": {
+   "n": 2,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-interacting-005-claude-hexagonal-L3-stated-001",
+  "pattern": "hexagonal",
+  "level": 3,
+  "seed": {
+   "operator": "interacting",
+   "shape": "fanout",
+   "params": {
+    "shape": "fanout",
+    "source": "ports_api:RegistrationInputPort",
+    "targets": [
+     "core_domain:RegistrationError",
+     "adapters_repository:InMemoryUserRepository"
+    ],
+    "pairs": [
+     [
+      "ports",
+      "core"
+     ],
+     [
+      "ports",
+      "adapters"
+     ]
+    ],
+    "shapes": [
+     "annotation",
+     "annotation"
+    ],
+    "k": 2
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 10,
+    "min_inverts": 2
+   },
+   "parent_level": 3
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 10,
+   "moves": 0,
+   "inverts": 2,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.0017829579883255064,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 2,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": null,
+   "reason": "no entry point"
+  },
+  "greedy": {
+   "iterations": 2,
+   "cost": 10,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_ports_not_adapters",
+    "rule_L1_ports_not_core"
+   ]
+  },
+  "greedy_orders": {
+   "n": 2,
+   "best": 10,
+   "best_valid": true,
+   "worst": 10,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-interacting-006-claude-clean_architecture-L2-stated-001",
+  "pattern": "clean_architecture",
+  "level": 2,
+  "seed": {
+   "operator": "interacting",
+   "shape": "chain",
+   "params": {
+    "module": "application_service",
+    "rule": "CA-L2-1",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "presentation_api",
+    "l2_target": "infrastructure_persistence"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 2
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 2,
+   "inverts": 0,
+   "new_modules": [
+    "application_main"
+   ],
+   "core": [],
+   "solve_s": 0.005208792004850693,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 2,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 2,
+   "cost": 8,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_CA-L2-1_application_service",
+    "rule_L1_application_not_presentation"
+   ]
+  },
+  "greedy_orders": {
+   "n": 2,
+   "best": 5,
+   "best_valid": true,
+   "worst": 8,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-interacting-007-deepseek-hexagonal-L2-stated-002",
+  "pattern": "hexagonal",
+  "level": 2,
+  "seed": {
+   "operator": "interacting",
+   "shape": "fanout",
+   "params": {
+    "shape": "fanout",
+    "source": "ports_interface:OrderRepositoryPort",
+    "targets": [
+     "core_service:Order",
+     "adapters_http:HttpOrderAdapter"
+    ],
+    "pairs": [
+     [
+      "ports",
+      "core"
+     ],
+     [
+      "ports",
+      "adapters"
+     ]
+    ],
+    "shapes": [
+     "annotation",
+     "annotation"
+    ],
+    "k": 2
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 10,
+    "min_inverts": 2
+   },
+   "parent_level": 2
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 10,
+   "moves": 0,
+   "inverts": 2,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.0030180000030668452,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 2,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": null,
+   "reason": "no entry point"
+  },
+  "greedy": {
+   "iterations": 2,
+   "cost": 10,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_ports_not_adapters",
+    "rule_L1_ports_not_core"
+   ]
+  },
+  "greedy_orders": {
+   "n": 2,
+   "best": 10,
+   "best_valid": true,
+   "worst": 10,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-interacting-008-claude-clean_architecture-L3-stated-003",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "interacting",
+   "shape": "chain",
+   "params": {
+    "module": "application_service",
+    "rule": "CA-L2-1",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "presentation_api",
+    "l2_target": "infrastructure_bootstrap"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 3
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 2,
+   "inverts": 0,
+   "new_modules": [
+    "application_main"
+   ],
+   "core": [],
+   "solve_s": 0.005044999998062849,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 2,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 2,
+   "cost": 8,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_CA-L2-1_application_service",
+    "rule_L1_application_not_presentation"
+   ]
+  },
+  "greedy_orders": {
+   "n": 2,
+   "best": 5,
+   "best_valid": true,
+   "worst": 8,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-interacting-009-deepseek-clean_architecture-L3-stated-009",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "interacting",
+   "shape": "fanout",
+   "params": {
+    "shape": "fanout",
+    "source": "domain_service:RegistrationPolicyService",
+    "targets": [
+     "infrastructure_store:LoggingNotificationGateway",
+     "application_repository:UserRepository"
+    ],
+    "pairs": [
+     [
+      "domain",
+      "infrastructure"
+     ],
+     [
+      "domain",
+      "application"
+     ]
+    ],
+    "shapes": [
+     "annotation",
+     "annotation"
+    ],
+    "k": 2
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 10,
+    "min_inverts": 2
+   },
+   "parent_level": 3
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 10,
+   "moves": 0,
+   "inverts": 2,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.0026765829970827326,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 2,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 2,
+   "cost": 10,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_domain_not_application",
+    "rule_L1_domain_not_infrastructure"
+   ]
+  },
+  "greedy_orders": {
+   "n": 2,
+   "best": 10,
+   "best_valid": true,
+   "worst": 10,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-interacting-010-deepseek-clean_architecture-L3-stated-004",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "interacting",
+   "shape": "chain",
+   "params": {
+    "module": "application_service",
+    "rule": "CA-L2-1",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "presentation_api",
+    "l2_target": "infrastructure_store"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 3
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 2,
+   "inverts": 0,
+   "new_modules": [
+    "application_main"
+   ],
+   "core": [],
+   "solve_s": 0.006118958001025021,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 2,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 2,
+   "cost": 8,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_CA-L2-1_application_service",
+    "rule_L1_application_not_presentation"
+   ]
+  },
+  "greedy_orders": {
+   "n": 2,
+   "best": 5,
+   "best_valid": true,
+   "worst": 8,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-interacting-011-deepseek-hexagonal-L3-stated-005",
+  "pattern": "hexagonal",
+  "level": 3,
+  "seed": {
+   "operator": "interacting",
+   "shape": "fanout",
+   "params": {
+    "shape": "fanout",
+    "source": "ports_order:PlaceOrderCommand",
+    "targets": [
+     "adapters_store:InMemoryOrderRepository",
+     "core_order:Order"
+    ],
+    "pairs": [
+     [
+      "ports",
+      "adapters"
+     ],
+     [
+      "ports",
+      "core"
+     ]
+    ],
+    "shapes": [
+     "annotation",
+     "annotation"
+    ],
+    "k": 2
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 10,
+    "min_inverts": 2
+   },
+   "parent_level": 3
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 10,
+   "moves": 0,
+   "inverts": 2,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.0028024580096825957,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 2,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": null,
+   "reason": "no entry point"
+  },
+  "greedy": {
+   "iterations": 2,
+   "cost": 10,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_ports_not_adapters",
+    "rule_L1_ports_not_core"
+   ]
+  },
+  "greedy_orders": {
+   "n": 2,
+   "best": 10,
+   "best_valid": true,
+   "worst": 10,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-interacting-012-claude-mvc-L2-stated-004",
+  "pattern": "mvc",
+  "level": 2,
+  "seed": {
+   "operator": "interacting",
+   "shape": "chain",
+   "params": {
+    "module": "view_dashboard",
+    "rule": "MVC-L2-1",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "model_user",
+    "l2_target": "controller_auth_service"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 2
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 2,
+   "inverts": 0,
+   "new_modules": [
+    "view_main"
+   ],
+   "core": [],
+   "solve_s": 0.0021767920115962625,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 2,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_view_not_model",
+    "rule_MVC-L2-1_view_dashboard"
+   ]
+  },
+  "greedy_orders": {
+   "n": 2,
+   "best": 5,
+   "best_valid": true,
+   "worst": 8,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-interacting-013-deepseek-hexagonal-L1-stated-005",
+  "pattern": "hexagonal",
+  "level": 1,
+  "seed": {
+   "operator": "interacting",
+   "shape": "fanout",
+   "params": {
+    "shape": "fanout",
+    "source": "ports_repository:NotificationPort",
+    "targets": [
+     "adapters_api:RegistrationApiAdapter",
+     "core_entity:User"
+    ],
+    "pairs": [
+     [
+      "ports",
+      "adapters"
+     ],
+     [
+      "ports",
+      "core"
+     ]
+    ],
+    "shapes": [
+     "annotation",
+     "annotation"
+    ],
+    "k": 2
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 10,
+    "min_inverts": 2
+   },
+   "parent_level": 1
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 10,
+   "moves": 0,
+   "inverts": 2,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.0015517919964622706,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 2,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": null,
+   "reason": "no entry point"
+  },
+  "greedy": {
+   "iterations": 2,
+   "cost": 10,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_ports_not_adapters",
+    "rule_L1_ports_not_core"
+   ]
+  },
+  "greedy_orders": {
+   "n": 2,
+   "best": 10,
+   "best_valid": true,
+   "worst": 10,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-interacting-014-deepseek-clean_architecture-L2-stated-003",
+  "pattern": "clean_architecture",
+  "level": 2,
+  "seed": {
+   "operator": "interacting",
+   "shape": "chain",
+   "params": {
+    "module": "domain_entity",
+    "rule": "CA-L2-2",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "application_port",
+    "l2_target": "presentation_api"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 2
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 2,
+   "inverts": 0,
+   "new_modules": [
+    "domain_main"
+   ],
+   "core": [],
+   "solve_s": 0.006605209011468105,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 2,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 2,
+   "cost": 8,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_CA-L2-2_domain_entity",
+    "rule_L1_domain_not_application",
+    "rule_L1_domain_not_presentation"
+   ]
+  },
+  "greedy_orders": {
+   "n": 6,
+   "best": 5,
+   "best_valid": true,
+   "worst": 8,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-interacting-015-deepseek-mvc-L1-omitted-002",
+  "pattern": "mvc",
+  "level": 1,
+  "seed": {
+   "operator": "interacting",
+   "shape": "fanout",
+   "params": {
+    "shape": "fanout",
+    "source": "model_memory_repository:InMemoryLinkRepository",
+    "targets": [
+     "view_cli:CliView",
+     "controller_http:ShortLinkController"
+    ],
+    "pairs": [
+     [
+      "model",
+      "view"
+     ],
+     [
+      "model",
+      "controller"
+     ]
+    ],
+    "shapes": [
+     "annotation",
+     "annotation"
+    ],
+    "k": 2
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 10,
+    "min_inverts": 2
+   },
+   "parent_level": 1
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 10,
+   "moves": 0,
+   "inverts": 2,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.002823666000040248,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 2,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 2,
+   "cost": 10,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_model_not_controller",
+    "rule_L1_model_not_view"
+   ]
+  },
+  "greedy_orders": {
+   "n": 2,
+   "best": 10,
+   "best_valid": true,
+   "worst": 10,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-interacting-016-deepseek-clean_architecture-L2-stated-000",
+  "pattern": "clean_architecture",
+  "level": 2,
+  "seed": {
+   "operator": "interacting",
+   "shape": "chain",
+   "params": {
+    "module": "domain_entity",
+    "rule": "CA-L2-2",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "application_service",
+    "l2_target": "presentation_api"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 2
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 2,
+   "inverts": 0,
+   "new_modules": [
+    "domain_main"
+   ],
+   "core": [],
+   "solve_s": 0.0032889169960981235,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 2,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 2,
+   "cost": 9,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_CA-L2-2_domain_entity",
+    "rule_L1_domain_not_application",
+    "rule_L1_domain_not_presentation"
+   ]
+  },
+  "greedy_orders": {
+   "n": 6,
+   "best": 5,
+   "best_valid": true,
+   "worst": 9,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-interacting-017-deepseek-hexagonal-L2-stated-004",
+  "pattern": "hexagonal",
+  "level": 2,
+  "seed": {
+   "operator": "interacting",
+   "shape": "fanout",
+   "params": {
+    "shape": "fanout",
+    "source": "ports_dtos:PlaceOrderRequest",
+    "targets": [
+     "core_entity:InventoryPort",
+     "adapters_memory:InMemoryInventory"
+    ],
+    "pairs": [
+     [
+      "ports",
+      "core"
+     ],
+     [
+      "ports",
+      "adapters"
+     ]
+    ],
+    "shapes": [
+     "annotation",
+     "init"
+    ],
+    "k": 2
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 10,
+    "min_inverts": 2
+   },
+   "parent_level": 2
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 10,
+   "moves": 0,
+   "inverts": 2,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.0021444160083774477,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 2,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": null,
+   "reason": "no entry point"
+  },
+  "greedy": {
+   "iterations": 2,
+   "cost": 10,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_ports_not_adapters",
+    "rule_L1_ports_not_core"
+   ]
+  },
+  "greedy_orders": {
+   "n": 2,
+   "best": 10,
+   "best_valid": true,
+   "worst": 10,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-interacting-018-claude-mvc-L2-stated-002",
+  "pattern": "mvc",
+  "level": 2,
+  "seed": {
+   "operator": "interacting",
+   "shape": "chain",
+   "params": {
+    "module": "view_web",
+    "rule": "MVC-L2-1",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "model_service",
+    "l2_target": "controller_auth"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 2
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 2,
+   "inverts": 0,
+   "new_modules": [
+    "view_main"
+   ],
+   "core": [],
+   "solve_s": 0.001960542009328492,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 2,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": null,
+   "reason": "flaky original"
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_view_not_model",
+    "rule_MVC-L2-1_view_web"
+   ]
+  },
+  "greedy_orders": {
+   "n": 2,
+   "best": 5,
+   "best_valid": true,
+   "worst": 7,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-interacting-019-claude-hexagonal-L2-stated-003",
+  "pattern": "hexagonal",
+  "level": 2,
+  "seed": {
+   "operator": "interacting",
+   "shape": "fanout",
+   "params": {
+    "shape": "fanout",
+    "source": "ports_order:OrderServicePort",
+    "targets": [
+     "core_domain:OrderNotFoundError",
+     "adapters_repository:InMemoryOrderRepository"
+    ],
+    "pairs": [
+     [
+      "ports",
+      "core"
+     ],
+     [
+      "ports",
+      "adapters"
+     ]
+    ],
+    "shapes": [
+     "annotation",
+     "annotation"
+    ],
+    "k": 2
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 10,
+    "min_inverts": 2
+   },
+   "parent_level": 2
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 10,
+   "moves": 0,
+   "inverts": 2,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.0018134999991161749,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 2,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 2,
+   "cost": 10,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_ports_not_adapters",
+    "rule_L1_ports_not_core"
+   ]
+  },
+  "greedy_orders": {
+   "n": 2,
+   "best": 10,
+   "best_valid": true,
+   "worst": 10,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-interacting-020-deepseek-mvc-L3-stated-007",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": {
+   "operator": "interacting",
+   "shape": "chain",
+   "params": {
+    "module": "view_console",
+    "rule": "MVC-L2-1",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "model_user_repository",
+    "l2_target": "controller_session"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 3
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 2,
+   "inverts": 0,
+   "new_modules": [
+    "view_main"
+   ],
+   "core": [],
+   "solve_s": 0.004036041005747393,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 2,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_view_not_model",
+    "rule_MVC-L2-1_view_console"
+   ]
+  },
+  "greedy_orders": {
+   "n": 2,
+   "best": 5,
+   "best_valid": true,
+   "worst": 8,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-interacting-021-deepseek-clean_architecture-L1-stated-001",
+  "pattern": "clean_architecture",
+  "level": 1,
+  "seed": {
+   "operator": "interacting",
+   "shape": "fanout",
+   "params": {
+    "shape": "fanout",
+    "source": "domain_error:RegistrationError",
+    "targets": [
+     "application_port:PasswordHasher",
+     "infrastructure_store:Sha256PasswordHasher"
+    ],
+    "pairs": [
+     [
+      "domain",
+      "application"
+     ],
+     [
+      "domain",
+      "infrastructure"
+     ]
+    ],
+    "shapes": [
+     "annotation",
+     "annotation"
+    ],
+    "k": 2
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 10,
+    "min_inverts": 2
+   },
+   "parent_level": 1
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 10,
+   "moves": 0,
+   "inverts": 2,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.0018425829912303016,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 2,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 2,
+   "cost": 10,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_domain_not_application",
+    "rule_L1_domain_not_infrastructure"
+   ]
+  },
+  "greedy_orders": {
+   "n": 2,
+   "best": 10,
+   "best_valid": true,
+   "worst": 10,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-interacting-022-claude-mvc-L3-stated-001",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": {
+   "operator": "interacting",
+   "shape": "chain",
+   "params": {
+    "module": "view_dashboard",
+    "rule": "MVC-L2-1",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "model_service",
+    "l2_target": "controller_main"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 3
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 2,
+   "inverts": 0,
+   "new_modules": [
+    "view_main"
+   ],
+   "core": [],
+   "solve_s": 0.0020837089978158474,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 2,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_view_not_model",
+    "rule_MVC-L2-1_view_dashboard"
+   ]
+  },
+  "greedy_orders": {
+   "n": 2,
+   "best": 5,
+   "best_valid": true,
+   "worst": 7,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-interacting-023-deepseek-hexagonal-L1-omitted-009",
+  "pattern": "hexagonal",
+  "level": 1,
+  "seed": {
+   "operator": "interacting",
+   "shape": "fanout",
+   "params": {
+    "shape": "fanout",
+    "source": "ports_driver:PlaceOrderUseCase",
+    "targets": [
+     "adapters_inventory:InMemoryInventoryAdapter",
+     "core_order:OrderService"
+    ],
+    "pairs": [
+     [
+      "ports",
+      "adapters"
+     ],
+     [
+      "ports",
+      "core"
+     ]
+    ],
+    "shapes": [
+     "annotation",
+     "annotation"
+    ],
+    "k": 2
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 10,
+    "min_inverts": 2
+   },
+   "parent_level": 1
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 10,
+   "moves": 0,
+   "inverts": 2,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.0033299999922746792,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 2,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 2,
+   "cost": 10,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_ports_not_adapters",
+    "rule_L1_ports_not_core"
+   ]
+  },
+  "greedy_orders": {
+   "n": 2,
+   "best": 10,
+   "best_valid": true,
+   "worst": 10,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-interacting-024-deepseek-clean_architecture-L3-stated-001",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "interacting",
+   "shape": "chain",
+   "params": {
+    "module": "domain_gateway",
+    "rule": "CA-L2-2",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "application_service",
+    "l2_target": "presentation_api"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 3
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 2,
+   "inverts": 0,
+   "new_modules": [
+    "domain_main"
+   ],
+   "core": [],
+   "solve_s": 0.004244374998961575,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 2,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": null,
+   "reason": "no entry point"
+  },
+  "greedy": {
+   "iterations": 2,
+   "cost": 9,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_CA-L2-2_domain_gateway",
+    "rule_L1_domain_not_application",
+    "rule_L1_domain_not_presentation"
+   ]
+  },
+  "greedy_orders": {
+   "n": 6,
+   "best": 5,
+   "best_valid": true,
+   "worst": 9,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-interacting-025-claude-hexagonal-L3-stated-004",
+  "pattern": "hexagonal",
+  "level": 3,
+  "seed": {
+   "operator": "interacting",
+   "shape": "fanout",
+   "params": {
+    "shape": "fanout",
+    "source": "ports_use_case:PlaceOrderPort",
+    "targets": [
+     "core_service:OrderService",
+     "adapters_persistence:InMemoryOrderRepository"
+    ],
+    "pairs": [
+     [
+      "ports",
+      "core"
+     ],
+     [
+      "ports",
+      "adapters"
+     ]
+    ],
+    "shapes": [
+     "annotation",
+     "annotation"
+    ],
+    "k": 2
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 10,
+    "min_inverts": 2
+   },
+   "parent_level": 3
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 10,
+   "moves": 0,
+   "inverts": 2,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.0017098329990403727,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 2,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": null,
+   "reason": "no entry point"
+  },
+  "greedy": {
+   "iterations": 2,
+   "cost": 10,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_ports_not_adapters",
+    "rule_L1_ports_not_core"
+   ]
+  },
+  "greedy_orders": {
+   "n": 2,
+   "best": 10,
+   "best_valid": true,
+   "worst": 10,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-interacting-026-claude-clean_architecture-L3-stated-000",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "interacting",
+   "shape": "chain",
+   "params": {
+    "module": "application_service",
+    "rule": "CA-L2-1",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "presentation_api",
+    "l2_target": "infrastructure_repository"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 3
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 2,
+   "inverts": 0,
+   "new_modules": [
+    "application_main"
+   ],
+   "core": [],
+   "solve_s": 0.004341249994467944,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 2,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": null,
+   "reason": "no entry point"
+  },
+  "greedy": {
+   "iterations": 2,
+   "cost": 8,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_CA-L2-1_application_service",
+    "rule_L1_application_not_presentation"
+   ]
+  },
+  "greedy_orders": {
+   "n": 2,
+   "best": 5,
+   "best_valid": true,
+   "worst": 8,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-interacting-027-claude-hexagonal-L1-stated-003",
+  "pattern": "hexagonal",
+  "level": 1,
+  "seed": {
+   "operator": "interacting",
+   "shape": "fanout",
+   "params": {
+    "shape": "fanout",
+    "source": "ports_notifier:NotificationPort",
+    "targets": [
+     "adapters_persistence:InMemoryUserRepository",
+     "core_entities:User"
+    ],
+    "pairs": [
+     [
+      "ports",
+      "adapters"
+     ],
+     [
+      "ports",
+      "core"
+     ]
+    ],
+    "shapes": [
+     "annotation",
+     "annotation"
+    ],
+    "k": 2
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 10,
+    "min_inverts": 2
+   },
+   "parent_level": 1
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 10,
+   "moves": 0,
+   "inverts": 2,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.0024329580046469346,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 2,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 2,
+   "cost": 10,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_ports_not_adapters",
+    "rule_L1_ports_not_core"
+   ]
+  },
+  "greedy_orders": {
+   "n": 2,
+   "best": 10,
+   "best_valid": true,
+   "worst": 10,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-interacting-028-claude-mvc-L3-stated-004",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": {
+   "operator": "interacting",
+   "shape": "chain",
+   "params": {
+    "module": "view_dashboard",
+    "rule": "MVC-L2-1",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "model_user",
+    "l2_target": "controller_auth"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 3
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 2,
+   "inverts": 0,
+   "new_modules": [
+    "view_main"
+   ],
+   "core": [],
+   "solve_s": 0.0020598330011125654,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 2,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": null,
+   "reason": "no entry point"
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_view_not_model",
+    "rule_MVC-L2-1_view_dashboard"
+   ]
+  },
+  "greedy_orders": {
+   "n": 2,
+   "best": 5,
+   "best_valid": true,
+   "worst": 7,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-interacting-029-deepseek-mvc-L2-omitted-002",
+  "pattern": "mvc",
+  "level": 2,
+  "seed": {
+   "operator": "interacting",
+   "shape": "fanout",
+   "params": {
+    "shape": "fanout",
+    "source": "model_services:OrderService",
+    "targets": [
+     "controller_routes:OrderController",
+     "view_order_presenter:OrderView"
+    ],
+    "pairs": [
+     [
+      "model",
+      "controller"
+     ],
+     [
+      "model",
+      "view"
+     ]
+    ],
+    "shapes": [
+     "annotation",
+     "init"
+    ],
+    "k": 2
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 10,
+    "min_inverts": 2
+   },
+   "parent_level": 2
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 10,
+   "moves": 0,
+   "inverts": 2,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.0013685000012628734,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 2,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 2,
+   "cost": 10,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_model_not_controller",
+    "rule_L1_model_not_view"
+   ]
+  },
+  "greedy_orders": {
+   "n": 2,
+   "best": 10,
+   "best_valid": true,
+   "worst": 10,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-cbo-000-claude-mvc-L1-omitted-000",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": {
+   "operator": "cbo",
+   "shape": "cross_module",
+   "params": {
+    "class": "controller_user:UserController",
+    "cbo_before": 6,
+    "cbo_after": 10,
+    "n_forbidden_refs": 0,
+    "helpers": [
+     "controller_seedpeers.py",
+     "model_seedpeers.py",
+     "view_seedpeers.py"
+    ]
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 1
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.0021236669999780133,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 0,
+   "failed": [
+    [
+     "INVERT controller_user:UserController->model_exceptions:UserAlreadyExistsError",
+     "construction outside __init__ assignment or non-annotation use"
+    ]
+   ],
+   "fidelity": false,
+   "valid": false,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": null
+  },
+  "oracle": {
+   "same": null,
+   "reason": "not fully executed"
+  },
+  "greedy": {
+   "iterations": 0,
+   "cost": 0,
+   "new_violations": [],
+   "valid": false,
+   "stopped": "rule_L3_CBO9_UserController: execution failed (construction outside __init__ assignment or non-annotation use)",
+   "order": [
+    "rule_L3_CBO9_UserController"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 0,
+   "best_valid": false,
+   "worst": 0,
+   "worst_valid": false
+  }
+ },
+ {
+  "sample_id": "seed-cbo-001-deepseek-hexagonal-L1-stated-004",
+  "pattern": "hexagonal",
+  "level": 3,
+  "seed": {
+   "operator": "cbo",
+   "shape": "cross_module",
+   "params": {
+    "class": "adapters_store:ConsoleNotificationAdapter",
+    "cbo_before": 0,
+    "cbo_after": 10,
+    "n_forbidden_refs": 0,
+    "helpers": [
+     "adapters_seedpeers.py",
+     "core_seedpeers.py",
+     "ports_seedpeers.py"
+    ]
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 1
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.005975124993710779,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L3_CBO9_ConsoleNotificationAdapter"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-cbo-002-deepseek-hexagonal-L1-stated-005",
+  "pattern": "hexagonal",
+  "level": 3,
+  "seed": {
+   "operator": "cbo",
+   "shape": "cross_module",
+   "params": {
+    "class": "ports_repository:NotificationPort",
+    "cbo_before": 0,
+    "cbo_after": 10,
+    "n_forbidden_refs": 5,
+    "helpers": [
+     "adapters_seedpeers.py",
+     "core_seedpeers.py",
+     "ports_seedpeers.py"
+    ]
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 25,
+    "min_inverts": 5
+   },
+   "parent_level": 1
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 25,
+   "moves": 0,
+   "inverts": 5,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.003161999993608333,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 5,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": null,
+   "reason": "no entry point"
+  },
+  "greedy": {
+   "iterations": 2,
+   "cost": 25,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_ports_not_adapters",
+    "rule_L1_ports_not_core",
+    "rule_L3_CBO9_NotificationPort"
+   ]
+  },
+  "greedy_orders": {
+   "n": 6,
+   "best": 25,
+   "best_valid": true,
+   "worst": 25,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-cbo-003-claude-mvc-L2-omitted-003",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": {
+   "operator": "cbo",
+   "shape": "cross_module",
+   "params": {
+    "class": "controller_registration:RegistrationController",
+    "cbo_before": 5,
+    "cbo_after": 10,
+    "n_forbidden_refs": 0,
+    "helpers": [
+     "controller_seedpeers.py",
+     "model_seedpeers.py"
+    ]
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 2
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.003065416996832937,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L3_CBO9_RegistrationController"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-cbo-004-claude-mvc-L2-omitted-002",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": {
+   "operator": "cbo",
+   "shape": "cross_module",
+   "params": {
+    "class": "view_response:ResponseView",
+    "cbo_before": 0,
+    "cbo_after": 10,
+    "n_forbidden_refs": 5,
+    "helpers": [
+     "controller_seedpeers.py",
+     "model_seedpeers.py",
+     "view_seedpeers.py"
+    ]
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 25,
+    "min_inverts": 5
+   },
+   "parent_level": 2
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 25,
+   "moves": 0,
+   "inverts": 5,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.003297332994407043,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 5,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 25,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_ResponseView"
+   ]
+  },
+  "greedy_orders": {
+   "n": 2,
+   "best": 25,
+   "best_valid": true,
+   "worst": 30,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-cbo-005-claude-mvc-L3-stated-004",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": {
+   "operator": "cbo",
+   "shape": "cross_module",
+   "params": {
+    "class": "view_dashboard:DashboardView",
+    "cbo_before": 0,
+    "cbo_after": 10,
+    "n_forbidden_refs": 5,
+    "helpers": [
+     "controller_seedpeers.py",
+     "model_seedpeers.py",
+     "view_seedpeers.py"
+    ]
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 25,
+    "min_inverts": 5
+   },
+   "parent_level": 3
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 25,
+   "moves": 0,
+   "inverts": 5,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.004511457998887636,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 5,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": null,
+   "reason": "no entry point"
+  },
+  "greedy": {
+   "iterations": 2,
+   "cost": 25,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_view_not_model",
+    "rule_L3_CBO9_DashboardView",
+    "rule_MVC-L2-1_view_dashboard"
+   ]
+  },
+  "greedy_orders": {
+   "n": 6,
+   "best": 25,
+   "best_valid": true,
+   "worst": 25,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-cbo-006-deepseek-clean_architecture-L3-omitted-004",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "cbo",
+   "shape": "cross_module",
+   "params": {
+    "class": "domain_entity:User",
+    "cbo_before": 0,
+    "cbo_after": 10,
+    "n_forbidden_refs": 5,
+    "helpers": [
+     "application_seedpeers.py",
+     "domain_seedpeers.py",
+     "infrastructure_seedpeers.py"
+    ]
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 25,
+    "min_inverts": 5
+   },
+   "parent_level": 3
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 25,
+   "moves": 0,
+   "inverts": 5,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.004131291003432125,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 5,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 2,
+   "cost": 25,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_domain_not_application",
+    "rule_L1_domain_not_infrastructure",
+    "rule_L3_CBO9_User"
+   ]
+  },
+  "greedy_orders": {
+   "n": 6,
+   "best": 25,
+   "best_valid": true,
+   "worst": 30,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-cbo-007-claude-clean_architecture-L2-stated-002",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "cbo",
+   "shape": "cross_module",
+   "params": {
+    "class": "presentation_api:RegistrationController",
+    "cbo_before": 2,
+    "cbo_after": 10,
+    "n_forbidden_refs": 4,
+    "helpers": [
+     "application_seedpeers.py",
+     "domain_seedpeers.py",
+     "infrastructure_seedpeers.py",
+     "presentation_seedpeers.py"
+    ]
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 20,
+    "min_inverts": 4
+   },
+   "parent_level": 2
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 20,
+   "moves": 0,
+   "inverts": 4,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.003747582988580689,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 4,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 20,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_presentation_not_infrastructure",
+    "rule_L3_CBO9_RegistrationController"
+   ]
+  },
+  "greedy_orders": {
+   "n": 2,
+   "best": 20,
+   "best_valid": true,
+   "worst": 25,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-cbo-008-deepseek-clean_architecture-L3-omitted-000",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "cbo",
+   "shape": "cross_module",
+   "params": {
+    "class": "infrastructure_store:FakePaymentGateway",
+    "cbo_before": 0,
+    "cbo_after": 10,
+    "n_forbidden_refs": 0,
+    "helpers": [
+     "application_seedpeers.py",
+     "domain_seedpeers.py",
+     "infrastructure_seedpeers.py",
+     "presentation_seedpeers.py"
+    ]
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 1
+   },
+   "parent_level": 3
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 5,
+   "moves": 0,
+   "inverts": 1,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.003997291001724079,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 1,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": null,
+   "reason": "flaky original"
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 5,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L3_CBO9_FakePaymentGateway"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 5,
+   "best_valid": true,
+   "worst": 5,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-cbo-009-claude-mvc-L1-omitted-004",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": {
+   "operator": "cbo",
+   "shape": "cross_module",
+   "params": {
+    "class": "model_user:UserValidationError",
+    "cbo_before": 0,
+    "cbo_after": 10,
+    "n_forbidden_refs": 5,
+    "helpers": [
+     "controller_seedpeers.py",
+     "model_seedpeers.py",
+     "view_seedpeers.py"
+    ]
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 25,
+    "min_inverts": 5
+   },
+   "parent_level": 1
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 25,
+   "moves": 0,
+   "inverts": 5,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.003332291991682723,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 5,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 2,
+   "cost": 25,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_model_not_controller",
+    "rule_L1_model_not_view",
+    "rule_L3_CBO9_UserValidationError"
+   ]
+  },
+  "greedy_orders": {
+   "n": 6,
+   "best": 25,
+   "best_valid": true,
+   "worst": 30,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-cbo-010-deepseek-hexagonal-L2-stated-000",
+  "pattern": "hexagonal",
+  "level": 3,
+  "seed": {
+   "operator": "cbo",
+   "shape": "cross_module",
+   "params": {
+    "class": "ports_interfaces:StockReserver",
+    "cbo_before": 0,
+    "cbo_after": 10,
+    "n_forbidden_refs": 5,
+    "helpers": [
+     "adapters_seedpeers.py",
+     "core_seedpeers.py",
+     "ports_seedpeers.py"
+    ]
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 25,
+    "min_inverts": 5
+   },
+   "parent_level": 2
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 25,
+   "moves": 0,
+   "inverts": 5,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.007149458993808366,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 5,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": null,
+   "reason": "no entry point"
+  },
+  "greedy": {
+   "iterations": 2,
+   "cost": 25,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_ports_not_adapters",
+    "rule_L1_ports_not_core",
+    "rule_L3_CBO9_StockReserver"
+   ]
+  },
+  "greedy_orders": {
+   "n": 6,
+   "best": 25,
+   "best_valid": true,
+   "worst": 25,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-cbo-011-deepseek-hexagonal-L2-stated-004",
+  "pattern": "hexagonal",
+  "level": 3,
+  "seed": {
+   "operator": "cbo",
+   "shape": "cross_module",
+   "params": {
+    "class": "ports_dtos:PlaceOrderResponse",
+    "cbo_before": 0,
+    "cbo_after": 10,
+    "n_forbidden_refs": 5,
+    "helpers": [
+     "adapters_seedpeers.py",
+     "core_seedpeers.py",
+     "ports_seedpeers.py"
+    ]
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 25,
+    "min_inverts": 5
+   },
+   "parent_level": 2
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 25,
+   "moves": 0,
+   "inverts": 5,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.004244917014148086,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 5,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": null,
+   "reason": "no entry point"
+  },
+  "greedy": {
+   "iterations": 2,
+   "cost": 25,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_ports_not_adapters",
+    "rule_L1_ports_not_core",
+    "rule_L3_CBO9_PlaceOrderResponse"
+   ]
+  },
+  "greedy_orders": {
+   "n": 6,
+   "best": 25,
+   "best_valid": true,
+   "worst": 25,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-cbo-012-deepseek-hexagonal-L2-stated-001",
+  "pattern": "hexagonal",
+  "level": 3,
+  "seed": {
+   "operator": "cbo",
+   "shape": "cross_module",
+   "params": {
+    "class": "ports_input:PlaceOrderUseCasePort",
+    "cbo_before": 0,
+    "cbo_after": 10,
+    "n_forbidden_refs": 5,
+    "helpers": [
+     "adapters_seedpeers.py",
+     "core_seedpeers.py",
+     "ports_seedpeers.py"
+    ]
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 25,
+    "min_inverts": 5
+   },
+   "parent_level": 2
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 25,
+   "moves": 0,
+   "inverts": 5,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.008585625007981434,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 5,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 2,
+   "cost": 25,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_ports_not_adapters",
+    "rule_L1_ports_not_core",
+    "rule_L3_CBO9_PlaceOrderUseCasePort"
+   ]
+  },
+  "greedy_orders": {
+   "n": 6,
+   "best": 25,
+   "best_valid": true,
+   "worst": 25,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-cbo-013-claude-clean_architecture-L2-stated-001",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "cbo",
+   "shape": "cross_module",
+   "params": {
+    "class": "domain_entity:User",
+    "cbo_before": 1,
+    "cbo_after": 10,
+    "n_forbidden_refs": 4,
+    "helpers": [
+     "application_seedpeers.py",
+     "domain_seedpeers.py",
+     "presentation_seedpeers.py"
+    ]
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 20,
+    "min_inverts": 4
+   },
+   "parent_level": 2
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 20,
+   "moves": 0,
+   "inverts": 4,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.006481832999270409,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 4,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 2,
+   "cost": 20,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_L1_domain_not_application",
+    "rule_L1_domain_not_presentation",
+    "rule_L3_CBO9_User"
+   ]
+  },
+  "greedy_orders": {
+   "n": 6,
+   "best": 20,
+   "best_valid": true,
+   "worst": 25,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-cbo-014-claude-hexagonal-L2-stated-002",
+  "pattern": "hexagonal",
+  "level": 3,
+  "seed": {
+   "operator": "cbo",
+   "shape": "cross_module",
+   "params": {
+    "class": "adapters_repository:InMemoryOrderRepository",
+    "cbo_before": 1,
+    "cbo_after": 10,
+    "n_forbidden_refs": 4,
+    "helpers": [
+     "adapters_seedpeers.py",
+     "core_seedpeers.py",
+     "ports_seedpeers.py"
+    ]
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 20,
+    "min_inverts": 4
+   },
+   "parent_level": 2
+  },
+  "plan": {
+   "status": "sat",
+   "cost": 20,
+   "moves": 0,
+   "inverts": 4,
+   "new_modules": [],
+   "core": [],
+   "solve_s": 0.0035185839951736853,
+   "verify": [
+    true,
+    true
+   ]
+  },
+  "exec": {
+   "applied": 4,
+   "failed": [],
+   "fidelity": true,
+   "valid": true,
+   "preservation": {
+    "classes_kept": true,
+    "methods_kept": true,
+    "properties_kept": true,
+    "no_new_stubs": true,
+    "no_root_laundering": true,
+    "roles_kept": true,
+    "imports_ok": true
+   },
+   "imports": true
+  },
+  "oracle": {
+   "same": true
+  },
+  "greedy": {
+   "iterations": 1,
+   "cost": 20,
+   "new_violations": [],
+   "valid": true,
+   "stopped": null,
+   "order": [
+    "rule_HX-L2-1_adapters_repository",
+    "rule_L3_CBO9_InMemoryOrderRepository"
+   ]
+  },
+  "greedy_orders": {
+   "n": 2,
+   "best": 20,
+   "best_valid": true,
+   "worst": 25,
+   "worst_valid": true
+  }
+ },
+ {
+  "sample_id": "seed-infeasible-000-claude-hexagonal-L1-stated-001",
+  "pattern": "hexagonal",
+  "level": 1,
+  "seed": {
+   "operator": "infeasible",
+   "shape": "module_scope",
+   "params": {
+    "form": "module_scope",
+    "ref": "ports_repository:<module> -> core_domain:User",
+    "pair": [
+     "ports",
+     "core"
+    ]
+   },
+   "expected": {
+    "feasible": false,
+    "cost_upper_bound": null,
+    "min_inverts": null
+   },
+   "parent_level": 1
+  },
+  "plan": {
+   "status": "unsat",
+   "cost": null,
+   "moves": 0,
+   "inverts": 0,
+   "new_modules": [],
+   "core": [
+    "legality",
+    "rule_L1_ports_not_core"
+   ],
+   "solve_s": 0.0006371250055963174,
+   "verify": [
+    false,
+    false
+   ]
+  },
+  "greedy": {
+   "iterations": 0,
+   "cost": 0,
+   "new_violations": [],
+   "valid": false,
+   "stopped": "rule_L1_ports_not_core: unsat",
+   "order": [
+    "rule_L1_ports_not_core"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 0,
+   "best_valid": false,
+   "worst": 0,
+   "worst_valid": false
+  }
+ },
+ {
+  "sample_id": "seed-infeasible-001-claude-hexagonal-L3-stated-004",
+  "pattern": "hexagonal",
+  "level": 3,
+  "seed": {
+   "operator": "infeasible",
+   "shape": "cbo_local",
+   "params": {
+    "form": "cbo_local",
+    "class": "core_service:OrderService",
+    "cbo_before": 3,
+    "n_local": 11,
+    "invertible": 4
+   },
+   "expected": {
+    "feasible": false,
+    "cost_upper_bound": null,
+    "min_inverts": null
+   },
+   "parent_level": 3
+  },
+  "plan": {
+   "status": "unsat",
+   "cost": null,
+   "moves": 0,
+   "inverts": 0,
+   "new_modules": [],
+   "core": [
+    "rule_L3_CBO9_OrderService"
+   ],
+   "solve_s": 0.0005985830066492781,
+   "verify": [
+    false,
+    false
+   ]
+  },
+  "greedy": {
+   "iterations": 0,
+   "cost": 0,
+   "new_violations": [],
+   "valid": false,
+   "stopped": "rule_L3_CBO9_OrderService: unsat",
+   "order": [
+    "rule_L3_CBO9_OrderService"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 0,
+   "best_valid": false,
+   "worst": 0,
+   "worst_valid": false
+  }
+ },
+ {
+  "sample_id": "seed-infeasible-002-claude-mvc-L1-omitted-004",
+  "pattern": "mvc",
+  "level": 1,
+  "seed": {
+   "operator": "infeasible",
+   "shape": "module_scope",
+   "params": {
+    "form": "module_scope",
+    "ref": "model_repository:<module> -> view_user:UserView",
+    "pair": [
+     "model",
+     "view"
+    ]
+   },
+   "expected": {
+    "feasible": false,
+    "cost_upper_bound": null,
+    "min_inverts": null
+   },
+   "parent_level": 1
+  },
+  "plan": {
+   "status": "unsat",
+   "cost": null,
+   "moves": 0,
+   "inverts": 0,
+   "new_modules": [],
+   "core": [
+    "legality",
+    "rule_L1_model_not_view"
+   ],
+   "solve_s": 0.0005930000043008476,
+   "verify": [
+    false,
+    false
+   ]
+  },
+  "greedy": {
+   "iterations": 0,
+   "cost": 0,
+   "new_violations": [],
+   "valid": false,
+   "stopped": "rule_L1_model_not_view: unsat",
+   "order": [
+    "rule_L1_model_not_view"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 0,
+   "best_valid": false,
+   "worst": 0,
+   "worst_valid": false
+  }
+ },
+ {
+  "sample_id": "seed-infeasible-003-deepseek-mvc-L3-omitted-004",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": {
+   "operator": "infeasible",
+   "shape": "cbo_local",
+   "params": {
+    "form": "cbo_local",
+    "class": "model_repository:UserRepository",
+    "cbo_before": 0,
+    "n_local": 10,
+    "invertible": 0
+   },
+   "expected": {
+    "feasible": false,
+    "cost_upper_bound": null,
+    "min_inverts": null
+   },
+   "parent_level": 3
+  },
+  "plan": {
+   "status": "unsat",
+   "cost": null,
+   "moves": 0,
+   "inverts": 0,
+   "new_modules": [],
+   "core": [
+    "rule_L3_CBO9_UserRepository"
+   ],
+   "solve_s": 0.00024245800159405917,
+   "verify": [
+    false,
+    false
+   ]
+  },
+  "greedy": {
+   "iterations": 0,
+   "cost": 0,
+   "new_violations": [],
+   "valid": false,
+   "stopped": "rule_L3_CBO9_UserRepository: unsat",
+   "order": [
+    "rule_L3_CBO9_UserRepository"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 0,
+   "best_valid": false,
+   "worst": 0,
+   "worst_valid": false
+  }
+ },
+ {
+  "sample_id": "seed-infeasible-004-claude-mvc-L1-stated-003",
+  "pattern": "mvc",
+  "level": 1,
+  "seed": {
+   "operator": "infeasible",
+   "shape": "module_scope",
+   "params": {
+    "form": "module_scope",
+    "ref": "view_console:<module> -> model_validation:UserValidator",
+    "pair": [
+     "view",
+     "model"
+    ]
+   },
+   "expected": {
+    "feasible": false,
+    "cost_upper_bound": null,
+    "min_inverts": null
+   },
+   "parent_level": 1
+  },
+  "plan": {
+   "status": "unsat",
+   "cost": null,
+   "moves": 0,
+   "inverts": 0,
+   "new_modules": [],
+   "core": [
+    "legality",
+    "rule_L1_view_not_model"
+   ],
+   "solve_s": 0.0005737500032410026,
+   "verify": [
+    false,
+    false
+   ]
+  },
+  "greedy": {
+   "iterations": 0,
+   "cost": 0,
+   "new_violations": [],
+   "valid": false,
+   "stopped": "rule_L1_view_not_model: unsat",
+   "order": [
+    "rule_L1_view_not_model"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 0,
+   "best_valid": false,
+   "worst": 0,
+   "worst_valid": false
+  }
+ },
+ {
+  "sample_id": "seed-infeasible-005-deepseek-clean_architecture-L3-stated-008",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "seed": {
+   "operator": "infeasible",
+   "shape": "cbo_local",
+   "params": {
+    "form": "cbo_local",
+    "class": "presentation_api:RegistrationController",
+    "cbo_before": 2,
+    "n_local": 10,
+    "invertible": 2
+   },
+   "expected": {
+    "feasible": false,
+    "cost_upper_bound": null,
+    "min_inverts": null
+   },
+   "parent_level": 3
+  },
+  "plan": {
+   "status": "unsat",
+   "cost": null,
+   "moves": 0,
+   "inverts": 0,
+   "new_modules": [],
+   "core": [
+    "rule_L3_CBO9_RegistrationController"
+   ],
+   "solve_s": 0.0010355830017942935,
+   "verify": [
+    false,
+    false
+   ]
+  },
+  "greedy": {
+   "iterations": 0,
+   "cost": 0,
+   "new_violations": [],
+   "valid": false,
+   "stopped": "rule_L3_CBO9_RegistrationController: unsat",
+   "order": [
+    "rule_L3_CBO9_RegistrationController"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 0,
+   "best_valid": false,
+   "worst": 0,
+   "worst_valid": false
+  }
+ },
+ {
+  "sample_id": "seed-infeasible-006-deepseek-mvc-L3-stated-001",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": {
+   "operator": "infeasible",
+   "shape": "module_scope",
+   "params": {
+    "form": "module_scope",
+    "ref": "model_session:<module> -> view_console:ConsoleView",
+    "pair": [
+     "model",
+     "view"
+    ]
+   },
+   "expected": {
+    "feasible": false,
+    "cost_upper_bound": null,
+    "min_inverts": null
+   },
+   "parent_level": 3
+  },
+  "plan": {
+   "status": "unsat",
+   "cost": null,
+   "moves": 0,
+   "inverts": 0,
+   "new_modules": [],
+   "core": [
+    "legality",
+    "rule_L1_model_not_view"
+   ],
+   "solve_s": 0.0009085829951800406,
+   "verify": [
+    false,
+    false
+   ]
+  },
+  "greedy": {
+   "iterations": 0,
+   "cost": 0,
+   "new_violations": [],
+   "valid": false,
+   "stopped": "rule_L1_model_not_view: unsat",
+   "order": [
+    "rule_L1_model_not_view"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 0,
+   "best_valid": false,
+   "worst": 0,
+   "worst_valid": false
+  }
+ },
+ {
+  "sample_id": "seed-infeasible-007-claude-mvc-L3-stated-001",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": {
+   "operator": "infeasible",
+   "shape": "cbo_local",
+   "params": {
+    "form": "cbo_local",
+    "class": "view_dashboard:DashboardView",
+    "cbo_before": 1,
+    "n_local": 9,
+    "invertible": 0
+   },
+   "expected": {
+    "feasible": false,
+    "cost_upper_bound": null,
+    "min_inverts": null
+   },
+   "parent_level": 3
+  },
+  "plan": {
+   "status": "unsat",
+   "cost": null,
+   "moves": 0,
+   "inverts": 0,
+   "new_modules": [],
+   "core": [
+    "rule_L3_CBO9_DashboardView"
+   ],
+   "solve_s": 0.0004802089970326051,
+   "verify": [
+    false,
+    false
+   ]
+  },
+  "greedy": {
+   "iterations": 0,
+   "cost": 0,
+   "new_violations": [],
+   "valid": false,
+   "stopped": "rule_L3_CBO9_DashboardView: unsat",
+   "order": [
+    "rule_L3_CBO9_DashboardView"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 0,
+   "best_valid": false,
+   "worst": 0,
+   "worst_valid": false
+  }
+ },
+ {
+  "sample_id": "seed-infeasible-008-claude-mvc-L1-stated-002",
+  "pattern": "mvc",
+  "level": 1,
+  "seed": {
+   "operator": "infeasible",
+   "shape": "module_scope",
+   "params": {
+    "form": "module_scope",
+    "ref": "model_entities:<module> -> view_response:RegistrationView",
+    "pair": [
+     "model",
+     "view"
+    ]
+   },
+   "expected": {
+    "feasible": false,
+    "cost_upper_bound": null,
+    "min_inverts": null
+   },
+   "parent_level": 1
+  },
+  "plan": {
+   "status": "unsat",
+   "cost": null,
+   "moves": 0,
+   "inverts": 0,
+   "new_modules": [],
+   "core": [
+    "legality",
+    "rule_L1_model_not_view"
+   ],
+   "solve_s": 0.0007990420126589015,
+   "verify": [
+    false,
+    false
+   ]
+  },
+  "greedy": {
+   "iterations": 0,
+   "cost": 0,
+   "new_violations": [],
+   "valid": false,
+   "stopped": "rule_L1_model_not_view: unsat",
+   "order": [
+    "rule_L1_model_not_view"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 0,
+   "best_valid": false,
+   "worst": 0,
+   "worst_valid": false
+  }
+ },
+ {
+  "sample_id": "seed-infeasible-009-deepseek-mvc-L1-omitted-002",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": {
+   "operator": "infeasible",
+   "shape": "cbo_local",
+   "params": {
+    "form": "cbo_local",
+    "class": "model_memory_repository:InMemoryLinkRepository",
+    "cbo_before": 2,
+    "n_local": 11,
+    "invertible": 3
+   },
+   "expected": {
+    "feasible": false,
+    "cost_upper_bound": null,
+    "min_inverts": null
+   },
+   "parent_level": 1
+  },
+  "plan": {
+   "status": "unsat",
+   "cost": null,
+   "moves": 0,
+   "inverts": 0,
+   "new_modules": [],
+   "core": [
+    "rule_L3_CBO9_InMemoryLinkRepository"
+   ],
+   "solve_s": 0.0004992920003132895,
+   "verify": [
+    false,
+    false
+   ]
+  },
+  "greedy": {
+   "iterations": 0,
+   "cost": 0,
+   "new_violations": [],
+   "valid": false,
+   "stopped": "rule_L3_CBO9_InMemoryLinkRepository: unsat",
+   "order": [
+    "rule_L3_CBO9_InMemoryLinkRepository"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 0,
+   "best_valid": false,
+   "worst": 0,
+   "worst_valid": false
+  }
+ },
+ {
+  "sample_id": "seed-infeasible-010-claude-hexagonal-L1-stated-004",
+  "pattern": "hexagonal",
+  "level": 1,
+  "seed": {
+   "operator": "infeasible",
+   "shape": "module_scope",
+   "params": {
+    "form": "module_scope",
+    "ref": "ports_notification:<module> -> core_domain:InvalidEmailError",
+    "pair": [
+     "ports",
+     "core"
+    ]
+   },
+   "expected": {
+    "feasible": false,
+    "cost_upper_bound": null,
+    "min_inverts": null
+   },
+   "parent_level": 1
+  },
+  "plan": {
+   "status": "unsat",
+   "cost": null,
+   "moves": 0,
+   "inverts": 0,
+   "new_modules": [],
+   "core": [
+    "legality",
+    "rule_L1_ports_not_core"
+   ],
+   "solve_s": 0.0009270830050809309,
+   "verify": [
+    false,
+    false
+   ]
+  },
+  "greedy": {
+   "iterations": 0,
+   "cost": 0,
+   "new_violations": [],
+   "valid": false,
+   "stopped": "rule_L1_ports_not_core: unsat",
+   "order": [
+    "rule_L1_ports_not_core"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 0,
+   "best_valid": false,
+   "worst": 0,
+   "worst_valid": false
+  }
+ },
+ {
+  "sample_id": "seed-infeasible-011-deepseek-mvc-L1-stated-008",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": {
+   "operator": "infeasible",
+   "shape": "cbo_local",
+   "params": {
+    "form": "cbo_local",
+    "class": "view_http:OrderView",
+    "cbo_before": 0,
+    "n_local": 10,
+    "invertible": 0
+   },
+   "expected": {
+    "feasible": false,
+    "cost_upper_bound": null,
+    "min_inverts": null
+   },
+   "parent_level": 1
+  },
+  "plan": {
+   "status": "unsat",
+   "cost": null,
+   "moves": 0,
+   "inverts": 0,
+   "new_modules": [],
+   "core": [
+    "rule_L3_CBO9_OrderView"
+   ],
+   "solve_s": 0.00019624999549705535,
+   "verify": [
+    false,
+    false
+   ]
+  },
+  "greedy": {
+   "iterations": 0,
+   "cost": 0,
+   "new_violations": [],
+   "valid": false,
+   "stopped": "rule_L3_CBO9_OrderView: unsat",
+   "order": [
+    "rule_L3_CBO9_OrderView"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 0,
+   "best_valid": false,
+   "worst": 0,
+   "worst_valid": false
+  }
+ },
+ {
+  "sample_id": "seed-infeasible-012-claude-mvc-L1-omitted-003",
+  "pattern": "mvc",
+  "level": 1,
+  "seed": {
+   "operator": "infeasible",
+   "shape": "module_scope",
+   "params": {
+    "form": "module_scope",
+    "ref": "model_user:<module> -> view_user:UserView",
+    "pair": [
+     "model",
+     "view"
+    ]
+   },
+   "expected": {
+    "feasible": false,
+    "cost_upper_bound": null,
+    "min_inverts": null
+   },
+   "parent_level": 1
+  },
+  "plan": {
+   "status": "unsat",
+   "cost": null,
+   "moves": 0,
+   "inverts": 0,
+   "new_modules": [],
+   "core": [
+    "legality",
+    "rule_L1_model_not_view"
+   ],
+   "solve_s": 0.00061404200096149,
+   "verify": [
+    false,
+    false
+   ]
+  },
+  "greedy": {
+   "iterations": 0,
+   "cost": 0,
+   "new_violations": [],
+   "valid": false,
+   "stopped": "rule_L1_model_not_view: unsat",
+   "order": [
+    "rule_L1_model_not_view"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 0,
+   "best_valid": false,
+   "worst": 0,
+   "worst_valid": false
+  }
+ },
+ {
+  "sample_id": "seed-infeasible-013-claude-hexagonal-L3-stated-002",
+  "pattern": "hexagonal",
+  "level": 3,
+  "seed": {
+   "operator": "infeasible",
+   "shape": "cbo_local",
+   "params": {
+    "form": "cbo_local",
+    "class": "adapters_memory_repository:InMemoryOrderRepository",
+    "cbo_before": 0,
+    "n_local": 11,
+    "invertible": 1
+   },
+   "expected": {
+    "feasible": false,
+    "cost_upper_bound": null,
+    "min_inverts": null
+   },
+   "parent_level": 3
+  },
+  "plan": {
+   "status": "unsat",
+   "cost": null,
+   "moves": 0,
+   "inverts": 0,
+   "new_modules": [],
+   "core": [
+    "rule_L3_CBO9_InMemoryOrderRepository"
+   ],
+   "solve_s": 0.0005770839925389737,
+   "verify": [
+    false,
+    false
+   ]
+  },
+  "greedy": {
+   "iterations": 0,
+   "cost": 0,
+   "new_violations": [],
+   "valid": false,
+   "stopped": "rule_L3_CBO9_InMemoryOrderRepository: unsat",
+   "order": [
+    "rule_L3_CBO9_InMemoryOrderRepository"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 0,
+   "best_valid": false,
+   "worst": 0,
+   "worst_valid": false
+  }
+ },
+ {
+  "sample_id": "seed-infeasible-014-deepseek-mvc-L3-stated-004",
+  "pattern": "mvc",
+  "level": 3,
+  "seed": {
+   "operator": "infeasible",
+   "shape": "module_scope",
+   "params": {
+    "form": "module_scope",
+    "ref": "view_auth:<module> -> model_user:User",
+    "pair": [
+     "view",
+     "model"
+    ]
+   },
+   "expected": {
+    "feasible": false,
+    "cost_upper_bound": null,
+    "min_inverts": null
+   },
+   "parent_level": 3
+  },
+  "plan": {
+   "status": "unsat",
+   "cost": null,
+   "moves": 0,
+   "inverts": 0,
+   "new_modules": [],
+   "core": [
+    "legality",
+    "rule_L1_view_not_model"
+   ],
+   "solve_s": 0.0016038750036386773,
+   "verify": [
+    false,
+    false
+   ]
+  },
+  "greedy": {
+   "iterations": 0,
+   "cost": 0,
+   "new_violations": [],
+   "valid": false,
+   "stopped": "rule_L1_view_not_model: unsat",
+   "order": [
+    "rule_L1_view_not_model"
+   ]
+  },
+  "greedy_orders": {
+   "n": 1,
+   "best": 0,
+   "best_valid": false,
+   "worst": 0,
+   "worst_valid": false
+  }
+ }
+]

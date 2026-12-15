@@ -1,0 +1,38 @@
+# secrets and local env
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+snapshots/
+
+# not for the public repo: thesis drafts, reading material, presentation,
+# supervisor notes, private research notes, large raw logs
+docs/
+reports/
+research_notes/
+archive/
+results/raw/
+results/superseded/
+results/*.log
+
+# thesis-document tooling (chapter editing, audits, similarity checks)
+scripts/apply_*.py
+scripts/audit_*.py
+scripts/merge_chapter3*.py
+scripts/assemble_thesis.py
+scripts/extract_assembled_chapters.py
+scripts/md_to_docx.py
+scripts/build_appendices.py
+scripts/remove_appendix_tables_*.py
+scripts/flow_transitions*.py
+scripts/measure_voice.py
+scripts/voice_consistency.py
+scripts/similarity_whole_document.py
+scripts/reconcile_intake_figures.py
+*.egg-info/
+artifacts/run-20260913-013916/
+results/demo/
+scripts/make_figure_3_1.py
+scripts/make_figure_4_1.py

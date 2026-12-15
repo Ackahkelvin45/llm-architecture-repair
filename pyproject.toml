@@ -1,0 +1,26 @@
+[project]
+name = "thesis-repair"
+version = "0.1.0"
+description = "Verifier-guided repair of architectural-constraint violations in LLM-generated code (MPhil RQ4)"
+requires-python = ">=3.11"
+dependencies = [
+    "z3-solver==5.3.2.0",  # pinned 2026-10-29: plans must reproduce; 5.3.3.0 (released that day) carries a PyPI provenance flag
+    "rope==1.15.0",
+    "numpy>=1.26",
+    "scipy>=1.11",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+thesis = [
+    "python-docx==1.2.0",  # chapter scripts and scripts/assemble_thesis.py
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,22 @@
+[
+ {
+  "operator": "forbidden_ref",
+  "reason": "no (source class, target class) pair without a back-import",
+  "count": 3
+ },
+ {
+  "operator": "interacting",
+  "reason": "level 1 program: no conditional rule to interact with",
+  "count": 44
+ },
+ {
+  "operator": "interacting",
+  "reason": "no property-carrying module with both an L1 and an L2 target available",
+  "count": 39
+ },
+ {
+  "operator": "infeasible",
+  "reason": "no forbidden pair with a target module",
+  "count": 1
+ }
+]

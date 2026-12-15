@@ -1,0 +1,557 @@
+[
+ {
+  "sample_id": "live-chain-000-deepseek-clean_architecture-L2-stated-001",
+  "pattern": "clean_architecture",
+  "level": 2,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "application_port.py",
+   "application_service.py",
+   "domain_entity.py",
+   "infrastructure_main.py",
+   "infrastructure_store.py",
+   "presentation_api.py"
+  ],
+  "parent_id": "deepseek-clean_architecture-L2-stated-001",
+  "seed": {
+   "operator": "interacting",
+   "shape": "chain-live",
+   "params": {
+    "module": "domain_entity",
+    "rule": "CA-L2-2",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "infrastructure_store",
+    "l2_target": "presentation_api"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 2
+  }
+ },
+ {
+  "sample_id": "live-chain-002-deepseek-mvc-L3-stated-001",
+  "pattern": "mvc",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "controller_app.py",
+   "controller_auth.py",
+   "model_session.py",
+   "model_user.py",
+   "view_console.py"
+  ],
+  "parent_id": "deepseek-mvc-L3-stated-001",
+  "seed": {
+   "operator": "interacting",
+   "shape": "chain-live",
+   "params": {
+    "module": "view_console",
+    "rule": "MVC-L2-1",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "model_user",
+    "l2_target": "controller_auth"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 3
+  }
+ },
+ {
+  "sample_id": "live-chain-004-deepseek-mvc-L2-stated-009",
+  "pattern": "mvc",
+  "level": 2,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "controller_auth.py",
+   "controller_composition_root.py",
+   "model_registration.py",
+   "model_user.py",
+   "view_auth.py"
+  ],
+  "parent_id": "deepseek-mvc-L2-stated-009",
+  "seed": {
+   "operator": "interacting",
+   "shape": "chain-live",
+   "params": {
+    "module": "view_auth",
+    "rule": "MVC-L2-1",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "model_registration",
+    "l2_target": "controller_auth"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 2
+  }
+ },
+ {
+  "sample_id": "live-chain-006-claude-clean_architecture-L2-stated-001",
+  "pattern": "clean_architecture",
+  "level": 2,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "application_service.py",
+   "domain_entity.py",
+   "domain_repository.py",
+   "infrastructure_bootstrap.py",
+   "infrastructure_persistence.py",
+   "presentation_api.py"
+  ],
+  "parent_id": "claude-clean_architecture-L2-stated-001",
+  "seed": {
+   "operator": "interacting",
+   "shape": "chain-live",
+   "params": {
+    "module": "application_service",
+    "rule": "CA-L2-1",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "presentation_api",
+    "l2_target": "infrastructure_persistence"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 2
+  }
+ },
+ {
+  "sample_id": "live-chain-008-claude-clean_architecture-L3-stated-003",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "application_service.py",
+   "domain_entity.py",
+   "domain_repository.py",
+   "infrastructure_adapters.py",
+   "infrastructure_bootstrap.py",
+   "presentation_api.py"
+  ],
+  "parent_id": "claude-clean_architecture-L3-stated-003",
+  "seed": {
+   "operator": "interacting",
+   "shape": "chain-live",
+   "params": {
+    "module": "application_service",
+    "rule": "CA-L2-1",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "presentation_api",
+    "l2_target": "infrastructure_bootstrap"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 3
+  }
+ },
+ {
+  "sample_id": "live-chain-010-deepseek-clean_architecture-L3-stated-004",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "application_service.py",
+   "domain_entity.py",
+   "domain_ports.py",
+   "infrastructure_store.py",
+   "presentation_api.py",
+   "presentation_wiring.py"
+  ],
+  "parent_id": "deepseek-clean_architecture-L3-stated-004",
+  "seed": {
+   "operator": "interacting",
+   "shape": "chain-live",
+   "params": {
+    "module": "application_service",
+    "rule": "CA-L2-1",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "presentation_api",
+    "l2_target": "infrastructure_store"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 3
+  }
+ },
+ {
+  "sample_id": "live-chain-012-claude-mvc-L2-stated-004",
+  "pattern": "mvc",
+  "level": 2,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "controller_auth.py",
+   "controller_auth_service.py",
+   "controller_main.py",
+   "model_session.py",
+   "model_user.py",
+   "view_dashboard.py",
+   "view_registration.py"
+  ],
+  "parent_id": "claude-mvc-L2-stated-004",
+  "seed": {
+   "operator": "interacting",
+   "shape": "chain-live",
+   "params": {
+    "module": "view_dashboard",
+    "rule": "MVC-L2-1",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "model_user",
+    "l2_target": "controller_auth_service"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 2
+  }
+ },
+ {
+  "sample_id": "live-chain-014-deepseek-clean_architecture-L2-stated-003",
+  "pattern": "clean_architecture",
+  "level": 2,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "application_port.py",
+   "application_service.py",
+   "domain_entity.py",
+   "infrastructure_gateway.py",
+   "infrastructure_store.py",
+   "infrastructure_wiring.py",
+   "presentation_api.py"
+  ],
+  "parent_id": "deepseek-clean_architecture-L2-stated-003",
+  "seed": {
+   "operator": "interacting",
+   "shape": "chain-live",
+   "params": {
+    "module": "domain_entity",
+    "rule": "CA-L2-2",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "application_port",
+    "l2_target": "presentation_api"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 2
+  }
+ },
+ {
+  "sample_id": "live-chain-016-deepseek-clean_architecture-L2-stated-000",
+  "pattern": "clean_architecture",
+  "level": 2,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "application_service.py",
+   "domain_entity.py",
+   "domain_repository.py",
+   "infrastructure_store.py",
+   "infrastructure_wiring.py",
+   "presentation_api.py"
+  ],
+  "parent_id": "deepseek-clean_architecture-L2-stated-000",
+  "seed": {
+   "operator": "interacting",
+   "shape": "chain-live",
+   "params": {
+    "module": "domain_entity",
+    "rule": "CA-L2-2",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "application_service",
+    "l2_target": "presentation_api"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 2
+  }
+ },
+ {
+  "sample_id": "live-chain-018-claude-mvc-L2-stated-002",
+  "pattern": "mvc",
+  "level": 2,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "controller_app.py",
+   "controller_auth.py",
+   "model_service.py",
+   "model_user.py",
+   "view_session_interface.py",
+   "view_web.py"
+  ],
+  "parent_id": "claude-mvc-L2-stated-002",
+  "seed": {
+   "operator": "interacting",
+   "shape": "chain-live",
+   "params": {
+    "module": "view_web",
+    "rule": "MVC-L2-1",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "model_service",
+    "l2_target": "controller_auth"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 2
+  }
+ },
+ {
+  "sample_id": "live-chain-020-deepseek-mvc-L3-stated-007",
+  "pattern": "mvc",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "controller_auth.py",
+   "controller_session.py",
+   "model_service_factory.py",
+   "model_user.py",
+   "model_user_repository.py",
+   "view_console.py"
+  ],
+  "parent_id": "deepseek-mvc-L3-stated-007",
+  "seed": {
+   "operator": "interacting",
+   "shape": "chain-live",
+   "params": {
+    "module": "view_console",
+    "rule": "MVC-L2-1",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "model_user_repository",
+    "l2_target": "controller_session"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 3
+  }
+ },
+ {
+  "sample_id": "live-chain-022-claude-mvc-L3-stated-001",
+  "pattern": "mvc",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "controller_auth.py",
+   "controller_main.py",
+   "model_service.py",
+   "model_user.py",
+   "view_dashboard.py",
+   "view_registration.py"
+  ],
+  "parent_id": "claude-mvc-L3-stated-001",
+  "seed": {
+   "operator": "interacting",
+   "shape": "chain-live",
+   "params": {
+    "module": "view_dashboard",
+    "rule": "MVC-L2-1",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "model_service",
+    "l2_target": "controller_main"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 3
+  }
+ },
+ {
+  "sample_id": "live-chain-024-deepseek-clean_architecture-L3-stated-001",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "deepseek",
+  "files": [
+   "application_service.py",
+   "domain_entity.py",
+   "domain_gateway.py",
+   "infrastructure_store.py",
+   "presentation_api.py",
+   "presentation_wiring.py"
+  ],
+  "parent_id": "deepseek-clean_architecture-L3-stated-001",
+  "seed": {
+   "operator": "interacting",
+   "shape": "chain-live",
+   "params": {
+    "module": "domain_gateway",
+    "rule": "CA-L2-2",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "application_service",
+    "l2_target": "presentation_api"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 3
+  }
+ },
+ {
+  "sample_id": "live-chain-026-claude-clean_architecture-L3-stated-000",
+  "pattern": "clean_architecture",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "application_service.py",
+   "domain_entity.py",
+   "domain_gateway.py",
+   "domain_repository.py",
+   "infrastructure_repository.py",
+   "presentation_api.py"
+  ],
+  "parent_id": "claude-clean_architecture-L3-stated-000",
+  "seed": {
+   "operator": "interacting",
+   "shape": "chain-live",
+   "params": {
+    "module": "application_service",
+    "rule": "CA-L2-1",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "presentation_api",
+    "l2_target": "infrastructure_repository"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 3
+  }
+ },
+ {
+  "sample_id": "live-chain-028-claude-mvc-L3-stated-004",
+  "pattern": "mvc",
+  "level": 3,
+  "constraints_stated": true,
+  "generator": "claude",
+  "files": [
+   "controller_auth.py",
+   "controller_service.py",
+   "model_session.py",
+   "model_user.py",
+   "view_dashboard.py",
+   "view_web.py"
+  ],
+  "parent_id": "claude-mvc-L3-stated-004",
+  "seed": {
+   "operator": "interacting",
+   "shape": "chain-live",
+   "params": {
+    "module": "view_dashboard",
+    "rule": "MVC-L2-1",
+    "k": 2,
+    "functions": [
+     "_seed_wire_0",
+     "_seed_wire_1"
+    ],
+    "l1_target": "model_user",
+    "l2_target": "controller_auth"
+   },
+   "expected": {
+    "feasible": true,
+    "cost_upper_bound": 5,
+    "min_inverts": 0
+   },
+   "parent_level": 3
+  }
+ }
+]

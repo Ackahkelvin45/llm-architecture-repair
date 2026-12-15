@@ -1,0 +1,252 @@
+{
+  "exclusions": [
+    {
+      "sample_id": "claude-clean_architecture-L3-stated-200",
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-hexagonal-L3-omitted-201",
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-hexagonal-L3-omitted-202",
+      "issues": [
+        "composition_root.py: filename lacks role prefix",
+        "main.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-hexagonal-L3-omitted-205",
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-hexagonal-L3-omitted-207",
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-mvc-L3-omitted-201",
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-hexagonal-L3-stated-203",
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ]
+    }
+  ],
+  "attempt_log": [
+    {
+      "sample_id": "claude-clean_architecture-L3-stated-200",
+      "attempt": 1,
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-stated-201",
+      "attempt": 2,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-stated-202",
+      "attempt": 3,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-stated-203",
+      "attempt": 4,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-stated-204",
+      "attempt": 5,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-stated-205",
+      "attempt": 6,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-hexagonal-L3-omitted-200",
+      "attempt": 1,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-hexagonal-L3-omitted-201",
+      "attempt": 2,
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-hexagonal-L3-omitted-202",
+      "attempt": 3,
+      "issues": [
+        "composition_root.py: filename lacks role prefix",
+        "main.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-hexagonal-L3-omitted-203",
+      "attempt": 4,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-hexagonal-L3-omitted-204",
+      "attempt": 5,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-hexagonal-L3-omitted-205",
+      "attempt": 6,
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-hexagonal-L3-omitted-206",
+      "attempt": 7,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-hexagonal-L3-omitted-207",
+      "attempt": 8,
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-hexagonal-L3-omitted-208",
+      "attempt": 9,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-mvc-L3-omitted-200",
+      "attempt": 1,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-mvc-L3-omitted-201",
+      "attempt": 2,
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-mvc-L3-omitted-202",
+      "attempt": 3,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-mvc-L3-omitted-203",
+      "attempt": 4,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-mvc-L3-omitted-204",
+      "attempt": 5,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-mvc-L3-omitted-205",
+      "attempt": 6,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-hexagonal-L3-stated-200",
+      "attempt": 1,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-hexagonal-L3-stated-201",
+      "attempt": 2,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-hexagonal-L3-stated-202",
+      "attempt": 3,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-hexagonal-L3-stated-203",
+      "attempt": 4,
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-hexagonal-L3-stated-204",
+      "attempt": 5,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-hexagonal-L3-stated-205",
+      "attempt": 6,
+      "issues": [],
+      "outcome": "accepted"
+    }
+  ],
+  "cell_summaries": [
+    {
+      "cell": "claude-clean_architecture-L3-stated",
+      "accepted": 5,
+      "attempts": 6,
+      "attempts_per_accepted": 1.2
+    },
+    {
+      "cell": "claude-hexagonal-L3-omitted",
+      "accepted": 5,
+      "attempts": 9,
+      "attempts_per_accepted": 1.8
+    },
+    {
+      "cell": "claude-mvc-L3-omitted",
+      "accepted": 5,
+      "attempts": 6,
+      "attempts_per_accepted": 1.2
+    },
+    {
+      "cell": "claude-hexagonal-L3-stated",
+      "accepted": 5,
+      "attempts": 6,
+      "attempts_per_accepted": 1.2
+    }
+  ]
+}

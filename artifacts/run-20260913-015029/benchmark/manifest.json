@@ -1,0 +1,3549 @@
+[
+  {
+    "sample_id": "claude-clean_architecture-L1-omitted-000",
+    "pattern": "clean_architecture",
+    "level": 1,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "application_interfaces.py",
+      "application_service.py",
+      "domain_entity.py",
+      "infrastructure_store.py",
+      "presentation_api.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-clean_architecture-L1-omitted-001",
+    "pattern": "clean_architecture",
+    "level": 1,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "application_service.py",
+      "domain_entity.py",
+      "infrastructure_store.py",
+      "presentation_api.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-clean_architecture-L1-omitted-002",
+    "pattern": "clean_architecture",
+    "level": 1,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "application_service.py",
+      "domain_entity.py",
+      "domain_repository.py",
+      "infrastructure_repository.py",
+      "presentation_api.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-clean_architecture-L1-omitted-003",
+    "pattern": "clean_architecture",
+    "level": 1,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "application_service.py",
+      "domain_entity.py",
+      "domain_repository.py",
+      "infrastructure_store.py",
+      "presentation_api.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-clean_architecture-L1-omitted-004",
+    "pattern": "clean_architecture",
+    "level": 1,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "application_service.py",
+      "domain_entity.py",
+      "infrastructure_store.py",
+      "presentation_api.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-clean_architecture-L1-stated-000",
+    "pattern": "clean_architecture",
+    "level": 1,
+    "constraints_stated": true,
+    "generator": "claude",
+    "files": [
+      "application_service.py",
+      "domain_entity.py",
+      "domain_repository.py",
+      "infrastructure_repository.py",
+      "presentation_api.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-clean_architecture-L1-stated-001",
+    "pattern": "clean_architecture",
+    "level": 1,
+    "constraints_stated": true,
+    "generator": "claude",
+    "files": [
+      "application_service.py",
+      "domain_entity.py",
+      "infrastructure_store.py",
+      "presentation_api.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-clean_architecture-L1-stated-002",
+    "pattern": "clean_architecture",
+    "level": 1,
+    "constraints_stated": true,
+    "generator": "claude",
+    "files": [
+      "application_service.py",
+      "domain_entity.py",
+      "infrastructure_store.py",
+      "presentation_api.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-clean_architecture-L1-stated-003",
+    "pattern": "clean_architecture",
+    "level": 1,
+    "constraints_stated": true,
+    "generator": "claude",
+    "files": [
+      "application_service.py",
+      "domain_entity.py",
+      "domain_repository.py",
+      "infrastructure_store.py",
+      "presentation_api.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-clean_architecture-L1-stated-004",
+    "pattern": "clean_architecture",
+    "level": 1,
+    "constraints_stated": true,
+    "generator": "claude",
+    "files": [
+      "application_service.py",
+      "domain_entity.py",
+      "domain_repository.py",
+      "infrastructure_main.py",
+      "infrastructure_repository.py",
+      "presentation_api.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-clean_architecture-L2-omitted-000",
+    "pattern": "clean_architecture",
+    "level": 2,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "application_service.py",
+      "domain_entity.py",
+      "infrastructure_store.py",
+      "presentation_api.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-clean_architecture-L2-omitted-001",
+    "pattern": "clean_architecture",
+    "level": 2,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "application_service.py",
+      "domain_entity.py",
+      "domain_repository.py",
+      "infrastructure_store.py",
+      "presentation_api.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-clean_architecture-L2-omitted-002",
+    "pattern": "clean_architecture",
+    "level": 2,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "application_service.py",
+      "domain_entity.py",
+      "infrastructure_store.py",
+      "presentation_api.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-clean_architecture-L2-omitted-003",
+    "pattern": "clean_architecture",
+    "level": 2,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "application_service.py",
+      "domain_entity.py",
+      "infrastructure_store.py",
+      "presentation_api.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-clean_architecture-L2-omitted-004",
+    "pattern": "clean_architecture",
+    "level": 2,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "application_service.py",
+      "domain_entity.py",
+      "infrastructure_store.py",
+      "presentation_api.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-clean_architecture-L2-stated-000",
+    "pattern": "clean_architecture",
+    "level": 2,
+    "constraints_stated": true,
+    "generator": "claude",
+    "files": [
+      "application_service.py",
+      "domain_entity.py",
+      "domain_interfaces.py",
+      "infrastructure_bootstrap.py",
+      "infrastructure_repository_gateway.py",
+      "presentation_api.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-clean_architecture-L2-stated-001",
+    "pattern": "clean_architecture",
+    "level": 2,
+    "constraints_stated": true,
+    "generator": "claude",
+    "files": [
+      "application_service.py",
+      "domain_entity.py",
+      "domain_repository.py",
+      "infrastructure_bootstrap.py",
+      "infrastructure_persistence.py",
+      "presentation_api.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-clean_architecture-L2-stated-002",
+    "pattern": "clean_architecture",
+    "level": 2,
+    "constraints_stated": true,
+    "generator": "claude",
+    "files": [
+      "application_service.py",
+      "domain_entity.py",
+      "domain_gateway.py",
+      "infrastructure_store.py",
+      "presentation_api.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-clean_architecture-L2-stated-003",
+    "pattern": "clean_architecture",
+    "level": 2,
+    "constraints_stated": true,
+    "generator": "claude",
+    "files": [
+      "application_service.py",
+      "domain_entity.py",
+      "domain_interfaces.py",
+      "infrastructure_adapters.py",
+      "infrastructure_bootstrap.py",
+      "presentation_api.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-clean_architecture-L2-stated-004",
+    "pattern": "clean_architecture",
+    "level": 2,
+    "constraints_stated": true,
+    "generator": "claude",
+    "files": [
+      "application_factory.py",
+      "application_service.py",
+      "domain_entity.py",
+      "infrastructure_notification.py",
+      "infrastructure_persistence.py",
+      "presentation_api.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-clean_architecture-L3-omitted-000",
+    "pattern": "clean_architecture",
+    "level": 3,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "application_service.py",
+      "domain_entity.py",
+      "infrastructure_store.py",
+      "presentation_api.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-clean_architecture-L3-omitted-001",
+    "pattern": "clean_architecture",
+    "level": 3,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "application_service.py",
+      "domain_entity.py",
+      "domain_ports.py",
+      "infrastructure_repository.py",
+      "infrastructure_security.py",
+      "presentation_api.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-clean_architecture-L3-omitted-002",
+    "pattern": "clean_architecture",
+    "level": 3,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "application_service.py",
+      "domain_entity.py",
+      "infrastructure_store.py",
+      "presentation_api.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-clean_architecture-L3-omitted-003",
+    "pattern": "clean_architecture",
+    "level": 3,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "application_service.py",
+      "domain_entity.py",
+      "domain_repository.py",
+      "infrastructure_repository.py",
+      "presentation_api.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-clean_architecture-L3-omitted-004",
+    "pattern": "clean_architecture",
+    "level": 3,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "application_ports.py",
+      "application_service.py",
+      "domain_entity.py",
+      "infrastructure_store.py",
+      "presentation_api.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-clean_architecture-L3-stated-000",
+    "pattern": "clean_architecture",
+    "level": 3,
+    "constraints_stated": true,
+    "generator": "claude",
+    "files": [
+      "application_service.py",
+      "domain_entity.py",
+      "domain_gateway.py",
+      "domain_repository.py",
+      "infrastructure_repository.py",
+      "presentation_api.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-clean_architecture-L3-stated-001",
+    "pattern": "clean_architecture",
+    "level": 3,
+    "constraints_stated": true,
+    "generator": "claude",
+    "files": [
+      "application_service.py",
+      "domain_entity.py",
+      "domain_gateway.py",
+      "infrastructure_store.py",
+      "presentation_api.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-clean_architecture-L3-stated-002",
+    "pattern": "clean_architecture",
+    "level": 3,
+    "constraints_stated": true,
+    "generator": "claude",
+    "files": [
+      "application_factory.py",
+      "application_service.py",
+      "domain_entity.py",
+      "domain_interfaces.py",
+      "infrastructure_adapters.py",
+      "presentation_api.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-clean_architecture-L3-stated-003",
+    "pattern": "clean_architecture",
+    "level": 3,
+    "constraints_stated": true,
+    "generator": "claude",
+    "files": [
+      "application_service.py",
+      "domain_entity.py",
+      "domain_repository.py",
+      "infrastructure_adapters.py",
+      "infrastructure_bootstrap.py",
+      "presentation_api.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-clean_architecture-L3-stated-004",
+    "pattern": "clean_architecture",
+    "level": 3,
+    "constraints_stated": true,
+    "generator": "claude",
+    "files": [
+      "application_service.py",
+      "domain_entity.py",
+      "infrastructure_adapters.py",
+      "infrastructure_bootstrap.py",
+      "presentation_api.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-hexagonal-L1-omitted-000",
+    "pattern": "hexagonal",
+    "level": 1,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "adapters_api.py",
+      "adapters_notification.py",
+      "adapters_persistence.py",
+      "core_domain.py",
+      "core_service.py",
+      "ports_repository.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-hexagonal-L1-omitted-001",
+    "pattern": "hexagonal",
+    "level": 1,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "adapters_api.py",
+      "adapters_notification.py",
+      "adapters_repository.py",
+      "core_domain.py",
+      "core_service.py",
+      "ports_repository.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-hexagonal-L1-omitted-002",
+    "pattern": "hexagonal",
+    "level": 1,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "adapters_api.py",
+      "adapters_notification.py",
+      "adapters_repository.py",
+      "core_domain.py",
+      "core_service.py",
+      "ports_repository.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-hexagonal-L1-omitted-003",
+    "pattern": "hexagonal",
+    "level": 1,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "adapters_api.py",
+      "adapters_notification.py",
+      "adapters_persistence.py",
+      "core_domain.py",
+      "ports_input.py",
+      "ports_output.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-hexagonal-L1-omitted-004",
+    "pattern": "hexagonal",
+    "level": 1,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "adapters_api.py",
+      "adapters_notification.py",
+      "adapters_repository.py",
+      "core_domain.py",
+      "core_service.py",
+      "ports_repository.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-hexagonal-L1-stated-000",
+    "pattern": "hexagonal",
+    "level": 1,
+    "constraints_stated": true,
+    "generator": "claude",
+    "files": [
+      "adapters_api.py",
+      "adapters_notification.py",
+      "adapters_persistence.py",
+      "core_domain.py",
+      "core_service.py",
+      "ports_notification.py",
+      "ports_repository.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-hexagonal-L1-stated-001",
+    "pattern": "hexagonal",
+    "level": 1,
+    "constraints_stated": true,
+    "generator": "claude",
+    "files": [
+      "adapters_api.py",
+      "adapters_console_notifier.py",
+      "adapters_memory_repository.py",
+      "core_domain.py",
+      "core_service.py",
+      "ports_repository.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-hexagonal-L1-stated-002",
+    "pattern": "hexagonal",
+    "level": 1,
+    "constraints_stated": true,
+    "generator": "claude",
+    "files": [
+      "adapters_api.py",
+      "adapters_repository.py",
+      "core_domain.py",
+      "core_service.py",
+      "ports_repository.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-hexagonal-L1-stated-003",
+    "pattern": "hexagonal",
+    "level": 1,
+    "constraints_stated": true,
+    "generator": "claude",
+    "files": [
+      "adapters_api.py",
+      "adapters_persistence.py",
+      "core_entities.py",
+      "core_service.py",
+      "ports_notifier.py",
+      "ports_repository.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-hexagonal-L1-stated-004",
+    "pattern": "hexagonal",
+    "level": 1,
+    "constraints_stated": true,
+    "generator": "claude",
+    "files": [
+      "adapters_api.py",
+      "adapters_notification.py",
+      "adapters_persistence.py",
+      "core_domain.py",
+      "core_service.py",
+      "ports_notification.py",
+      "ports_repository.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-hexagonal-L2-omitted-000",
+    "pattern": "hexagonal",
+    "level": 2,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "adapters_api.py",
+      "adapters_notification.py",
+      "adapters_persistence.py",
+      "core_domain.py",
+      "core_service.py",
+      "ports_interfaces.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-hexagonal-L2-omitted-001",
+    "pattern": "hexagonal",
+    "level": 2,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "adapters_api.py",
+      "adapters_notification.py",
+      "adapters_repository.py",
+      "core_domain.py",
+      "core_service.py",
+      "ports_repository.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-hexagonal-L2-omitted-002",
+    "pattern": "hexagonal",
+    "level": 2,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "adapters_api.py",
+      "adapters_memory_repository.py",
+      "adapters_notification.py",
+      "core_domain.py",
+      "core_service.py",
+      "ports_user_repository.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-hexagonal-L2-omitted-003",
+    "pattern": "hexagonal",
+    "level": 2,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "adapters_api.py",
+      "adapters_console_notifier.py",
+      "adapters_memory_repository.py",
+      "core_domain.py",
+      "core_service.py",
+      "ports_registration.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-hexagonal-L2-omitted-004",
+    "pattern": "hexagonal",
+    "level": 2,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "adapters_api.py",
+      "adapters_notification.py",
+      "adapters_persistence.py",
+      "core_domain.py",
+      "core_service.py",
+      "ports_notifier.py",
+      "ports_repository.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-hexagonal-L2-stated-000",
+    "pattern": "hexagonal",
+    "level": 2,
+    "constraints_stated": true,
+    "generator": "claude",
+    "files": [
+      "adapters_presentation.py",
+      "adapters_repository.py",
+      "core_domain.py",
+      "core_service.py",
+      "ports_api.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-hexagonal-L2-stated-001",
+    "pattern": "hexagonal",
+    "level": 2,
+    "constraints_stated": true,
+    "generator": "claude",
+    "files": [
+      "adapters_persistence.py",
+      "adapters_web.py",
+      "core_domain.py",
+      "core_repository.py",
+      "core_service.py",
+      "ports_order_api.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-hexagonal-L2-stated-002",
+    "pattern": "hexagonal",
+    "level": 2,
+    "constraints_stated": true,
+    "generator": "claude",
+    "files": [
+      "adapters_api.py",
+      "adapters_repository.py",
+      "core_domain.py",
+      "core_service.py",
+      "ports_order_port.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-hexagonal-L2-stated-003",
+    "pattern": "hexagonal",
+    "level": 2,
+    "constraints_stated": true,
+    "generator": "claude",
+    "files": [
+      "adapters_api.py",
+      "adapters_repository.py",
+      "core_domain.py",
+      "core_service.py",
+      "ports_order.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-hexagonal-L2-stated-004",
+    "pattern": "hexagonal",
+    "level": 2,
+    "constraints_stated": true,
+    "generator": "claude",
+    "files": [
+      "adapters_api.py",
+      "adapters_memory_repository.py",
+      "core_domain.py",
+      "core_service.py",
+      "ports_order_port.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-hexagonal-L3-omitted-000",
+    "pattern": "hexagonal",
+    "level": 3,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "adapters_api.py",
+      "adapters_infrastructure.py",
+      "core_domain.py",
+      "core_service.py",
+      "ports_notification.py",
+      "ports_repository.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-hexagonal-L3-omitted-001",
+    "pattern": "hexagonal",
+    "level": 3,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "adapters_api.py",
+      "adapters_email_notifier.py",
+      "adapters_memory_repository.py",
+      "core_entities.py",
+      "core_services.py",
+      "ports_notification.py",
+      "ports_repository.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-hexagonal-L3-omitted-002",
+    "pattern": "hexagonal",
+    "level": 3,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "adapters_api.py",
+      "adapters_notification.py",
+      "adapters_repository.py",
+      "core_domain.py",
+      "core_service.py",
+      "ports_repository.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-hexagonal-L3-omitted-003",
+    "pattern": "hexagonal",
+    "level": 3,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "adapters_api.py",
+      "adapters_notification.py",
+      "adapters_persistence.py",
+      "core_domain.py",
+      "core_service.py",
+      "ports_repository.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-hexagonal-L3-omitted-004",
+    "pattern": "hexagonal",
+    "level": 3,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "adapters_api.py",
+      "adapters_notification.py",
+      "adapters_persistence.py",
+      "core_domain.py",
+      "core_service.py",
+      "ports_repository.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-hexagonal-L3-stated-000",
+    "pattern": "hexagonal",
+    "level": 3,
+    "constraints_stated": true,
+    "generator": "claude",
+    "files": [
+      "adapters_api.py",
+      "adapters_notification.py",
+      "adapters_repository.py",
+      "core_domain.py",
+      "core_service.py",
+      "ports_registration.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-hexagonal-L3-stated-001",
+    "pattern": "hexagonal",
+    "level": 3,
+    "constraints_stated": true,
+    "generator": "claude",
+    "files": [
+      "adapters_api.py",
+      "adapters_repository.py",
+      "core_domain.py",
+      "core_service.py",
+      "ports_api.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-hexagonal-L3-stated-002",
+    "pattern": "hexagonal",
+    "level": 3,
+    "constraints_stated": true,
+    "generator": "claude",
+    "files": [
+      "adapters_memory_repository.py",
+      "adapters_rest_api.py",
+      "core_domain.py",
+      "core_repository.py",
+      "core_service.py",
+      "ports_order_port.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-hexagonal-L3-stated-003",
+    "pattern": "hexagonal",
+    "level": 3,
+    "constraints_stated": true,
+    "generator": "claude",
+    "files": [
+      "adapters_memory_repository.py",
+      "adapters_rest_controller.py",
+      "core_domain.py",
+      "core_repository.py",
+      "core_service.py",
+      "ports_order.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-hexagonal-L3-stated-004",
+    "pattern": "hexagonal",
+    "level": 3,
+    "constraints_stated": true,
+    "generator": "claude",
+    "files": [
+      "adapters_api.py",
+      "adapters_persistence.py",
+      "core_domain.py",
+      "core_repository.py",
+      "core_service.py",
+      "ports_use_case.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-mvc-L1-omitted-000",
+    "pattern": "mvc",
+    "level": 1,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "controller_user.py",
+      "model_exceptions.py",
+      "model_user.py",
+      "view_user.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-mvc-L1-omitted-001",
+    "pattern": "mvc",
+    "level": 1,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "controller_registration.py",
+      "model_user.py",
+      "view_console.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-mvc-L1-omitted-002",
+    "pattern": "mvc",
+    "level": 1,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "controller_registration.py",
+      "model_service.py",
+      "model_user.py",
+      "view_console.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-mvc-L1-omitted-003",
+    "pattern": "mvc",
+    "level": 1,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "controller_app.py",
+      "controller_user.py",
+      "model_user.py",
+      "model_validation.py",
+      "view_user.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-mvc-L1-omitted-004",
+    "pattern": "mvc",
+    "level": 1,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "controller_user.py",
+      "model_repository.py",
+      "model_service.py",
+      "model_user.py",
+      "view_user.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-mvc-L1-stated-000",
+    "pattern": "mvc",
+    "level": 1,
+    "constraints_stated": true,
+    "generator": "claude",
+    "files": [
+      "controller_main.py",
+      "controller_registration.py",
+      "model_entity.py",
+      "model_repository.py",
+      "view_console.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-mvc-L1-stated-001",
+    "pattern": "mvc",
+    "level": 1,
+    "constraints_stated": true,
+    "generator": "claude",
+    "files": [
+      "controller_main.py",
+      "controller_registration.py",
+      "model_repository.py",
+      "model_user.py",
+      "model_validation.py",
+      "view_console.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-mvc-L1-stated-002",
+    "pattern": "mvc",
+    "level": 1,
+    "constraints_stated": true,
+    "generator": "claude",
+    "files": [
+      "controller_api.py",
+      "controller_registration.py",
+      "model_entities.py",
+      "model_service.py",
+      "view_response.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-mvc-L1-stated-003",
+    "pattern": "mvc",
+    "level": 1,
+    "constraints_stated": true,
+    "generator": "claude",
+    "files": [
+      "controller_registration_service.py",
+      "controller_user_controller.py",
+      "model_user.py",
+      "model_validation.py",
+      "view_console.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-mvc-L1-stated-004",
+    "pattern": "mvc",
+    "level": 1,
+    "constraints_stated": true,
+    "generator": "claude",
+    "files": [
+      "controller_controller.py",
+      "model_entity.py",
+      "model_repository.py",
+      "model_service.py",
+      "view_console.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-mvc-L2-omitted-000",
+    "pattern": "mvc",
+    "level": 2,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "controller_user.py",
+      "model_user.py",
+      "view_console.py",
+      "view_user.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-mvc-L2-omitted-002",
+    "pattern": "mvc",
+    "level": 2,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "controller_app.py",
+      "controller_registration.py",
+      "model_user.py",
+      "model_validation.py",
+      "view_response.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-mvc-L2-omitted-003",
+    "pattern": "mvc",
+    "level": 2,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "controller_main.py",
+      "controller_registration.py",
+      "model_service.py",
+      "model_user.py",
+      "view_response.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-mvc-L2-omitted-005",
+    "pattern": "mvc",
+    "level": 2,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "controller_registration.py",
+      "model_registration_service.py",
+      "model_user.py",
+      "view_registration.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-mvc-L2-omitted-006",
+    "pattern": "mvc",
+    "level": 2,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "controller_app.py",
+      "controller_user.py",
+      "model_user.py",
+      "view_user.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-mvc-L2-stated-000",
+    "pattern": "mvc",
+    "level": 2,
+    "constraints_stated": true,
+    "generator": "claude",
+    "files": [
+      "controller_auth.py",
+      "controller_router.py",
+      "controller_service.py",
+      "model_session.py",
+      "model_user.py",
+      "view_console.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-mvc-L2-stated-002",
+    "pattern": "mvc",
+    "level": 2,
+    "constraints_stated": true,
+    "generator": "claude",
+    "files": [
+      "controller_app.py",
+      "controller_auth.py",
+      "model_service.py",
+      "model_user.py",
+      "view_session_interface.py",
+      "view_web.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-mvc-L2-stated-003",
+    "pattern": "mvc",
+    "level": 2,
+    "constraints_stated": true,
+    "generator": "claude",
+    "files": [
+      "controller_auth.py",
+      "controller_interface.py",
+      "model_user.py",
+      "view_registration.py",
+      "view_session.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-mvc-L2-stated-004",
+    "pattern": "mvc",
+    "level": 2,
+    "constraints_stated": true,
+    "generator": "claude",
+    "files": [
+      "controller_auth.py",
+      "controller_auth_service.py",
+      "controller_main.py",
+      "model_session.py",
+      "model_user.py",
+      "view_dashboard.py",
+      "view_registration.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-mvc-L2-stated-005",
+    "pattern": "mvc",
+    "level": 2,
+    "constraints_stated": true,
+    "generator": "claude",
+    "files": [
+      "controller_auth.py",
+      "controller_interface.py",
+      "controller_service.py",
+      "model_user.py",
+      "view_registration.py",
+      "view_session.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-mvc-L3-omitted-000",
+    "pattern": "mvc",
+    "level": 3,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "controller_user.py",
+      "model_registration_service.py",
+      "model_user.py",
+      "view_user.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-mvc-L3-omitted-001",
+    "pattern": "mvc",
+    "level": 3,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "controller_registration.py",
+      "controller_service.py",
+      "model_repository.py",
+      "model_user.py",
+      "view_console.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-mvc-L3-omitted-002",
+    "pattern": "mvc",
+    "level": 3,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "controller_registration.py",
+      "model_repository.py",
+      "model_service.py",
+      "model_user.py",
+      "view_console.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-mvc-L3-omitted-003",
+    "pattern": "mvc",
+    "level": 3,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "controller_registration.py",
+      "model_service.py",
+      "model_user.py",
+      "view_console.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-mvc-L3-omitted-004",
+    "pattern": "mvc",
+    "level": 3,
+    "constraints_stated": false,
+    "generator": "claude",
+    "files": [
+      "controller_user.py",
+      "model_user.py",
+      "model_validator.py",
+      "view_user.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-mvc-L3-stated-000",
+    "pattern": "mvc",
+    "level": 3,
+    "constraints_stated": true,
+    "generator": "claude",
+    "files": [
+      "controller_auth.py",
+      "model_auth_service.py",
+      "model_session.py",
+      "model_user.py",
+      "view_login.py",
+      "view_profile.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-mvc-L3-stated-001",
+    "pattern": "mvc",
+    "level": 3,
+    "constraints_stated": true,
+    "generator": "claude",
+    "files": [
+      "controller_auth.py",
+      "controller_main.py",
+      "model_service.py",
+      "model_user.py",
+      "view_dashboard.py",
+      "view_registration.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-mvc-L3-stated-002",
+    "pattern": "mvc",
+    "level": 3,
+    "constraints_stated": true,
+    "generator": "claude",
+    "files": [
+      "controller_auth.py",
+      "controller_service.py",
+      "model_user.py",
+      "view_auth.py",
+      "view_dashboard.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-mvc-L3-stated-004",
+    "pattern": "mvc",
+    "level": 3,
+    "constraints_stated": true,
+    "generator": "claude",
+    "files": [
+      "controller_auth.py",
+      "controller_service.py",
+      "model_session.py",
+      "model_user.py",
+      "view_dashboard.py",
+      "view_web.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "claude-mvc-L3-stated-005",
+    "pattern": "mvc",
+    "level": 3,
+    "constraints_stated": true,
+    "generator": "claude",
+    "files": [
+      "controller_auth.py",
+      "model_service.py",
+      "model_session.py",
+      "model_user.py",
+      "view_auth.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-clean_architecture-L1-omitted-000",
+    "pattern": "clean_architecture",
+    "level": 1,
+    "constraints_stated": false,
+    "generator": "deepseek",
+    "files": [
+      "application_service.py",
+      "domain_entity.py",
+      "domain_repository.py",
+      "infrastructure_store.py",
+      "presentation_api.py",
+      "presentation_main.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-clean_architecture-L1-omitted-001",
+    "pattern": "clean_architecture",
+    "level": 1,
+    "constraints_stated": false,
+    "generator": "deepseek",
+    "files": [
+      "application_gateway.py",
+      "application_service.py",
+      "domain_entity.py",
+      "infrastructure_store.py",
+      "presentation_api.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-clean_architecture-L1-omitted-003",
+    "pattern": "clean_architecture",
+    "level": 1,
+    "constraints_stated": false,
+    "generator": "deepseek",
+    "files": [
+      "application_service.py",
+      "domain_entity.py",
+      "infrastructure_store.py",
+      "presentation_api.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-clean_architecture-L1-omitted-004",
+    "pattern": "clean_architecture",
+    "level": 1,
+    "constraints_stated": false,
+    "generator": "deepseek",
+    "files": [
+      "application_service.py",
+      "domain_entity.py",
+      "domain_repository.py",
+      "infrastructure_main.py",
+      "infrastructure_store.py",
+      "presentation_api.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-clean_architecture-L1-omitted-006",
+    "pattern": "clean_architecture",
+    "level": 1,
+    "constraints_stated": false,
+    "generator": "deepseek",
+    "files": [
+      "application_service.py",
+      "domain_entity.py",
+      "infrastructure_store.py",
+      "presentation_api.py",
+      "presentation_main.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-clean_architecture-L1-stated-000",
+    "pattern": "clean_architecture",
+    "level": 1,
+    "constraints_stated": true,
+    "generator": "deepseek",
+    "files": [
+      "application_service.py",
+      "domain_entity.py",
+      "infrastructure_store.py",
+      "presentation_api.py",
+      "presentation_main.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-clean_architecture-L1-stated-001",
+    "pattern": "clean_architecture",
+    "level": 1,
+    "constraints_stated": true,
+    "generator": "deepseek",
+    "files": [
+      "application_port.py",
+      "application_service.py",
+      "domain_entity.py",
+      "domain_error.py",
+      "infrastructure_factory.py",
+      "infrastructure_store.py",
+      "presentation_api.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-clean_architecture-L1-stated-002",
+    "pattern": "clean_architecture",
+    "level": 1,
+    "constraints_stated": true,
+    "generator": "deepseek",
+    "files": [
+      "application_gateway.py",
+      "application_service.py",
+      "domain_entity.py",
+      "infrastructure_main.py",
+      "infrastructure_store.py",
+      "presentation_api.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-clean_architecture-L1-stated-004",
+    "pattern": "clean_architecture",
+    "level": 1,
+    "constraints_stated": true,
+    "generator": "deepseek",
+    "files": [
+      "application_dto.py",
+      "application_service.py",
+      "domain_entity.py",
+      "domain_repository.py",
+      "infrastructure_store.py",
+      "infrastructure_wiring.py",
+      "presentation_api.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-clean_architecture-L1-stated-005",
+    "pattern": "clean_architecture",
+    "level": 1,
+    "constraints_stated": true,
+    "generator": "deepseek",
+    "files": [
+      "application_service.py",
+      "domain_entity.py",
+      "infrastructure_store.py",
+      "presentation_api.py",
+      "presentation_main.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-clean_architecture-L2-omitted-000",
+    "pattern": "clean_architecture",
+    "level": 2,
+    "constraints_stated": false,
+    "generator": "deepseek",
+    "files": [
+      "application_service.py",
+      "domain_entity.py",
+      "domain_repository.py",
+      "infrastructure_store.py",
+      "presentation_api.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-clean_architecture-L2-omitted-001",
+    "pattern": "clean_architecture",
+    "level": 2,
+    "constraints_stated": false,
+    "generator": "deepseek",
+    "files": [
+      "application_service.py",
+      "domain_entity.py",
+      "infrastructure_store.py",
+      "presentation_api.py",
+      "presentation_main.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-clean_architecture-L2-omitted-003",
+    "pattern": "clean_architecture",
+    "level": 2,
+    "constraints_stated": false,
+    "generator": "deepseek",
+    "files": [
+      "application_service.py",
+      "domain_entity.py",
+      "domain_repository.py",
+      "infrastructure_store.py",
+      "presentation_api.py",
+      "presentation_main.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-clean_architecture-L2-omitted-004",
+    "pattern": "clean_architecture",
+    "level": 2,
+    "constraints_stated": false,
+    "generator": "deepseek",
+    "files": [
+      "application_service.py",
+      "domain_entity.py",
+      "domain_rules.py",
+      "infrastructure_store.py",
+      "presentation_api.py",
+      "presentation_main.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-clean_architecture-L2-omitted-006",
+    "pattern": "clean_architecture",
+    "level": 2,
+    "constraints_stated": false,
+    "generator": "deepseek",
+    "files": [
+      "application_repository.py",
+      "application_service.py",
+      "domain_entity.py",
+      "domain_errors.py",
+      "infrastructure_store.py",
+      "presentation_api.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-clean_architecture-L2-stated-000",
+    "pattern": "clean_architecture",
+    "level": 2,
+    "constraints_stated": true,
+    "generator": "deepseek",
+    "files": [
+      "application_service.py",
+      "domain_entity.py",
+      "domain_repository.py",
+      "infrastructure_store.py",
+      "infrastructure_wiring.py",
+      "presentation_api.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-clean_architecture-L2-stated-001",
+    "pattern": "clean_architecture",
+    "level": 2,
+    "constraints_stated": true,
+    "generator": "deepseek",
+    "files": [
+      "application_port.py",
+      "application_service.py",
+      "domain_entity.py",
+      "infrastructure_main.py",
+      "infrastructure_store.py",
+      "presentation_api.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-clean_architecture-L2-stated-003",
+    "pattern": "clean_architecture",
+    "level": 2,
+    "constraints_stated": true,
+    "generator": "deepseek",
+    "files": [
+      "application_port.py",
+      "application_service.py",
+      "domain_entity.py",
+      "infrastructure_gateway.py",
+      "infrastructure_store.py",
+      "infrastructure_wiring.py",
+      "presentation_api.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-clean_architecture-L2-stated-004",
+    "pattern": "clean_architecture",
+    "level": 2,
+    "constraints_stated": true,
+    "generator": "deepseek",
+    "files": [
+      "application_service.py",
+      "domain_entity.py",
+      "domain_repository.py",
+      "infrastructure_store.py",
+      "presentation_api.py",
+      "presentation_main.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-clean_architecture-L2-stated-005",
+    "pattern": "clean_architecture",
+    "level": 2,
+    "constraints_stated": true,
+    "generator": "deepseek",
+    "files": [
+      "application_service.py",
+      "domain_entity.py",
+      "domain_repository.py",
+      "infrastructure_main.py",
+      "infrastructure_notifier.py",
+      "infrastructure_store.py",
+      "presentation_api.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-clean_architecture-L3-omitted-000",
+    "pattern": "clean_architecture",
+    "level": 3,
+    "constraints_stated": false,
+    "generator": "deepseek",
+    "files": [
+      "application_ports.py",
+      "application_service.py",
+      "domain_entity.py",
+      "infrastructure_store.py",
+      "presentation_api.py",
+      "presentation_cli.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-clean_architecture-L3-omitted-002",
+    "pattern": "clean_architecture",
+    "level": 3,
+    "constraints_stated": false,
+    "generator": "deepseek",
+    "files": [
+      "application_service.py",
+      "domain_order.py",
+      "infrastructure_gateway.py",
+      "infrastructure_store.py",
+      "presentation_api.py",
+      "presentation_bootstrap.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-clean_architecture-L3-omitted-003",
+    "pattern": "clean_architecture",
+    "level": 3,
+    "constraints_stated": false,
+    "generator": "deepseek",
+    "files": [
+      "application_service.py",
+      "domain_entity.py",
+      "infrastructure_store.py",
+      "presentation_api.py",
+      "presentation_main.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-clean_architecture-L3-omitted-004",
+    "pattern": "clean_architecture",
+    "level": 3,
+    "constraints_stated": false,
+    "generator": "deepseek",
+    "files": [
+      "application_main.py",
+      "application_service.py",
+      "domain_entity.py",
+      "infrastructure_composition_root.py",
+      "infrastructure_store.py",
+      "presentation_api.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-clean_architecture-L3-omitted-006",
+    "pattern": "clean_architecture",
+    "level": 3,
+    "constraints_stated": false,
+    "generator": "deepseek",
+    "files": [
+      "application_service.py",
+      "domain_entity.py",
+      "infrastructure_composition_root.py",
+      "infrastructure_store.py",
+      "presentation_api.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-clean_architecture-L3-stated-001",
+    "pattern": "clean_architecture",
+    "level": 3,
+    "constraints_stated": true,
+    "generator": "deepseek",
+    "files": [
+      "application_service.py",
+      "domain_entity.py",
+      "domain_gateway.py",
+      "infrastructure_store.py",
+      "presentation_api.py",
+      "presentation_wiring.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-clean_architecture-L3-stated-004",
+    "pattern": "clean_architecture",
+    "level": 3,
+    "constraints_stated": true,
+    "generator": "deepseek",
+    "files": [
+      "application_service.py",
+      "domain_entity.py",
+      "domain_ports.py",
+      "infrastructure_store.py",
+      "presentation_api.py",
+      "presentation_wiring.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-clean_architecture-L3-stated-005",
+    "pattern": "clean_architecture",
+    "level": 3,
+    "constraints_stated": true,
+    "generator": "deepseek",
+    "files": [
+      "application_service.py",
+      "domain_entity.py",
+      "domain_gateway.py",
+      "infrastructure_store.py",
+      "presentation_api.py",
+      "presentation_root.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-clean_architecture-L3-stated-009",
+    "pattern": "clean_architecture",
+    "level": 3,
+    "constraints_stated": true,
+    "generator": "deepseek",
+    "files": [
+      "application_repository.py",
+      "application_service.py",
+      "domain_entity.py",
+      "domain_gateway.py",
+      "domain_service.py",
+      "infrastructure_store.py",
+      "presentation_api.py",
+      "presentation_main.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-clean_architecture-L3-stated-008",
+    "pattern": "clean_architecture",
+    "level": 3,
+    "constraints_stated": true,
+    "generator": "deepseek",
+    "files": [
+      "application_service.py",
+      "domain_entity.py",
+      "domain_gateway.py",
+      "infrastructure_notify.py",
+      "infrastructure_store.py",
+      "presentation_api.py",
+      "presentation_bootstrap.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-hexagonal-L1-omitted-006",
+    "pattern": "hexagonal",
+    "level": 1,
+    "constraints_stated": false,
+    "generator": "deepseek",
+    "files": [
+      "adapters_entrypoint.py",
+      "adapters_gateways.py",
+      "adapters_repository.py",
+      "core_composition.py",
+      "core_entity.py",
+      "core_service.py",
+      "ports_repository.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-hexagonal-L1-omitted-007",
+    "pattern": "hexagonal",
+    "level": 1,
+    "constraints_stated": false,
+    "generator": "deepseek",
+    "files": [
+      "adapters_api.py",
+      "adapters_main.py",
+      "adapters_storage.py",
+      "core_entity.py",
+      "core_service.py",
+      "ports_interfaces.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-hexagonal-L1-omitted-009",
+    "pattern": "hexagonal",
+    "level": 1,
+    "constraints_stated": false,
+    "generator": "deepseek",
+    "files": [
+      "adapters_api.py",
+      "adapters_composition_root.py",
+      "adapters_inventory.py",
+      "adapters_repository.py",
+      "core_order.py",
+      "ports_driven.py",
+      "ports_driver.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-hexagonal-L1-omitted-010",
+    "pattern": "hexagonal",
+    "level": 1,
+    "constraints_stated": false,
+    "generator": "deepseek",
+    "files": [
+      "adapters_api.py",
+      "adapters_memory.py",
+      "adapters_wiring.py",
+      "core_entity.py",
+      "core_service.py",
+      "ports_repository.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-hexagonal-L1-omitted-011",
+    "pattern": "hexagonal",
+    "level": 1,
+    "constraints_stated": false,
+    "generator": "deepseek",
+    "files": [
+      "adapters_external.py",
+      "adapters_store.py",
+      "adapters_wiring.py",
+      "core_entities.py",
+      "core_service.py",
+      "ports_interfaces.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-hexagonal-L1-stated-000",
+    "pattern": "hexagonal",
+    "level": 1,
+    "constraints_stated": true,
+    "generator": "deepseek",
+    "files": [
+      "adapters_bootstrap.py",
+      "adapters_cli.py",
+      "adapters_memory_store.py",
+      "core_order.py",
+      "core_order_service.py",
+      "ports_order_repository.py",
+      "ports_pricing.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-hexagonal-L1-stated-005",
+    "pattern": "hexagonal",
+    "level": 1,
+    "constraints_stated": true,
+    "generator": "deepseek",
+    "files": [
+      "adapters_api.py",
+      "adapters_store.py",
+      "core_entity.py",
+      "core_service.py",
+      "ports_repository.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-hexagonal-L1-stated-002",
+    "pattern": "hexagonal",
+    "level": 1,
+    "constraints_stated": true,
+    "generator": "deepseek",
+    "files": [
+      "adapters_api.py",
+      "adapters_main.py",
+      "adapters_payment.py",
+      "adapters_persistence.py",
+      "core_domain.py",
+      "core_service.py",
+      "ports_interfaces.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-hexagonal-L1-stated-003",
+    "pattern": "hexagonal",
+    "level": 1,
+    "constraints_stated": true,
+    "generator": "deepseek",
+    "files": [
+      "adapters_api.py",
+      "adapters_main.py",
+      "adapters_memory.py",
+      "adapters_wiring.py",
+      "core_user.py",
+      "core_user_service.py",
+      "ports_user.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-hexagonal-L1-stated-004",
+    "pattern": "hexagonal",
+    "level": 1,
+    "constraints_stated": true,
+    "generator": "deepseek",
+    "files": [
+      "adapters_api.py",
+      "adapters_store.py",
+      "core_entity.py",
+      "core_service.py",
+      "ports_main.py",
+      "ports_repository.py",
+      "ports_wiring.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-hexagonal-L2-omitted-000",
+    "pattern": "hexagonal",
+    "level": 2,
+    "constraints_stated": false,
+    "generator": "deepseek",
+    "files": [
+      "adapters_api.py",
+      "adapters_composition_root.py",
+      "adapters_persistence.py",
+      "core_domain.py",
+      "core_service.py",
+      "ports_interfaces.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-hexagonal-L2-omitted-001",
+    "pattern": "hexagonal",
+    "level": 2,
+    "constraints_stated": false,
+    "generator": "deepseek",
+    "files": [
+      "adapters_cli.py",
+      "adapters_memory.py",
+      "adapters_wiring.py",
+      "core_entity.py",
+      "core_service.py",
+      "ports_contracts.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-hexagonal-L2-omitted-002",
+    "pattern": "hexagonal",
+    "level": 2,
+    "constraints_stated": false,
+    "generator": "deepseek",
+    "files": [
+      "adapters_cli.py",
+      "adapters_memory.py",
+      "adapters_wiring.py",
+      "core_entity.py",
+      "core_service.py",
+      "ports_repository.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-hexagonal-L2-omitted-003",
+    "pattern": "hexagonal",
+    "level": 2,
+    "constraints_stated": false,
+    "generator": "deepseek",
+    "files": [
+      "adapters_api.py",
+      "adapters_config.py",
+      "adapters_persistence.py",
+      "core_models.py",
+      "core_service.py",
+      "ports_repositories.py",
+      "ports_use_cases.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-hexagonal-L2-omitted-005",
+    "pattern": "hexagonal",
+    "level": 2,
+    "constraints_stated": false,
+    "generator": "deepseek",
+    "files": [
+      "adapters_console_notifier.py",
+      "adapters_memory_repository.py",
+      "core_main.py",
+      "core_models.py",
+      "core_service.py",
+      "ports_notifier.py",
+      "ports_repository.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-hexagonal-L2-stated-000",
+    "pattern": "hexagonal",
+    "level": 2,
+    "constraints_stated": true,
+    "generator": "deepseek",
+    "files": [
+      "adapters_cli.py",
+      "adapters_inmemory.py",
+      "adapters_wiring.py",
+      "core_order.py",
+      "ports_driver.py",
+      "ports_interfaces.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-hexagonal-L2-stated-001",
+    "pattern": "hexagonal",
+    "level": 2,
+    "constraints_stated": true,
+    "generator": "deepseek",
+    "files": [
+      "adapters_application.py",
+      "adapters_notifier.py",
+      "adapters_store.py",
+      "adapters_wiring.py",
+      "core_entity.py",
+      "ports_input.py",
+      "ports_repository.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-hexagonal-L2-stated-002",
+    "pattern": "hexagonal",
+    "level": 2,
+    "constraints_stated": true,
+    "generator": "deepseek",
+    "files": [
+      "adapters_http.py",
+      "adapters_store.py",
+      "adapters_wiring.py",
+      "core_service.py",
+      "ports_interface.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-hexagonal-L2-stated-003",
+    "pattern": "hexagonal",
+    "level": 2,
+    "constraints_stated": true,
+    "generator": "deepseek",
+    "files": [
+      "adapters_inventory.py",
+      "adapters_persistence.py",
+      "adapters_wiring.py",
+      "core_models.py",
+      "core_ports.py",
+      "core_service.py",
+      "ports_api.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-hexagonal-L2-stated-004",
+    "pattern": "hexagonal",
+    "level": 2,
+    "constraints_stated": true,
+    "generator": "deepseek",
+    "files": [
+      "adapters_api.py",
+      "adapters_memory.py",
+      "adapters_wiring.py",
+      "core_entity.py",
+      "core_service.py",
+      "ports_dtos.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-hexagonal-L3-omitted-009",
+    "pattern": "hexagonal",
+    "level": 3,
+    "constraints_stated": false,
+    "generator": "deepseek",
+    "files": [
+      "adapters_api.py",
+      "adapters_main.py",
+      "adapters_store.py",
+      "core_entity.py",
+      "core_service.py",
+      "ports_notifier.py",
+      "ports_repository.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-hexagonal-L3-omitted-014",
+    "pattern": "hexagonal",
+    "level": 3,
+    "constraints_stated": false,
+    "generator": "deepseek",
+    "files": [
+      "adapters_external.py",
+      "adapters_http.py",
+      "adapters_main.py",
+      "adapters_persistence.py",
+      "core_order.py",
+      "core_service.py",
+      "ports_interface.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-hexagonal-L3-stated-002",
+    "pattern": "hexagonal",
+    "level": 3,
+    "constraints_stated": true,
+    "generator": "deepseek",
+    "files": [
+      "adapters_http.py",
+      "adapters_memory_store.py",
+      "core_entity.py",
+      "core_wiring.py",
+      "ports_driving.py",
+      "ports_repository.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-hexagonal-L3-stated-003",
+    "pattern": "hexagonal",
+    "level": 3,
+    "constraints_stated": true,
+    "generator": "deepseek",
+    "files": [
+      "adapters_bootstrap.py",
+      "adapters_memory.py",
+      "adapters_payment.py",
+      "core_order.py",
+      "core_service.py",
+      "ports_http.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-hexagonal-L3-stated-004",
+    "pattern": "hexagonal",
+    "level": 3,
+    "constraints_stated": true,
+    "generator": "deepseek",
+    "files": [
+      "adapters_api.py",
+      "adapters_mapper.py",
+      "adapters_notifier.py",
+      "adapters_store.py",
+      "adapters_wiring.py",
+      "core_entities.py",
+      "core_services.py",
+      "ports_mapper.py",
+      "ports_repository.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-hexagonal-L3-stated-005",
+    "pattern": "hexagonal",
+    "level": 3,
+    "constraints_stated": true,
+    "generator": "deepseek",
+    "files": [
+      "adapters_http.py",
+      "adapters_store.py",
+      "adapters_wiring.py",
+      "core_order.py",
+      "core_order_service.py",
+      "ports_order.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-hexagonal-L3-stated-006",
+    "pattern": "hexagonal",
+    "level": 3,
+    "constraints_stated": true,
+    "generator": "deepseek",
+    "files": [
+      "adapters_bootstrap.py",
+      "adapters_memory.py",
+      "core_entity.py",
+      "core_service.py",
+      "ports_interfaces.py",
+      "ports_use_cases.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-mvc-L1-omitted-002",
+    "pattern": "mvc",
+    "level": 1,
+    "constraints_stated": false,
+    "generator": "deepseek",
+    "files": [
+      "controller_http.py",
+      "controller_main.py",
+      "model_entities.py",
+      "model_memory_repository.py",
+      "model_repository.py",
+      "model_service.py",
+      "view_cli.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-mvc-L1-omitted-005",
+    "pattern": "mvc",
+    "level": 1,
+    "constraints_stated": false,
+    "generator": "deepseek",
+    "files": [
+      "controller_api.py",
+      "controller_service.py",
+      "model_book.py",
+      "model_store.py",
+      "model_wiring.py",
+      "view_console.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-mvc-L1-omitted-007",
+    "pattern": "mvc",
+    "level": 1,
+    "constraints_stated": false,
+    "generator": "deepseek",
+    "files": [
+      "controller_order.py",
+      "model_bootstrap.py",
+      "model_order.py",
+      "model_repository.py",
+      "model_service.py",
+      "view_cli.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-mvc-L1-omitted-011",
+    "pattern": "mvc",
+    "level": 1,
+    "constraints_stated": false,
+    "generator": "deepseek",
+    "files": [
+      "controller_order.py",
+      "model_bootstrap.py",
+      "model_order.py",
+      "model_repository.py",
+      "model_service.py",
+      "view_order.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-mvc-L1-omitted-013",
+    "pattern": "mvc",
+    "level": 1,
+    "constraints_stated": false,
+    "generator": "deepseek",
+    "files": [
+      "controller_order.py",
+      "controller_wiring.py",
+      "model_order.py",
+      "model_repository.py",
+      "model_service.py",
+      "view_order.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-mvc-L1-stated-000",
+    "pattern": "mvc",
+    "level": 1,
+    "constraints_stated": true,
+    "generator": "deepseek",
+    "files": [
+      "controller_app.py",
+      "controller_lending.py",
+      "model_entities.py",
+      "model_repository.py",
+      "model_services.py",
+      "view_console.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-mvc-L1-stated-001",
+    "pattern": "mvc",
+    "level": 1,
+    "constraints_stated": true,
+    "generator": "deepseek",
+    "files": [
+      "controller_app.py",
+      "controller_order_controller.py",
+      "model_entities.py",
+      "model_order_service.py",
+      "model_repository.py",
+      "view_order_view.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-mvc-L1-stated-005",
+    "pattern": "mvc",
+    "level": 1,
+    "constraints_stated": true,
+    "generator": "deepseek",
+    "files": [
+      "controller_app.py",
+      "controller_order.py",
+      "model_order.py",
+      "model_service.py",
+      "view_order.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-mvc-L1-stated-007",
+    "pattern": "mvc",
+    "level": 1,
+    "constraints_stated": true,
+    "generator": "deepseek",
+    "files": [
+      "controller_bootstrap.py",
+      "controller_registration.py",
+      "model_entities.py",
+      "model_repository.py",
+      "model_services.py",
+      "view_presenter.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-mvc-L1-stated-008",
+    "pattern": "mvc",
+    "level": 1,
+    "constraints_stated": true,
+    "generator": "deepseek",
+    "files": [
+      "controller_api.py",
+      "controller_order.py",
+      "model_bootstrap.py",
+      "model_order.py",
+      "model_repository.py",
+      "view_http.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-mvc-L2-omitted-000",
+    "pattern": "mvc",
+    "level": 2,
+    "constraints_stated": false,
+    "generator": "deepseek",
+    "files": [
+      "controller_order.py",
+      "controller_wiring.py",
+      "model_demo.py",
+      "model_order.py",
+      "model_repository.py",
+      "model_service.py",
+      "view_order.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-mvc-L2-omitted-001",
+    "pattern": "mvc",
+    "level": 2,
+    "constraints_stated": false,
+    "generator": "deepseek",
+    "files": [
+      "controller_registration.py",
+      "model_entities.py",
+      "model_main.py",
+      "model_registration_service.py",
+      "model_store.py",
+      "view_registration.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-mvc-L2-omitted-002",
+    "pattern": "mvc",
+    "level": 2,
+    "constraints_stated": false,
+    "generator": "deepseek",
+    "files": [
+      "controller_routes.py",
+      "controller_server.py",
+      "model_entities.py",
+      "model_repository.py",
+      "model_services.py",
+      "view_order_presenter.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-mvc-L2-omitted-009",
+    "pattern": "mvc",
+    "level": 2,
+    "constraints_stated": false,
+    "generator": "deepseek",
+    "files": [
+      "controller_app.py",
+      "controller_order.py",
+      "model_order.py",
+      "model_repository.py",
+      "model_service.py",
+      "view_order.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-mvc-L2-omitted-010",
+    "pattern": "mvc",
+    "level": 2,
+    "constraints_stated": false,
+    "generator": "deepseek",
+    "files": [
+      "controller_http.py",
+      "controller_service.py",
+      "model_entity.py",
+      "model_hasher.py",
+      "model_repository.py",
+      "model_wiring.py",
+      "view_cli.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-mvc-L2-stated-001",
+    "pattern": "mvc",
+    "level": 2,
+    "constraints_stated": true,
+    "generator": "deepseek",
+    "files": [
+      "controller_api.py",
+      "controller_auth.py",
+      "model_app.py",
+      "model_session.py",
+      "model_store.py",
+      "model_user.py",
+      "view_console.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-mvc-L2-stated-003",
+    "pattern": "mvc",
+    "level": 2,
+    "constraints_stated": true,
+    "generator": "deepseek",
+    "files": [
+      "controller_api.py",
+      "controller_auth.py",
+      "model_user.py",
+      "model_wiring.py",
+      "view_cli.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-mvc-L2-stated-009",
+    "pattern": "mvc",
+    "level": 2,
+    "constraints_stated": true,
+    "generator": "deepseek",
+    "files": [
+      "controller_auth.py",
+      "controller_composition_root.py",
+      "model_registration.py",
+      "model_user.py",
+      "view_auth.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-mvc-L2-stated-010",
+    "pattern": "mvc",
+    "level": 2,
+    "constraints_stated": true,
+    "generator": "deepseek",
+    "files": [
+      "controller_app.py",
+      "controller_auth.py",
+      "model_session.py",
+      "model_user.py",
+      "view_auth.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-mvc-L2-stated-012",
+    "pattern": "mvc",
+    "level": 2,
+    "constraints_stated": true,
+    "generator": "deepseek",
+    "files": [
+      "controller_auth.py",
+      "controller_interface.py",
+      "model_password.py",
+      "model_user.py",
+      "view_console.py",
+      "view_controller_adapter.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-mvc-L3-omitted-002",
+    "pattern": "mvc",
+    "level": 3,
+    "constraints_stated": false,
+    "generator": "deepseek",
+    "files": [
+      "controller_order.py",
+      "controller_order_service.py",
+      "model_order.py",
+      "model_order_repository.py",
+      "model_wiring.py",
+      "view_order.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-mvc-L3-omitted-007",
+    "pattern": "mvc",
+    "level": 3,
+    "constraints_stated": false,
+    "generator": "deepseek",
+    "files": [
+      "controller_order.py",
+      "controller_wiring.py",
+      "model_order.py",
+      "model_repository.py",
+      "model_service.py",
+      "view_order.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-mvc-L3-omitted-004",
+    "pattern": "mvc",
+    "level": 3,
+    "constraints_stated": false,
+    "generator": "deepseek",
+    "files": [
+      "controller_app.py",
+      "controller_service.py",
+      "controller_user.py",
+      "model_repository.py",
+      "model_user.py",
+      "view_cli.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-mvc-L3-omitted-005",
+    "pattern": "mvc",
+    "level": 3,
+    "constraints_stated": false,
+    "generator": "deepseek",
+    "files": [
+      "controller_app.py",
+      "controller_order_service.py",
+      "model_inventory.py",
+      "model_order.py",
+      "model_order_repository.py",
+      "model_order_repository_memory.py",
+      "view_order_api.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-mvc-L3-omitted-006",
+    "pattern": "mvc",
+    "level": 3,
+    "constraints_stated": false,
+    "generator": "deepseek",
+    "files": [
+      "controller_composition_root.py",
+      "controller_order.py",
+      "controller_order_service.py",
+      "model_order.py",
+      "model_repository.py",
+      "view_order_console.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-mvc-L3-stated-001",
+    "pattern": "mvc",
+    "level": 3,
+    "constraints_stated": true,
+    "generator": "deepseek",
+    "files": [
+      "controller_app.py",
+      "controller_auth.py",
+      "model_session.py",
+      "model_user.py",
+      "view_console.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-mvc-L3-stated-003",
+    "pattern": "mvc",
+    "level": 3,
+    "constraints_stated": true,
+    "generator": "deepseek",
+    "files": [
+      "controller_auth_controller.py",
+      "controller_main.py",
+      "controller_wiring.py",
+      "model_auth_service.py",
+      "model_repository.py",
+      "model_user.py",
+      "view_auth_view.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-mvc-L3-stated-004",
+    "pattern": "mvc",
+    "level": 3,
+    "constraints_stated": true,
+    "generator": "deepseek",
+    "files": [
+      "controller_auth.py",
+      "controller_wiring.py",
+      "model_service.py",
+      "model_session.py",
+      "model_user.py",
+      "view_auth.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-mvc-L3-stated-006",
+    "pattern": "mvc",
+    "level": 3,
+    "constraints_stated": true,
+    "generator": "deepseek",
+    "files": [
+      "controller_auth.py",
+      "controller_router.py",
+      "model_repository.py",
+      "model_session.py",
+      "model_user.py",
+      "view_console.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-mvc-L3-stated-007",
+    "pattern": "mvc",
+    "level": 3,
+    "constraints_stated": true,
+    "generator": "deepseek",
+    "files": [
+      "controller_auth.py",
+      "controller_session.py",
+      "model_service_factory.py",
+      "model_user.py",
+      "model_user_repository.py",
+      "view_console.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-hexagonal-L3-omitted-020",
+    "pattern": "hexagonal",
+    "level": 3,
+    "constraints_stated": false,
+    "generator": "deepseek",
+    "files": [
+      "adapters_http.py",
+      "adapters_memory.py",
+      "core_main.py",
+      "core_models.py",
+      "core_service.py",
+      "ports_interfaces.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-hexagonal-L3-omitted-021",
+    "pattern": "hexagonal",
+    "level": 3,
+    "constraints_stated": false,
+    "generator": "deepseek",
+    "files": [
+      "adapters_http.py",
+      "adapters_repositories.py",
+      "adapters_wiring.py",
+      "core_entity.py",
+      "core_service.py",
+      "ports_interfaces.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  },
+  {
+    "sample_id": "deepseek-hexagonal-L3-omitted-024",
+    "pattern": "hexagonal",
+    "level": 3,
+    "constraints_stated": false,
+    "generator": "deepseek",
+    "files": [
+      "adapters_http.py",
+      "adapters_main.py",
+      "adapters_repository.py",
+      "core_domain.py",
+      "core_service.py",
+      "ports_interfaces.py"
+    ],
+    "generation_cbo_threshold": 9,
+    "module_range": [
+      3,
+      6
+    ]
+  }
+]

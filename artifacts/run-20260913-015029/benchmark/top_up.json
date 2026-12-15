@@ -1,0 +1,16 @@
+{
+  "date": "2026-09-25",
+  "cell": "deepseek-hexagonal-L3-omitted",
+  "frozen_before": 2,
+  "accepted": 3,
+  "new_sample_ids": [
+    "deepseek-hexagonal-L3-omitted-020",
+    "deepseek-hexagonal-L3-omitted-021",
+    "deepseek-hexagonal-L3-omitted-024"
+  ],
+  "attempts": 10,
+  "prior_attempts": 15,
+  "extended_budget": 30,
+  "spend_usd": 0.0227,
+  "reason": "pre-registered 15-attempt budget exhausted with 2 accepted; budget extended post hoc for this cell only, same prompt, same intake rule, same generator (disclosed in section 3.4)"
+}

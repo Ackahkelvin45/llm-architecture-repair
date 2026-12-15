@@ -1,0 +1,1077 @@
+{
+ "n": 34,
+ "guard_valid": 30,
+ "edge_valid": 6,
+ "planner_valid": 30,
+ "per_attempt_valid": 86,
+ "attempts": 102,
+ "checker_clean_attempts": 98,
+ "valid_in_all_3": 24,
+ "valid_in_any": 32,
+ "rounds": {
+  "3": 24,
+  "1": 48,
+  "2": 30
+ },
+ "mean_rounds": 1.7647058823529411,
+ "failed_reasons_in_invalid_attempts": {
+  "checker": 4,
+  "no_root_laundering": 9,
+  "roles_kept": 4
+ },
+ "oracle_valid_attempts": {
+  "same": 58,
+  "n/a": 21,
+  "differs": 7
+ },
+ "lines_median_valid": 52.5,
+ "by_k": {
+  "3": "6/7",
+  "4": "16/18",
+  "5": "7/8",
+  "6": "1/1"
+ },
+ "H1_guard_vs_edge": {
+  "a_only": 24,
+  "b_only": 0,
+  "p": 1.1920928955078125e-07
+ },
+ "planner_vs_guard": {
+  "a_only": 3,
+  "b_only": 3,
+  "p": 1.0
+ },
+ "planner_only": [
+  "multi-002-claude-clean_architecture-L2-stated-002",
+  "multi-005-claude-clean_architecture-L3-stated-000",
+  "multi-006-claude-clean_architecture-L3-stated-001"
+ ],
+ "guard_only": [
+  "multi-009-claude-clean_architecture-L3-stated-004",
+  "multi-022-deepseek-clean_architecture-L2-stated-005",
+  "multi-024-deepseek-clean_architecture-L3-stated-004"
+ ],
+ "cost_usd": 0.626,
+ "rows": [
+  {
+   "sample_id": "multi-000-claude-clean_architecture-L2-stated-000",
+   "k": 4,
+   "repeats": [
+    {
+     "valid": false,
+     "z3": false,
+     "rounds": 3,
+     "lines": 72,
+     "oracle": "n/a"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 1,
+     "lines": 65,
+     "oracle": "same"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 1,
+     "lines": 22,
+     "oracle": "same"
+    }
+   ],
+   "guard": true,
+   "edge": false,
+   "planner": true
+  },
+  {
+   "sample_id": "multi-001-claude-clean_architecture-L2-stated-001",
+   "k": 5,
+   "repeats": [
+    {
+     "valid": false,
+     "z3": false,
+     "rounds": 3,
+     "lines": 76,
+     "oracle": "n/a"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 1,
+     "lines": 18,
+     "oracle": "same"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 2,
+     "lines": 76,
+     "oracle": "same"
+    }
+   ],
+   "guard": true,
+   "edge": true,
+   "planner": true
+  },
+  {
+   "sample_id": "multi-002-claude-clean_architecture-L2-stated-002",
+   "k": 4,
+   "repeats": [
+    {
+     "valid": false,
+     "z3": true,
+     "rounds": 3,
+     "lines": 284,
+     "oracle": "n/a"
+    },
+    {
+     "valid": false,
+     "z3": true,
+     "rounds": 3,
+     "lines": 185,
+     "oracle": "n/a"
+    },
+    {
+     "valid": false,
+     "z3": true,
+     "rounds": 3,
+     "lines": 118,
+     "oracle": "n/a"
+    }
+   ],
+   "guard": false,
+   "edge": false,
+   "planner": true
+  },
+  {
+   "sample_id": "multi-003-claude-clean_architecture-L2-stated-003",
+   "k": 4,
+   "repeats": [
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 2,
+     "lines": 46,
+     "oracle": "same"
+    },
+    {
+     "valid": false,
+     "z3": false,
+     "rounds": 3,
+     "lines": 113,
+     "oracle": "n/a"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 1,
+     "lines": 44,
+     "oracle": "same"
+    }
+   ],
+   "guard": true,
+   "edge": false,
+   "planner": true
+  },
+  {
+   "sample_id": "multi-004-claude-clean_architecture-L2-stated-004",
+   "k": 4,
+   "repeats": [
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 1,
+     "lines": 34,
+     "oracle": "same"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 1,
+     "lines": 29,
+     "oracle": "same"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 3,
+     "lines": 73,
+     "oracle": "same"
+    }
+   ],
+   "guard": true,
+   "edge": true,
+   "planner": true
+  },
+  {
+   "sample_id": "multi-005-claude-clean_architecture-L3-stated-000",
+   "k": 5,
+   "repeats": [
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 1,
+     "lines": 48,
+     "oracle": "n/a"
+    },
+    {
+     "valid": false,
+     "z3": true,
+     "rounds": 3,
+     "lines": 78,
+     "oracle": "n/a"
+    },
+    {
+     "valid": false,
+     "z3": true,
+     "rounds": 3,
+     "lines": 57,
+     "oracle": "n/a"
+    }
+   ],
+   "guard": false,
+   "edge": false,
+   "planner": true
+  },
+  {
+   "sample_id": "multi-006-claude-clean_architecture-L3-stated-001",
+   "k": 4,
+   "repeats": [
+    {
+     "valid": false,
+     "z3": true,
+     "rounds": 3,
+     "lines": 181,
+     "oracle": "n/a"
+    },
+    {
+     "valid": false,
+     "z3": true,
+     "rounds": 3,
+     "lines": 146,
+     "oracle": "n/a"
+    },
+    {
+     "valid": false,
+     "z3": true,
+     "rounds": 3,
+     "lines": 98,
+     "oracle": "n/a"
+    }
+   ],
+   "guard": false,
+   "edge": false,
+   "planner": true
+  },
+  {
+   "sample_id": "multi-007-claude-clean_architecture-L3-stated-002",
+   "k": 4,
+   "repeats": [
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 1,
+     "lines": 55,
+     "oracle": "same"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 2,
+     "lines": 37,
+     "oracle": "same"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 2,
+     "lines": 97,
+     "oracle": "same"
+    }
+   ],
+   "guard": true,
+   "edge": false,
+   "planner": true
+  },
+  {
+   "sample_id": "multi-008-claude-clean_architecture-L3-stated-003",
+   "k": 4,
+   "repeats": [
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 1,
+     "lines": 44,
+     "oracle": "same"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 1,
+     "lines": 30,
+     "oracle": "same"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 1,
+     "lines": 20,
+     "oracle": "same"
+    }
+   ],
+   "guard": true,
+   "edge": false,
+   "planner": true
+  },
+  {
+   "sample_id": "multi-009-claude-clean_architecture-L3-stated-004",
+   "k": 4,
+   "repeats": [
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 1,
+     "lines": 21,
+     "oracle": "same"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 3,
+     "lines": 25,
+     "oracle": "same"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 1,
+     "lines": 19,
+     "oracle": "same"
+    }
+   ],
+   "guard": true,
+   "edge": true,
+   "planner": false
+  },
+  {
+   "sample_id": "multi-010-claude-mvc-L2-stated-000",
+   "k": 3,
+   "repeats": [
+    {
+     "valid": false,
+     "z3": true,
+     "rounds": 3,
+     "lines": 77,
+     "oracle": "n/a"
+    },
+    {
+     "valid": false,
+     "z3": true,
+     "rounds": 3,
+     "lines": 117,
+     "oracle": "n/a"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 2,
+     "lines": 41,
+     "oracle": "same"
+    }
+   ],
+   "guard": false,
+   "edge": false,
+   "planner": false
+  },
+  {
+   "sample_id": "multi-011-claude-mvc-L2-stated-002",
+   "k": 5,
+   "repeats": [
+    {
+     "valid": false,
+     "z3": true,
+     "rounds": 3,
+     "lines": 197,
+     "oracle": "n/a"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 2,
+     "lines": 34,
+     "oracle": "same"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 1,
+     "lines": 24,
+     "oracle": "same"
+    }
+   ],
+   "guard": true,
+   "edge": false,
+   "planner": true
+  },
+  {
+   "sample_id": "multi-012-claude-mvc-L2-stated-004",
+   "k": 3,
+   "repeats": [
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 2,
+     "lines": 40,
+     "oracle": "same"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 1,
+     "lines": 18,
+     "oracle": "same"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 3,
+     "lines": 103,
+     "oracle": "same"
+    }
+   ],
+   "guard": true,
+   "edge": false,
+   "planner": true
+  },
+  {
+   "sample_id": "multi-013-claude-mvc-L3-stated-000",
+   "k": 5,
+   "repeats": [
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 1,
+     "lines": 52,
+     "oracle": "n/a"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 2,
+     "lines": 60,
+     "oracle": "n/a"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 2,
+     "lines": 89,
+     "oracle": "n/a"
+    }
+   ],
+   "guard": true,
+   "edge": false,
+   "planner": true
+  },
+  {
+   "sample_id": "multi-014-claude-mvc-L3-stated-001",
+   "k": 4,
+   "repeats": [
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 1,
+     "lines": 52,
+     "oracle": "same"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 1,
+     "lines": 21,
+     "oracle": "same"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 1,
+     "lines": 74,
+     "oracle": "differs"
+    }
+   ],
+   "guard": true,
+   "edge": false,
+   "planner": true
+  },
+  {
+   "sample_id": "multi-015-claude-mvc-L3-stated-002",
+   "k": 3,
+   "repeats": [
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 1,
+     "lines": 83,
+     "oracle": "n/a"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 1,
+     "lines": 139,
+     "oracle": "n/a"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 1,
+     "lines": 120,
+     "oracle": "n/a"
+    }
+   ],
+   "guard": true,
+   "edge": false,
+   "planner": true
+  },
+  {
+   "sample_id": "multi-016-claude-mvc-L3-stated-004",
+   "k": 3,
+   "repeats": [
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 2,
+     "lines": 63,
+     "oracle": "n/a"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 2,
+     "lines": 39,
+     "oracle": "n/a"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 2,
+     "lines": 97,
+     "oracle": "n/a"
+    }
+   ],
+   "guard": true,
+   "edge": false,
+   "planner": true
+  },
+  {
+   "sample_id": "multi-017-claude-mvc-L3-stated-005",
+   "k": 3,
+   "repeats": [
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 1,
+     "lines": 99,
+     "oracle": "same"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 1,
+     "lines": 101,
+     "oracle": "same"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 2,
+     "lines": 48,
+     "oracle": "same"
+    }
+   ],
+   "guard": true,
+   "edge": false,
+   "planner": true
+  },
+  {
+   "sample_id": "multi-018-deepseek-clean_architecture-L2-stated-000",
+   "k": 6,
+   "repeats": [
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 1,
+     "lines": 30,
+     "oracle": "same"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 1,
+     "lines": 14,
+     "oracle": "same"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 2,
+     "lines": 48,
+     "oracle": "same"
+    }
+   ],
+   "guard": true,
+   "edge": false,
+   "planner": true
+  },
+  {
+   "sample_id": "multi-019-deepseek-clean_architecture-L2-stated-001",
+   "k": 4,
+   "repeats": [
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 1,
+     "lines": 59,
+     "oracle": "same"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 1,
+     "lines": 46,
+     "oracle": "same"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 1,
+     "lines": 57,
+     "oracle": "same"
+    }
+   ],
+   "guard": true,
+   "edge": false,
+   "planner": true
+  },
+  {
+   "sample_id": "multi-020-deepseek-clean_architecture-L2-stated-003",
+   "k": 4,
+   "repeats": [
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 1,
+     "lines": 19,
+     "oracle": "same"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 1,
+     "lines": 16,
+     "oracle": "same"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 2,
+     "lines": 78,
+     "oracle": "same"
+    }
+   ],
+   "guard": true,
+   "edge": false,
+   "planner": true
+  },
+  {
+   "sample_id": "multi-021-deepseek-clean_architecture-L2-stated-004",
+   "k": 4,
+   "repeats": [
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 2,
+     "lines": 55,
+     "oracle": "same"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 1,
+     "lines": 52,
+     "oracle": "same"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 2,
+     "lines": 68,
+     "oracle": "same"
+    }
+   ],
+   "guard": true,
+   "edge": true,
+   "planner": true
+  },
+  {
+   "sample_id": "multi-022-deepseek-clean_architecture-L2-stated-005",
+   "k": 4,
+   "repeats": [
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 2,
+     "lines": 90,
+     "oracle": "same"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 1,
+     "lines": 46,
+     "oracle": "same"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 2,
+     "lines": 34,
+     "oracle": "same"
+    }
+   ],
+   "guard": true,
+   "edge": false,
+   "planner": false
+  },
+  {
+   "sample_id": "multi-023-deepseek-clean_architecture-L3-stated-001",
+   "k": 5,
+   "repeats": [
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 2,
+     "lines": 42,
+     "oracle": "n/a"
+    },
+    {
+     "valid": false,
+     "z3": false,
+     "rounds": 3,
+     "lines": 89,
+     "oracle": "n/a"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 2,
+     "lines": 58,
+     "oracle": "n/a"
+    }
+   ],
+   "guard": true,
+   "edge": false,
+   "planner": true
+  },
+  {
+   "sample_id": "multi-024-deepseek-clean_architecture-L3-stated-004",
+   "k": 4,
+   "repeats": [
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 1,
+     "lines": 66,
+     "oracle": "same"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 3,
+     "lines": 90,
+     "oracle": "same"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 2,
+     "lines": 81,
+     "oracle": "same"
+    }
+   ],
+   "guard": true,
+   "edge": false,
+   "planner": false
+  },
+  {
+   "sample_id": "multi-025-deepseek-clean_architecture-L3-stated-005",
+   "k": 5,
+   "repeats": [
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 1,
+     "lines": 44,
+     "oracle": "same"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 1,
+     "lines": 109,
+     "oracle": "same"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 2,
+     "lines": 76,
+     "oracle": "same"
+    }
+   ],
+   "guard": true,
+   "edge": true,
+   "planner": true
+  },
+  {
+   "sample_id": "multi-026-deepseek-clean_architecture-L3-stated-009",
+   "k": 4,
+   "repeats": [
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 2,
+     "lines": 136,
+     "oracle": "same"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 1,
+     "lines": 53,
+     "oracle": "same"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 3,
+     "lines": 61,
+     "oracle": "same"
+    }
+   ],
+   "guard": true,
+   "edge": false,
+   "planner": true
+  },
+  {
+   "sample_id": "multi-027-deepseek-clean_architecture-L3-stated-008",
+   "k": 4,
+   "repeats": [
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 1,
+     "lines": 134,
+     "oracle": "same"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 1,
+     "lines": 28,
+     "oracle": "same"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 1,
+     "lines": 27,
+     "oracle": "same"
+    }
+   ],
+   "guard": true,
+   "edge": true,
+   "planner": true
+  },
+  {
+   "sample_id": "multi-028-deepseek-mvc-L2-stated-009",
+   "k": 5,
+   "repeats": [
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 1,
+     "lines": 23,
+     "oracle": "differs"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 1,
+     "lines": 30,
+     "oracle": "differs"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 1,
+     "lines": 73,
+     "oracle": "differs"
+    }
+   ],
+   "guard": true,
+   "edge": false,
+   "planner": true
+  },
+  {
+   "sample_id": "multi-029-deepseek-mvc-L2-stated-010",
+   "k": 3,
+   "repeats": [
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 1,
+     "lines": 69,
+     "oracle": "n/a"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 1,
+     "lines": 54,
+     "oracle": "n/a"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 1,
+     "lines": 40,
+     "oracle": "n/a"
+    }
+   ],
+   "guard": true,
+   "edge": false,
+   "planner": true
+  },
+  {
+   "sample_id": "multi-030-deepseek-mvc-L3-stated-001",
+   "k": 5,
+   "repeats": [
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 3,
+     "lines": 50,
+     "oracle": "same"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 2,
+     "lines": 29,
+     "oracle": "same"
+    },
+    {
+     "valid": false,
+     "z3": true,
+     "rounds": 3,
+     "lines": 59,
+     "oracle": "n/a"
+    }
+   ],
+   "guard": true,
+   "edge": false,
+   "planner": true
+  },
+  {
+   "sample_id": "multi-031-deepseek-mvc-L3-stated-004",
+   "k": 4,
+   "repeats": [
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 1,
+     "lines": 56,
+     "oracle": "n/a"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 2,
+     "lines": 38,
+     "oracle": "n/a"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 2,
+     "lines": 64,
+     "oracle": "n/a"
+    }
+   ],
+   "guard": true,
+   "edge": false,
+   "planner": true
+  },
+  {
+   "sample_id": "multi-032-deepseek-mvc-L3-stated-006",
+   "k": 3,
+   "repeats": [
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 1,
+     "lines": 68,
+     "oracle": "n/a"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 2,
+     "lines": 74,
+     "oracle": "n/a"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 2,
+     "lines": 85,
+     "oracle": "n/a"
+    }
+   ],
+   "guard": true,
+   "edge": false,
+   "planner": true
+  },
+  {
+   "sample_id": "multi-033-deepseek-mvc-L3-stated-007",
+   "k": 4,
+   "repeats": [
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 2,
+     "lines": 85,
+     "oracle": "differs"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 3,
+     "lines": 85,
+     "oracle": "differs"
+    },
+    {
+     "valid": true,
+     "z3": true,
+     "rounds": 3,
+     "lines": 79,
+     "oracle": "differs"
+    }
+   ],
+   "guard": true,
+   "edge": false,
+   "planner": true
+  }
+ ]
+}
