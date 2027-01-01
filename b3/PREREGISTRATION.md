@@ -144,6 +144,7 @@ Fill in during the run. Each entry: date, what, why, commit, and whether it touc
 | 2027-01-01 | Generation halted at $7.20 with 61 Claude-only programs, 17 violators | Budget guard at the pre-set $8 ceiling; no top-up (§2) | this commit | No |
 | 2027-01-01 | `b3` option in `scripts/run_planner_eval.py` and `scripts/score_rq4.py` (read/write under `b3/`; thesis infeasible table left out of the B3 summary) | Scorers only knew the thesis folders | this commit | No (harness paths only; scoring logic unchanged) |
 | 2027-01-01 | `--b3` switch in `scripts/guard_granularity.py` and `scripts/entry_coverage.py` | Secondary analyses only knew the thesis sets | this commit | No (harness paths only) |
+| 2027-01-01 | Executor **v2** port generation (`execute(..., v2=True)`), opt-in; v1 stays the default | mypy found v1 Protocols rarely type-check (§15) | this commit | **Yes, executor**, but opt-in: every B3 and thesis number above uses v1 and reproduces unchanged. v2 is reported only as a post-hoc improvement, never as the B3 result |
 | | | | | |
 
 ## 10. Harness changes made before the freeze (2027-01-01)
@@ -238,3 +239,18 @@ median 0.64 of function and method definitions (IQR 0.57–0.82), 1 program belo
 7 programs with an INVERT add one `arg-type` error each: the generated Protocol declares members as writable
 attributes (`login: Callable[..., Any]`), which a method cannot satisfy. Runtime behaviour is unaffected (oracle same
 on 17/17). Thesis sets: `results/mypy-planner.md`.
+
+### 15a. Executor v2 (post-hoc, not the B3 result)
+
+v2 declares Port members as read-only properties mirroring D's public surface and retypes overriding signatures in
+C's subclasses. Same plans, same validity: valid repairs, fidelity and oracle are identical to v1 on every set.
+
+| set | valid v1 / v2 | no new mypy errors v1 → v2 | INVERT programs clean v1 → v2 |
+|---|---|---|---|
+| natural | 56 / 56 | 22 → 28 of 57 | 4 → 10 of 39 |
+| multi | 30 / 30 | 27 → 32 of 34 | 27 → 32 of 34 |
+| B3 | 17 / 17 | 13 → 17 of 17 | 3 → 7 of 7 |
+
+Remaining natural errors are a limit of the template, not a bug: once a port method returns `UserPort`, core code
+typed with the concrete `User` rejects it (35 `assignment`/`return-value` errors). Fixing that needs generics or casts
+in untouched code. Files: `results/mypy-planner-v2.md`, `b3/results/mypy-planner-b3-v2.md`.

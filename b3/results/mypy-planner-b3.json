@@ -4,6 +4,9 @@
   "sample_id": "claude-clean_architecture-L1-omitted-011",
   "inverts": 0,
   "moves": 1,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 3,
   "errors_after": 3,
   "introduced": []
@@ -13,6 +16,9 @@
   "sample_id": "claude-clean_architecture-L2-omitted-003",
   "inverts": 0,
   "moves": 1,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 1,
   "errors_after": 1,
   "introduced": []
@@ -22,6 +28,9 @@
   "sample_id": "claude-clean_architecture-L2-omitted-004",
   "inverts": 0,
   "moves": 1,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 0,
   "introduced": []
@@ -31,6 +40,9 @@
   "sample_id": "claude-clean_architecture-L2-omitted-007",
   "inverts": 0,
   "moves": 1,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 0,
   "introduced": []
@@ -40,6 +52,9 @@
   "sample_id": "claude-clean_architecture-L2-omitted-009",
   "inverts": 0,
   "moves": 1,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 0,
   "introduced": []
@@ -49,6 +64,9 @@
   "sample_id": "claude-clean_architecture-L2-omitted-012",
   "inverts": 0,
   "moves": 1,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 0,
   "introduced": []
@@ -58,6 +76,9 @@
   "sample_id": "claude-clean_architecture-L3-omitted-005",
   "inverts": 0,
   "moves": 1,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 0,
   "introduced": []
@@ -67,6 +88,9 @@
   "sample_id": "claude-clean_architecture-L3-omitted-007",
   "inverts": 0,
   "moves": 1,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 0,
   "introduced": []
@@ -76,6 +100,9 @@
   "sample_id": "claude-clean_architecture-L3-omitted-011",
   "inverts": 0,
   "moves": 1,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 1,
   "errors_after": 1,
   "introduced": []
@@ -85,6 +112,9 @@
   "sample_id": "claude-clean_architecture-L3-omitted-012",
   "inverts": 0,
   "moves": 1,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 0,
   "introduced": []
@@ -94,6 +124,9 @@
   "sample_id": "claude-mvc-L2-stated-005",
   "inverts": 1,
   "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 1,
   "errors_after": 2,
   "introduced": [
@@ -109,6 +142,9 @@
   "sample_id": "claude-mvc-L2-stated-006",
   "inverts": 1,
   "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 0,
   "introduced": []
@@ -118,6 +154,9 @@
   "sample_id": "claude-mvc-L2-stated-008",
   "inverts": 1,
   "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 1,
   "errors_after": 1,
   "introduced": []
@@ -127,6 +166,9 @@
   "sample_id": "claude-mvc-L3-omitted-001",
   "inverts": 1,
   "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 1,
   "introduced": [
@@ -142,6 +184,9 @@
   "sample_id": "claude-mvc-L3-stated-004",
   "inverts": 1,
   "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 1,
   "introduced": [
@@ -157,6 +202,9 @@
   "sample_id": "claude-mvc-L3-stated-007",
   "inverts": 1,
   "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 0,
   "introduced": []
@@ -166,6 +214,9 @@
   "sample_id": "claude-mvc-L3-stated-009",
   "inverts": 1,
   "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 1,
   "errors_after": 2,
   "introduced": [

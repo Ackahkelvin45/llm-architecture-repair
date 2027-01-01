@@ -4,6 +4,9 @@
   "sample_id": "claude-clean_architecture-L1-omitted-000",
   "inverts": 0,
   "moves": 1,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 0,
   "introduced": []
@@ -13,6 +16,9 @@
   "sample_id": "claude-clean_architecture-L1-omitted-001",
   "inverts": 1,
   "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 2,
   "introduced": [
@@ -33,6 +39,9 @@
   "sample_id": "claude-clean_architecture-L1-omitted-002",
   "inverts": 0,
   "moves": 1,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 0,
   "introduced": []
@@ -42,6 +51,9 @@
   "sample_id": "claude-clean_architecture-L1-omitted-003",
   "inverts": 0,
   "moves": 1,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 0,
   "introduced": []
@@ -51,6 +63,9 @@
   "sample_id": "claude-clean_architecture-L1-omitted-004",
   "inverts": 0,
   "moves": 1,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 0,
   "introduced": []
@@ -60,6 +75,9 @@
   "sample_id": "claude-clean_architecture-L2-omitted-000",
   "inverts": 0,
   "moves": 1,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 0,
   "introduced": []
@@ -69,6 +87,9 @@
   "sample_id": "claude-clean_architecture-L2-omitted-001",
   "inverts": 0,
   "moves": 1,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 0,
   "introduced": []
@@ -78,6 +99,9 @@
   "sample_id": "claude-clean_architecture-L2-omitted-002",
   "inverts": 0,
   "moves": 1,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 0,
   "introduced": []
@@ -87,6 +111,9 @@
   "sample_id": "claude-clean_architecture-L2-omitted-003",
   "inverts": 0,
   "moves": 1,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 3,
   "errors_after": 3,
   "introduced": []
@@ -96,6 +123,9 @@
   "sample_id": "claude-clean_architecture-L2-omitted-004",
   "inverts": 2,
   "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 5,
   "errors_after": 7,
   "introduced": [
@@ -116,6 +146,9 @@
   "sample_id": "claude-clean_architecture-L3-omitted-000",
   "inverts": 0,
   "moves": 1,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 0,
   "introduced": []
@@ -125,6 +158,9 @@
   "sample_id": "claude-clean_architecture-L3-omitted-001",
   "inverts": 0,
   "moves": 1,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 0,
   "introduced": []
@@ -134,6 +170,9 @@
   "sample_id": "claude-clean_architecture-L3-omitted-002",
   "inverts": 0,
   "moves": 1,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 0,
   "introduced": []
@@ -143,6 +182,9 @@
   "sample_id": "claude-clean_architecture-L3-omitted-003",
   "inverts": 0,
   "moves": 1,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 0,
   "introduced": []
@@ -152,6 +194,9 @@
   "sample_id": "claude-clean_architecture-L3-omitted-004",
   "inverts": 0,
   "moves": 1,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 0,
   "introduced": []
@@ -161,6 +206,9 @@
   "sample_id": "claude-hexagonal-L1-omitted-000",
   "inverts": 3,
   "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 2,
   "introduced": [
@@ -181,6 +229,9 @@
   "sample_id": "claude-hexagonal-L1-omitted-001",
   "inverts": 2,
   "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 2,
   "introduced": [
@@ -201,6 +252,9 @@
   "sample_id": "claude-hexagonal-L1-omitted-002",
   "inverts": 3,
   "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 6,
   "introduced": [
@@ -241,6 +295,9 @@
   "sample_id": "claude-hexagonal-L1-omitted-004",
   "inverts": 3,
   "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 5,
   "errors_after": 16,
   "introduced": [
@@ -301,6 +358,9 @@
   "sample_id": "claude-hexagonal-L2-omitted-000",
   "inverts": 2,
   "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 2,
   "introduced": [
@@ -321,6 +381,9 @@
   "sample_id": "claude-hexagonal-L2-omitted-001",
   "inverts": 2,
   "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 6,
   "introduced": [
@@ -361,6 +424,9 @@
   "sample_id": "claude-hexagonal-L2-omitted-002",
   "inverts": 2,
   "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 2,
   "errors_after": 4,
   "introduced": [
@@ -381,6 +447,9 @@
   "sample_id": "claude-hexagonal-L2-omitted-003",
   "inverts": 3,
   "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 3,
   "errors_after": 5,
   "introduced": [
@@ -401,6 +470,9 @@
   "sample_id": "claude-hexagonal-L2-omitted-004",
   "inverts": 1,
   "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 2,
   "errors_after": 3,
   "introduced": [
@@ -416,6 +488,9 @@
   "sample_id": "claude-hexagonal-L3-omitted-000",
   "inverts": 2,
   "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 5,
   "introduced": [
@@ -451,6 +526,9 @@
   "sample_id": "claude-hexagonal-L3-omitted-001",
   "inverts": 1,
   "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 4,
   "errors_after": 3,
   "introduced": [
@@ -466,6 +544,9 @@
   "sample_id": "claude-hexagonal-L3-omitted-002",
   "inverts": 2,
   "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 6,
   "errors_after": 9,
   "introduced": [
@@ -491,6 +572,9 @@
   "sample_id": "claude-hexagonal-L3-omitted-003",
   "inverts": 1,
   "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 5,
   "errors_after": 6,
   "introduced": [
@@ -506,6 +590,9 @@
   "sample_id": "claude-hexagonal-L3-omitted-004",
   "inverts": 2,
   "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 7,
   "introduced": [
@@ -551,6 +638,9 @@
   "sample_id": "claude-mvc-L2-stated-003",
   "inverts": 1,
   "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 1,
   "introduced": [
@@ -566,6 +656,9 @@
   "sample_id": "claude-mvc-L2-stated-005",
   "inverts": 1,
   "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": false,
   "errors_before": 0,
   "errors_after": 0,
   "introduced": []
@@ -575,6 +668,9 @@
   "sample_id": "claude-mvc-L3-omitted-003",
   "inverts": 1,
   "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 2,
   "errors_after": 3,
   "introduced": [
@@ -590,6 +686,9 @@
   "sample_id": "deepseek-clean_architecture-L1-omitted-001",
   "inverts": 2,
   "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 4,
   "introduced": [
@@ -620,6 +719,9 @@
   "sample_id": "deepseek-clean_architecture-L1-omitted-003",
   "inverts": 0,
   "moves": 1,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 0,
   "introduced": []
@@ -629,6 +731,9 @@
   "sample_id": "deepseek-clean_architecture-L2-omitted-000",
   "inverts": 0,
   "moves": 1,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 0,
   "introduced": []
@@ -638,6 +743,9 @@
   "sample_id": "deepseek-clean_architecture-L2-omitted-004",
   "inverts": 0,
   "moves": 1,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 0,
   "introduced": []
@@ -647,6 +755,9 @@
   "sample_id": "deepseek-clean_architecture-L2-omitted-006",
   "inverts": 1,
   "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 3,
   "errors_after": 5,
   "introduced": [
@@ -667,6 +778,9 @@
   "sample_id": "deepseek-hexagonal-L1-omitted-007",
   "inverts": 1,
   "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 3,
   "errors_after": 10,
   "introduced": [
@@ -712,6 +826,9 @@
   "sample_id": "deepseek-hexagonal-L1-omitted-011",
   "inverts": 1,
   "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 5,
   "introduced": [
@@ -737,6 +854,9 @@
   "sample_id": "deepseek-hexagonal-L2-omitted-000",
   "inverts": 3,
   "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 9,
   "introduced": [
@@ -792,6 +912,9 @@
   "sample_id": "deepseek-hexagonal-L2-omitted-001",
   "inverts": 2,
   "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 9,
   "introduced": [
@@ -837,6 +960,9 @@
   "sample_id": "deepseek-hexagonal-L2-omitted-003",
   "inverts": 4,
   "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 10,
   "introduced": [
@@ -897,6 +1023,9 @@
   "sample_id": "deepseek-hexagonal-L2-omitted-005",
   "inverts": 2,
   "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 1,
   "errors_after": 8,
   "introduced": [
@@ -942,6 +1071,9 @@
   "sample_id": "deepseek-hexagonal-L3-omitted-009",
   "inverts": 1,
   "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 1,
   "errors_after": 8,
   "introduced": [
@@ -987,6 +1119,9 @@
   "sample_id": "deepseek-hexagonal-L3-omitted-014",
   "inverts": 1,
   "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 3,
   "introduced": [
@@ -1012,6 +1147,9 @@
   "sample_id": "deepseek-hexagonal-L3-stated-002",
   "inverts": 1,
   "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 1,
   "errors_after": 2,
   "introduced": [
@@ -1032,6 +1170,9 @@
   "sample_id": "deepseek-hexagonal-L3-stated-003",
   "inverts": 1,
   "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 0,
   "introduced": []
@@ -1041,6 +1182,9 @@
   "sample_id": "deepseek-hexagonal-L3-stated-006",
   "inverts": 3,
   "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 0,
   "introduced": []
@@ -1050,6 +1194,9 @@
   "sample_id": "deepseek-mvc-L1-omitted-011",
   "inverts": 1,
   "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 1,
   "errors_after": 5,
   "introduced": [
@@ -1070,6 +1217,9 @@
   "sample_id": "deepseek-mvc-L2-omitted-000",
   "inverts": 1,
   "moves": 1,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 2,
   "introduced": [
@@ -1085,6 +1235,9 @@
   "sample_id": "deepseek-mvc-L2-omitted-009",
   "inverts": 2,
   "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 2,
   "introduced": [
@@ -1105,6 +1258,9 @@
   "sample_id": "deepseek-mvc-L2-stated-001",
   "inverts": 0,
   "moves": 1,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 3,
   "errors_after": 3,
   "introduced": []
@@ -1114,6 +1270,9 @@
   "sample_id": "deepseek-mvc-L2-stated-012",
   "inverts": 0,
   "moves": 2,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 1,
   "errors_after": 1,
   "introduced": []
@@ -1123,6 +1282,9 @@
   "sample_id": "deepseek-mvc-L3-omitted-005",
   "inverts": 1,
   "moves": 0,
+  "valid": false,
+  "fidelity": false,
+  "oracle_same": false,
   "errors_before": 0,
   "errors_after": 0,
   "introduced": []
@@ -1132,6 +1294,9 @@
   "sample_id": "deepseek-mvc-L3-stated-003",
   "inverts": 1,
   "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 2,
   "errors_after": 3,
   "introduced": [
@@ -1147,6 +1312,9 @@
   "sample_id": "deepseek-hexagonal-L3-omitted-020",
   "inverts": 2,
   "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 6,
   "introduced": [
@@ -1187,6 +1355,9 @@
   "sample_id": "deepseek-hexagonal-L3-omitted-024",
   "inverts": 1,
   "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 3,
   "introduced": [
@@ -1212,6 +1383,9 @@
   "sample_id": "multi-000-claude-clean_architecture-L2-stated-000",
   "inverts": 5,
   "moves": 3,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 0,
   "introduced": []
@@ -1221,6 +1395,9 @@
   "sample_id": "multi-001-claude-clean_architecture-L2-stated-001",
   "inverts": 4,
   "moves": 3,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 2,
   "errors_after": 2,
   "introduced": []
@@ -1230,6 +1407,9 @@
   "sample_id": "multi-002-claude-clean_architecture-L2-stated-002",
   "inverts": 4,
   "moves": 3,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 0,
   "introduced": []
@@ -1239,6 +1419,9 @@
   "sample_id": "multi-003-claude-clean_architecture-L2-stated-003",
   "inverts": 5,
   "moves": 2,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 0,
   "introduced": []
@@ -1248,6 +1431,9 @@
   "sample_id": "multi-004-claude-clean_architecture-L2-stated-004",
   "inverts": 1,
   "moves": 3,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 2,
   "errors_after": 2,
   "introduced": []
@@ -1257,6 +1443,9 @@
   "sample_id": "multi-005-claude-clean_architecture-L3-stated-000",
   "inverts": 4,
   "moves": 2,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": false,
   "errors_before": 3,
   "errors_after": 3,
   "introduced": []
@@ -1266,6 +1455,9 @@
   "sample_id": "multi-006-claude-clean_architecture-L3-stated-001",
   "inverts": 5,
   "moves": 3,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 0,
   "introduced": []
@@ -1275,6 +1467,9 @@
   "sample_id": "multi-007-claude-clean_architecture-L3-stated-002",
   "inverts": 5,
   "moves": 2,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 1,
   "introduced": [
@@ -1290,6 +1485,9 @@
   "sample_id": "multi-008-claude-clean_architecture-L3-stated-003",
   "inverts": 2,
   "moves": 3,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 0,
   "introduced": []
@@ -1299,6 +1497,9 @@
   "sample_id": "multi-009-claude-clean_architecture-L3-stated-004",
   "inverts": 3,
   "moves": 3,
+  "valid": false,
+  "fidelity": true,
+  "oracle_same": false,
   "errors_before": 0,
   "errors_after": 0,
   "introduced": []
@@ -1308,6 +1509,9 @@
   "sample_id": "multi-010-claude-mvc-L2-stated-000",
   "inverts": 2,
   "moves": 2,
+  "valid": false,
+  "fidelity": false,
+  "oracle_same": false,
   "errors_before": 0,
   "errors_after": 1,
   "introduced": [
@@ -1323,6 +1527,9 @@
   "sample_id": "multi-011-claude-mvc-L2-stated-002",
   "inverts": 5,
   "moves": 3,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 1,
   "introduced": [
@@ -1338,6 +1545,9 @@
   "sample_id": "multi-012-claude-mvc-L2-stated-004",
   "inverts": 2,
   "moves": 2,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 1,
   "errors_after": 2,
   "introduced": [
@@ -1358,6 +1568,9 @@
   "sample_id": "multi-013-claude-mvc-L3-stated-000",
   "inverts": 4,
   "moves": 3,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": false,
   "errors_before": 0,
   "errors_after": 0,
   "introduced": []
@@ -1367,6 +1580,9 @@
   "sample_id": "multi-014-claude-mvc-L3-stated-001",
   "inverts": 2,
   "moves": 3,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 1,
   "errors_after": 1,
   "introduced": []
@@ -1376,6 +1592,9 @@
   "sample_id": "multi-015-claude-mvc-L3-stated-002",
   "inverts": 5,
   "moves": 3,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": false,
   "errors_before": 0,
   "errors_after": 0,
   "introduced": []
@@ -1385,6 +1604,9 @@
   "sample_id": "multi-016-claude-mvc-L3-stated-004",
   "inverts": 2,
   "moves": 2,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": false,
   "errors_before": 0,
   "errors_after": 0,
   "introduced": []
@@ -1394,6 +1616,9 @@
   "sample_id": "multi-017-claude-mvc-L3-stated-005",
   "inverts": 6,
   "moves": 3,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 0,
   "introduced": []
@@ -1403,6 +1628,9 @@
   "sample_id": "multi-018-deepseek-clean_architecture-L2-stated-000",
   "inverts": 4,
   "moves": 2,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 0,
   "introduced": []
@@ -1412,6 +1640,9 @@
   "sample_id": "multi-019-deepseek-clean_architecture-L2-stated-001",
   "inverts": 2,
   "moves": 3,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 1,
   "errors_after": 2,
   "introduced": [
@@ -1427,6 +1658,9 @@
   "sample_id": "multi-020-deepseek-clean_architecture-L2-stated-003",
   "inverts": 4,
   "moves": 2,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 0,
   "introduced": []
@@ -1436,6 +1670,9 @@
   "sample_id": "multi-021-deepseek-clean_architecture-L2-stated-004",
   "inverts": 1,
   "moves": 2,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 0,
   "introduced": []
@@ -1445,6 +1682,9 @@
   "sample_id": "multi-022-deepseek-clean_architecture-L2-stated-005",
   "inverts": 1,
   "moves": 3,
+  "valid": false,
+  "fidelity": false,
+  "oracle_same": false,
   "errors_before": 0,
   "errors_after": 0,
   "introduced": []
@@ -1454,6 +1694,9 @@
   "sample_id": "multi-023-deepseek-clean_architecture-L3-stated-001",
   "inverts": 4,
   "moves": 3,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": false,
   "errors_before": 2,
   "errors_after": 2,
   "introduced": []
@@ -1463,6 +1706,9 @@
   "sample_id": "multi-024-deepseek-clean_architecture-L3-stated-004",
   "inverts": 1,
   "moves": 2,
+  "valid": false,
+  "fidelity": false,
+  "oracle_same": false,
   "errors_before": 0,
   "errors_after": 0,
   "introduced": []
@@ -1472,6 +1718,9 @@
   "sample_id": "multi-025-deepseek-clean_architecture-L3-stated-005",
   "inverts": 4,
   "moves": 2,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 1,
   "errors_after": 1,
   "introduced": []
@@ -1481,6 +1730,9 @@
   "sample_id": "multi-026-deepseek-clean_architecture-L3-stated-009",
   "inverts": 2,
   "moves": 3,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 0,
   "introduced": []
@@ -1490,6 +1742,9 @@
   "sample_id": "multi-027-deepseek-clean_architecture-L3-stated-008",
   "inverts": 5,
   "moves": 4,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 1,
   "introduced": [
@@ -1505,6 +1760,9 @@
   "sample_id": "multi-028-deepseek-mvc-L2-stated-009",
   "inverts": 5,
   "moves": 2,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 5,
   "errors_after": 5,
   "introduced": []
@@ -1514,6 +1772,9 @@
   "sample_id": "multi-029-deepseek-mvc-L2-stated-010",
   "inverts": 2,
   "moves": 3,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": false,
   "errors_before": 1,
   "errors_after": 3,
   "introduced": [
@@ -1534,6 +1795,9 @@
   "sample_id": "multi-030-deepseek-mvc-L3-stated-001",
   "inverts": 5,
   "moves": 2,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 0,
   "introduced": []
@@ -1543,6 +1807,9 @@
   "sample_id": "multi-031-deepseek-mvc-L3-stated-004",
   "inverts": 4,
   "moves": 3,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": false,
   "errors_before": 0,
   "errors_after": 0,
   "introduced": []
@@ -1552,6 +1819,9 @@
   "sample_id": "multi-032-deepseek-mvc-L3-stated-006",
   "inverts": 2,
   "moves": 3,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": false,
   "errors_before": 0,
   "errors_after": 0,
   "introduced": []
@@ -1561,6 +1831,9 @@
   "sample_id": "multi-033-deepseek-mvc-L3-stated-007",
   "inverts": 2,
   "moves": 2,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
   "errors_before": 0,
   "errors_after": 0,
   "introduced": []

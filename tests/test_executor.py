@@ -110,6 +110,30 @@ def test_invert_annotation_only():
     assert r.valid and r.fidelity and all(r.preservation.values()) and imports_cleanly(r.sources)
 
 
+
+def test_invert_v2_read_only_port_and_retyped_override():
+    """v2: the port mirrors D as read-only properties, and a subclass overriding C's
+    renamed method takes the port too, so mypy accepts it (v1 fails both)."""
+    from mypy import api
+    ports = ('from core_domain import User\n\n\nclass UserRepoPort:\n    """Port."""\n\n'
+             '    def save(self, user: User) -> None:\n        raise NotImplementedError\n')
+    adapter = ('from core_domain import User\nfrom ports_repo import UserRepoPort\n\n\nclass MemRepo(UserRepoPort):\n'
+               '    def save(self, user: User) -> None:\n        print(user.name, user.greet())\n')
+    core = ('class User:\n    """User."""\n\n    def __init__(self, name: str) -> None:\n        self.name = name\n\n'
+            '    def greet(self) -> str:\n        return "hi " + self.name\n')
+    src = {"ports_repo.py": ports, "core_domain.py": core, "adapters_repo.py": adapter}
+    s = Sample("t", "hexagonal", 1, True, "t", src)
+    p, _ = plan_sample(s)
+    r = execute(src, p, s.pattern, s.level, v2=True)
+    assert r.failed == [] and r.valid and r.fidelity and all(r.preservation.values()) and imports_cleanly(r.sources)
+    assert "def greet(self) -> Callable[..., Any]: ..." in r.sources["ports_repo.py"]
+    assert "user: UserPort" in r.sources["adapters_repo.py"]
+    with tempfile.TemporaryDirectory() as tmp:
+        for f, t in r.sources.items():
+            Path(tmp, f).write_text(t)
+        out, _, code = api.run([tmp, "--check-untyped-defs", "--no-incremental", "--explicit-package-bases"])
+    assert code == 0, out
+
 def test_invert_unsupported_shape_is_recorded_not_applied():
     src = {
         "application_service.py": SERVICE.replace("        self.repo = InfrastructureRepo()\n        self.prefix = prefix\n",

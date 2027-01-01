@@ -1,0 +1,1365 @@
+[
+ {
+  "set": "natural",
+  "sample_id": "claude-clean_architecture-L1-omitted-000",
+  "inverts": 0,
+  "moves": 1,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-clean_architecture-L1-omitted-001",
+  "inverts": 1,
+  "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 0,
+  "errors_after": 1,
+  "introduced": [
+   {
+    "code": "arg-type",
+    "message": "Argument 1 to \"UserRegistrationService\" has incompatible type \"InMemoryUserRepositoryPort\"; expected \"UserRepository\"",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-clean_architecture-L1-omitted-002",
+  "inverts": 0,
+  "moves": 1,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-clean_architecture-L1-omitted-003",
+  "inverts": 0,
+  "moves": 1,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-clean_architecture-L1-omitted-004",
+  "inverts": 0,
+  "moves": 1,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-clean_architecture-L2-omitted-000",
+  "inverts": 0,
+  "moves": 1,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-clean_architecture-L2-omitted-001",
+  "inverts": 0,
+  "moves": 1,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-clean_architecture-L2-omitted-002",
+  "inverts": 0,
+  "moves": 1,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-clean_architecture-L2-omitted-003",
+  "inverts": 0,
+  "moves": 1,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 3,
+  "errors_after": 3,
+  "introduced": []
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-clean_architecture-L2-omitted-004",
+  "inverts": 2,
+  "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 5,
+  "errors_after": 5,
+  "introduced": []
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-clean_architecture-L3-omitted-000",
+  "inverts": 0,
+  "moves": 1,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-clean_architecture-L3-omitted-001",
+  "inverts": 0,
+  "moves": 1,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-clean_architecture-L3-omitted-002",
+  "inverts": 0,
+  "moves": 1,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-clean_architecture-L3-omitted-003",
+  "inverts": 0,
+  "moves": 1,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-clean_architecture-L3-omitted-004",
+  "inverts": 0,
+  "moves": 1,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-hexagonal-L1-omitted-000",
+  "inverts": 3,
+  "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 0,
+  "errors_after": 1,
+  "introduced": [
+   {
+    "code": "assignment",
+    "message": "Incompatible types in assignment (expression has type \"UserPort\", target has type \"User\")",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-hexagonal-L1-omitted-001",
+  "inverts": 2,
+  "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 0,
+  "errors_after": 1,
+  "introduced": [
+   {
+    "code": "assignment",
+    "message": "Incompatible types in assignment (expression has type \"UserPort\", target has type \"User\")",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-hexagonal-L1-omitted-002",
+  "inverts": 3,
+  "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 0,
+  "errors_after": 1,
+  "introduced": [
+   {
+    "code": "assignment",
+    "message": "Incompatible types in assignment (expression has type \"UserPort\", target has type \"User\")",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-hexagonal-L1-omitted-004",
+  "inverts": 3,
+  "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 5,
+  "errors_after": 6,
+  "introduced": [
+   {
+    "code": "return-value",
+    "message": "Incompatible return value type (got \"UserPort\", expected \"User\")",
+    "count": 1
+   },
+   {
+    "code": "return-value",
+    "message": "Incompatible return value type (got \"None\", expected \"UserPort\")",
+    "count": 1
+   },
+   {
+    "code": "return-value",
+    "message": "Incompatible return value type (got \"Any | None\", expected \"UserPort\")",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-hexagonal-L2-omitted-000",
+  "inverts": 2,
+  "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 0,
+  "errors_after": 1,
+  "introduced": [
+   {
+    "code": "assignment",
+    "message": "Incompatible types in assignment (expression has type \"UserPort\", target has type \"User\")",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-hexagonal-L2-omitted-001",
+  "inverts": 2,
+  "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 0,
+  "errors_after": 2,
+  "introduced": [
+   {
+    "code": "return-value",
+    "message": "Incompatible return value type (got \"UserPort\", expected \"User\")",
+    "count": 1
+   },
+   {
+    "code": "assignment",
+    "message": "Incompatible types in assignment (expression has type \"UserPort\", target has type \"User\")",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-hexagonal-L2-omitted-002",
+  "inverts": 2,
+  "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 2,
+  "errors_after": 2,
+  "introduced": [
+   {
+    "code": "return-value",
+    "message": "Incompatible return value type (got \"Any | None\", expected \"UserPort\")",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-hexagonal-L2-omitted-003",
+  "inverts": 3,
+  "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 3,
+  "errors_after": 4,
+  "introduced": [
+   {
+    "code": "assignment",
+    "message": "Incompatible types in assignment (expression has type \"UserPort\", target has type \"User\")",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-hexagonal-L2-omitted-004",
+  "inverts": 1,
+  "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 2,
+  "errors_after": 2,
+  "introduced": [
+   {
+    "code": "return-value",
+    "message": "Incompatible return value type (got \"Any | None\", expected \"UserPort\")",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-hexagonal-L3-omitted-000",
+  "inverts": 2,
+  "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 0,
+  "errors_after": 1,
+  "introduced": [
+   {
+    "code": "assignment",
+    "message": "Incompatible types in assignment (expression has type \"UserPort\", target has type \"User\")",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-hexagonal-L3-omitted-001",
+  "inverts": 1,
+  "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 4,
+  "errors_after": 5,
+  "introduced": [
+   {
+    "code": "assignment",
+    "message": "Incompatible types in assignment (expression has type \"UserPort\", target has type \"User\")",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Return type \"UserPort | None\" of \"find_by_username\" incompatible with return type \"UserPort\" in supertype \"ports_repository.UserRepositoryPort\"",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Return type \"UserPort | None\" of \"find_by_email\" incompatible with return type \"UserPort\" in supertype \"ports_repository.UserRepositoryPort\"",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-hexagonal-L3-omitted-002",
+  "inverts": 2,
+  "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 6,
+  "errors_after": 7,
+  "introduced": [
+   {
+    "code": "return-value",
+    "message": "Incompatible return value type (got \"UserPort\", expected \"User\")",
+    "count": 1
+   },
+   {
+    "code": "return-value",
+    "message": "Incompatible return value type (got \"Any | None\", expected \"UserPort\")",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-hexagonal-L3-omitted-003",
+  "inverts": 1,
+  "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 5,
+  "errors_after": 5,
+  "introduced": [
+   {
+    "code": "return-value",
+    "message": "Incompatible return value type (got \"Any | None\", expected \"UserPort\")",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-hexagonal-L3-omitted-004",
+  "inverts": 2,
+  "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 0,
+  "errors_after": 2,
+  "introduced": [
+   {
+    "code": "return-value",
+    "message": "Incompatible return value type (got \"UserPort\", expected \"User\")",
+    "count": 1
+   },
+   {
+    "code": "assignment",
+    "message": "Incompatible types in assignment (expression has type \"UserPort\", target has type \"User\")",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-mvc-L2-stated-003",
+  "inverts": 1,
+  "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-mvc-L2-stated-005",
+  "inverts": 1,
+  "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": false,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-mvc-L3-omitted-003",
+  "inverts": 1,
+  "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 2,
+  "errors_after": 2,
+  "introduced": []
+ },
+ {
+  "set": "natural",
+  "sample_id": "deepseek-clean_architecture-L1-omitted-001",
+  "inverts": 2,
+  "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 0,
+  "errors_after": 2,
+  "introduced": [
+   {
+    "code": "arg-type",
+    "message": "Argument 1 to \"OrderPlacementService\" has incompatible type \"InMemoryOrderRepositoryPort\"; expected \"OrderRepository\"",
+    "count": 1
+   },
+   {
+    "code": "arg-type",
+    "message": "Argument 2 to \"OrderPlacementService\" has incompatible type \"FakePaymentGatewayPort\"; expected \"PaymentGateway\"",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "deepseek-clean_architecture-L1-omitted-003",
+  "inverts": 0,
+  "moves": 1,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "natural",
+  "sample_id": "deepseek-clean_architecture-L2-omitted-000",
+  "inverts": 0,
+  "moves": 1,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "natural",
+  "sample_id": "deepseek-clean_architecture-L2-omitted-004",
+  "inverts": 0,
+  "moves": 1,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "natural",
+  "sample_id": "deepseek-clean_architecture-L2-omitted-006",
+  "inverts": 1,
+  "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 3,
+  "errors_after": 4,
+  "introduced": [
+   {
+    "code": "arg-type",
+    "message": "Argument 1 to \"RegistrationService\" has incompatible type \"InMemoryUserStorePort\"; expected \"UserRepository\"",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "deepseek-hexagonal-L1-omitted-007",
+  "inverts": 1,
+  "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 3,
+  "errors_after": 4,
+  "introduced": [
+   {
+    "code": "assignment",
+    "message": "Incompatible types in assignment (expression has type \"OrderPort\", target has type \"Order\")",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "deepseek-hexagonal-L1-omitted-011",
+  "inverts": 1,
+  "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 0,
+  "errors_after": 2,
+  "introduced": [
+   {
+    "code": "return-value",
+    "message": "Incompatible return value type (got \"OrderPort\", expected \"Order\")",
+    "count": 1
+   },
+   {
+    "code": "arg-type",
+    "message": "Argument 1 to \"OrderPlacementService\" has incompatible type \"InMemoryOrderRepository\"; expected \"OrderRepositoryPort\"",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "deepseek-hexagonal-L2-omitted-000",
+  "inverts": 3,
+  "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 0,
+  "errors_after": 1,
+  "introduced": [
+   {
+    "code": "assignment",
+    "message": "Incompatible types in assignment (expression has type \"UserPort\", target has type \"User\")",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "deepseek-hexagonal-L2-omitted-001",
+  "inverts": 2,
+  "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 0,
+  "errors_after": 3,
+  "introduced": [
+   {
+    "code": "return-value",
+    "message": "Incompatible return value type (got \"OrderPort | None\", expected \"Order | None\")",
+    "count": 1
+   },
+   {
+    "code": "return-value",
+    "message": "Incompatible return value type (got \"OrderPort\", expected \"Order\")",
+    "count": 1
+   },
+   {
+    "code": "assignment",
+    "message": "Incompatible types in assignment (expression has type \"OrderPort\", target has type \"Order\")",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "deepseek-hexagonal-L2-omitted-003",
+  "inverts": 4,
+  "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 0,
+  "errors_after": 3,
+  "introduced": [
+   {
+    "code": "misc",
+    "message": "Property \"user_id\" defined in \"UserPort\" is read-only",
+    "count": 1
+   },
+   {
+    "code": "assignment",
+    "message": "Incompatible types in assignment (expression has type \"UserPort\", target has type \"User\")",
+    "count": 1
+   },
+   {
+    "code": "assignment",
+    "message": "Incompatible types in assignment (expression has type \"UserPort\", variable has type \"User\")",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "deepseek-hexagonal-L2-omitted-005",
+  "inverts": 2,
+  "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 1,
+  "errors_after": 4,
+  "introduced": [
+   {
+    "code": "return-value",
+    "message": "Incompatible return value type (got \"UserPort\", expected \"User\")",
+    "count": 1
+   },
+   {
+    "code": "return-value",
+    "message": "Incompatible return value type (got \"UserPort | None\", expected \"User | None\")",
+    "count": 1
+   },
+   {
+    "code": "assignment",
+    "message": "Incompatible types in assignment (expression has type \"UserPort\", target has type \"User\")",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "deepseek-hexagonal-L3-omitted-009",
+  "inverts": 1,
+  "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 1,
+  "errors_after": 3,
+  "introduced": [
+   {
+    "code": "return-value",
+    "message": "Incompatible return value type (got \"OrderPort\", expected \"Order\")",
+    "count": 1
+   },
+   {
+    "code": "assignment",
+    "message": "Incompatible types in assignment (expression has type \"OrderPort\", target has type \"Order\")",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "deepseek-hexagonal-L3-omitted-014",
+  "inverts": 1,
+  "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 0,
+  "errors_after": 1,
+  "introduced": [
+   {
+    "code": "assignment",
+    "message": "Incompatible types in assignment (expression has type \"OrderPort\", target has type \"Order\")",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "deepseek-hexagonal-L3-stated-002",
+  "inverts": 1,
+  "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 1,
+  "errors_after": 1,
+  "introduced": [
+   {
+    "code": "arg-type",
+    "message": "Argument 1 to \"OrderService\" has incompatible type \"OrderStorePort\"; expected \"OrderRepositoryProtocol\"",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "deepseek-hexagonal-L3-stated-003",
+  "inverts": 1,
+  "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "natural",
+  "sample_id": "deepseek-hexagonal-L3-stated-006",
+  "inverts": 3,
+  "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "natural",
+  "sample_id": "deepseek-mvc-L1-omitted-011",
+  "inverts": 1,
+  "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 1,
+  "errors_after": 1,
+  "introduced": [
+   {
+    "code": "arg-type",
+    "message": "Argument 1 to \"render_many\" of \"OrderView\" has incompatible type \"list[Order]\"; expected \"list[OrderPort]\"",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "deepseek-mvc-L2-omitted-000",
+  "inverts": 1,
+  "moves": 1,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "natural",
+  "sample_id": "deepseek-mvc-L2-omitted-009",
+  "inverts": 2,
+  "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "natural",
+  "sample_id": "deepseek-mvc-L2-stated-001",
+  "inverts": 0,
+  "moves": 1,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 3,
+  "errors_after": 3,
+  "introduced": []
+ },
+ {
+  "set": "natural",
+  "sample_id": "deepseek-mvc-L2-stated-012",
+  "inverts": 0,
+  "moves": 2,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 1,
+  "errors_after": 1,
+  "introduced": []
+ },
+ {
+  "set": "natural",
+  "sample_id": "deepseek-mvc-L3-omitted-005",
+  "inverts": 1,
+  "moves": 0,
+  "valid": false,
+  "fidelity": false,
+  "oracle_same": false,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "natural",
+  "sample_id": "deepseek-mvc-L3-stated-003",
+  "inverts": 1,
+  "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 2,
+  "errors_after": 2,
+  "introduced": []
+ },
+ {
+  "set": "natural",
+  "sample_id": "deepseek-hexagonal-L3-omitted-020",
+  "inverts": 2,
+  "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 0,
+  "errors_after": 2,
+  "introduced": [
+   {
+    "code": "arg-type",
+    "message": "Argument 1 to \"OrderLine\" has incompatible type \"ProductPort\"; expected \"Product\"",
+    "count": 1
+   },
+   {
+    "code": "assignment",
+    "message": "Incompatible types in assignment (expression has type \"OrderPort\", target has type \"Order\")",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "deepseek-hexagonal-L3-omitted-024",
+  "inverts": 1,
+  "moves": 0,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 0,
+  "errors_after": 1,
+  "introduced": [
+   {
+    "code": "assignment",
+    "message": "Incompatible types in assignment (expression has type \"OrderPort\", target has type \"Order\")",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-000-claude-clean_architecture-L2-stated-000",
+  "inverts": 5,
+  "moves": 3,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-001-claude-clean_architecture-L2-stated-001",
+  "inverts": 4,
+  "moves": 3,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 2,
+  "errors_after": 2,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-002-claude-clean_architecture-L2-stated-002",
+  "inverts": 4,
+  "moves": 3,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-003-claude-clean_architecture-L2-stated-003",
+  "inverts": 5,
+  "moves": 2,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-004-claude-clean_architecture-L2-stated-004",
+  "inverts": 1,
+  "moves": 3,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 2,
+  "errors_after": 2,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-005-claude-clean_architecture-L3-stated-000",
+  "inverts": 4,
+  "moves": 2,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": false,
+  "errors_before": 3,
+  "errors_after": 3,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-006-claude-clean_architecture-L3-stated-001",
+  "inverts": 5,
+  "moves": 3,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-007-claude-clean_architecture-L3-stated-002",
+  "inverts": 5,
+  "moves": 2,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-008-claude-clean_architecture-L3-stated-003",
+  "inverts": 2,
+  "moves": 3,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-009-claude-clean_architecture-L3-stated-004",
+  "inverts": 3,
+  "moves": 3,
+  "valid": false,
+  "fidelity": true,
+  "oracle_same": false,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-010-claude-mvc-L2-stated-000",
+  "inverts": 2,
+  "moves": 2,
+  "valid": false,
+  "fidelity": false,
+  "oracle_same": false,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-011-claude-mvc-L2-stated-002",
+  "inverts": 5,
+  "moves": 3,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-012-claude-mvc-L2-stated-004",
+  "inverts": 2,
+  "moves": 2,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 1,
+  "errors_after": 1,
+  "introduced": [
+   {
+    "code": "assignment",
+    "message": "Incompatible default for parameter \"auth_service\" (default has type \"None\", parameter has type \"AuthenticationServicePort\")",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-013-claude-mvc-L3-stated-000",
+  "inverts": 4,
+  "moves": 3,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": false,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-014-claude-mvc-L3-stated-001",
+  "inverts": 2,
+  "moves": 3,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 1,
+  "errors_after": 1,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-015-claude-mvc-L3-stated-002",
+  "inverts": 5,
+  "moves": 3,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": false,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-016-claude-mvc-L3-stated-004",
+  "inverts": 2,
+  "moves": 2,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": false,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-017-claude-mvc-L3-stated-005",
+  "inverts": 6,
+  "moves": 3,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-018-deepseek-clean_architecture-L2-stated-000",
+  "inverts": 4,
+  "moves": 2,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-019-deepseek-clean_architecture-L2-stated-001",
+  "inverts": 2,
+  "moves": 3,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 1,
+  "errors_after": 1,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-020-deepseek-clean_architecture-L2-stated-003",
+  "inverts": 4,
+  "moves": 2,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-021-deepseek-clean_architecture-L2-stated-004",
+  "inverts": 1,
+  "moves": 2,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-022-deepseek-clean_architecture-L2-stated-005",
+  "inverts": 1,
+  "moves": 3,
+  "valid": false,
+  "fidelity": false,
+  "oracle_same": false,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-023-deepseek-clean_architecture-L3-stated-001",
+  "inverts": 4,
+  "moves": 3,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": false,
+  "errors_before": 2,
+  "errors_after": 2,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-024-deepseek-clean_architecture-L3-stated-004",
+  "inverts": 1,
+  "moves": 2,
+  "valid": false,
+  "fidelity": false,
+  "oracle_same": false,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-025-deepseek-clean_architecture-L3-stated-005",
+  "inverts": 4,
+  "moves": 2,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 1,
+  "errors_after": 1,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-026-deepseek-clean_architecture-L3-stated-009",
+  "inverts": 2,
+  "moves": 3,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-027-deepseek-clean_architecture-L3-stated-008",
+  "inverts": 5,
+  "moves": 4,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-028-deepseek-mvc-L2-stated-009",
+  "inverts": 5,
+  "moves": 2,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 5,
+  "errors_after": 5,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-029-deepseek-mvc-L2-stated-010",
+  "inverts": 2,
+  "moves": 3,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": false,
+  "errors_before": 1,
+  "errors_after": 2,
+  "introduced": [
+   {
+    "code": "return-value",
+    "message": "Incompatible return value type (got \"SessionPort\", expected \"Session\")",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-030-deepseek-mvc-L3-stated-001",
+  "inverts": 5,
+  "moves": 2,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-031-deepseek-mvc-L3-stated-004",
+  "inverts": 4,
+  "moves": 3,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": false,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-032-deepseek-mvc-L3-stated-006",
+  "inverts": 2,
+  "moves": 3,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": false,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-033-deepseek-mvc-L3-stated-007",
+  "inverts": 2,
+  "moves": 2,
+  "valid": true,
+  "fidelity": true,
+  "oracle_same": true,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ }
+]

@@ -20,6 +20,14 @@ INVERT  a deterministic dependency-inversion template, no LLM. Supported
         Port members are declared as ``Callable``/``Any`` attributes, which
         is valid Protocol syntax and adds no stub method bodies.
 
+v2 (``execute(..., v2=True)``, 2027-01-01, after the B3 freeze; v1 stays the
+default so the thesis and B3 numbers reproduce). mypy showed v1 ports rarely
+type-check: a writable ``m: Callable`` member is not satisfied by a method,
+and renaming D to the port in C's signatures breaks every subclass that
+overrides them with D (Liskov). v2 declares every member as a read-only
+property, mirrors D's whole public surface (methods, properties, fields),
+and renames D to the port in the overriding signatures of C's subclasses.
+
 Fidelity: the role-level edges of the executed program must equal those
 the plan predicted, ignoring edges that leave a composition root (wiring a
 concrete D in the root is the sanctioned consequence of INVERT and is not
@@ -284,7 +292,7 @@ def _annotation_ids(cls: ast.ClassDef) -> set[int]:
     return ids
 
 
-def _members(cls: ast.ClassDef, holders: set[str], self_attrs: set[str], d_cls: ast.ClassDef | None) -> list[str]:
+def _members(cls: ast.ClassDef, holders: set[str], self_attrs: set[str], d_cls: ast.ClassDef | None, v2: bool = False) -> list[str]:
     """Protocol members C actually uses on D-typed names: methods as
     Callable attributes, data as Any."""
     used = set()
@@ -298,13 +306,65 @@ def _members(cls: ast.ClassDef, holders: set[str], self_attrs: set[str], d_cls: 
                 used.add(n.attr)
     methods = {n.name for n in (d_cls.body if d_cls else []) if isinstance(n, (ast.FunctionDef, ast.AsyncFunctionDef))}
     INVERT_STATS.append((len(used), len({m for m in methods if not m.startswith("_")})))  # (members used by C, D's public methods)
+    if v2:
+        return _members_v2(used, d_cls)
     if not used:  # annotation-only use: the port mirrors D's public surface instead of being empty
         used = {m for m in methods if not m.startswith("_")}
     return [f"    {m}: Callable[..., Any]" if m in methods else f"    {m}: Any" for m in sorted(used)]
 
 
+def _members_v2(used: set[str], d_cls: ast.ClassDef | None) -> list[str]:
+    """v2: D's public surface plus whatever C uses, each a read-only property
+    (a method satisfies ``Callable``, an attribute or property satisfies ``Any``)."""
+    meths, data = set(), set()
+    for n in (d_cls.body if d_cls else []):
+        if isinstance(n, (ast.FunctionDef, ast.AsyncFunctionDef)):
+            is_prop = any(isinstance(x, ast.Name) and x.id in ("property", "cached_property") for x in n.decorator_list)
+            (data if is_prop else meths).add(n.name)
+            if n.name == "__init__":
+                data |= {t.attr for a in ast.walk(n) if isinstance(a, (ast.Assign, ast.AnnAssign))
+                         for t in (a.targets if isinstance(a, ast.Assign) else [a.target])
+                         if isinstance(t, ast.Attribute) and isinstance(t.value, ast.Name) and t.value.id == "self"}
+        elif isinstance(n, ast.AnnAssign) and isinstance(n.target, ast.Name):
+            data.add(n.target.id)
+    names = used | {m for m in meths | data if not m.startswith("_")}
+    return [f"    @property\n    def {m}(self) -> {'Callable[..., Any]' if m in meths and m not in data else 'Any'}: ..."
+            for m in sorted(names)]
+
+
+def _retype_overrides(sources: dict[str, str], s_mod: str, c_name: str, c_methods: set[str],
+                      t_mod: str, d_name: str, port: str) -> None:
+    """v2: subclasses of C take the port in the signatures of the methods they
+    override, so the renamed base stays a valid supertype. Importing the port
+    from S adds no edge: a subclass already imports C from S."""
+    for mp in sorted(sources):
+        m = modname(mp)
+        k = _Text(sources[mp])
+        kb = _bindings(k.tree)
+        hits = []
+        for K in (n for n in ast.walk(k.tree) if isinstance(n, ast.ClassDef)):
+            if not any((m == s_mod and isinstance(b, ast.Name) and b.id == c_name) or _refs_to(b, s_mod, c_name, kb) for b in K.bases):
+                continue
+            for f in K.body:
+                if isinstance(f, (ast.FunctionDef, ast.AsyncFunctionDef)) and f.name in c_methods:
+                    anns = [a.annotation for a in ast.walk(f.args) if isinstance(a, ast.arg) and a.annotation] + ([f.returns] if f.returns else [])
+                    for a in anns:
+                        hits += _refs_to(a, t_mod, d_name, kb)
+                        if m == t_mod:
+                            hits += [x for x in ast.walk(a) if isinstance(x, ast.Name) and x.id == d_name]
+        if not hits:
+            continue
+        for h in {id(h): h for h in hits}.values():
+            k.replace(h, port)
+        k.apply()
+        if m != s_mod:
+            _ensure_import(k, s_mod, [port])
+            k.apply()
+        sources[mp] = k.text
+
+
 def _invert_one(sources: dict[str, str], pattern: str, roots: set[str],
-                c: Def, d: Def, log: list[str], ports: dict[tuple[str, str], str]) -> str | None:
+                c: Def, d: Def, log: list[str], ports: dict[tuple[str, str], str], v2: bool = False) -> str | None:
     """Apply one INVERT; return a failure reason or None. ``ports`` maps
     (source module, target class) to the Port class already created there."""
     (s_mod, c_name), (t_mod, d_name) = c, d
@@ -389,7 +449,9 @@ def _invert_one(sources: dict[str, str], pattern: str, roots: set[str],
     new_port = port is None
     if new_port:
         port = _port_name(t.tree, d_name)
-    members = _members(cls, holders, self_attrs, d_cls)
+    members = _members(cls, holders, self_attrs, d_cls, v2)
+    c_methods = {f.name for f in cls.body if isinstance(f, (ast.FunctionDef, ast.AsyncFunctionDef))}
+    renamed = any(id(h) in ann_ids for h in hits)
     for h in hits:
         if id(h) in ann_ids:
             t.replace(h, port)
@@ -417,7 +479,7 @@ def _invert_one(sources: dict[str, str], pattern: str, roots: set[str],
         ports[(s_mod, d_name)] = port
     t.apply()
     # typing imports, and drop the T import if nothing in S still uses D
-    need = ["Protocol"] + (["Any"] if any(": Any" in m or "Any]" in m for m in members) else []) \
+    need = ["Protocol"] + (["Any"] if any("Any" in m for m in members) else []) \
         + (["Callable"] if any("Callable" in m for m in members) else [])
     _ensure_import(t, "typing", need)
     t.apply()
@@ -438,6 +500,8 @@ def _invert_one(sources: dict[str, str], pattern: str, roots: set[str],
                     t.edits.append((*t.line_span(n), ""))
         t.apply()
     sources[sp] = t.text
+    if v2 and renamed:
+        _retype_overrides(sources, s_mod, c_name, c_methods, t_mod, d_name, port)
 
     # --- wire construction sites --------------------------------------------
     for _, var, ctor, _ in injections:
@@ -495,7 +559,7 @@ def _role_edges(graph, roots: set[str]) -> set[tuple[str, str]]:
             if a not in roots and b not in roots and graph.module_role(a) and graph.module_role(b)}
 
 
-def execute(sources: dict[str, str], p: Plan, pattern: str, level: int) -> ExecResult:
+def execute(sources: dict[str, str], p: Plan, pattern: str, level: int, v2: bool = False) -> ExecResult:
     log: list[str] = []
     before = dict(sources)
     out = dict(sources)
@@ -518,7 +582,7 @@ def execute(sources: dict[str, str], p: Plan, pattern: str, level: int) -> ExecR
     for c, d in p.inverts:
         trial, trial_ports = dict(out), dict(ports)
         try:
-            reason = _invert_one(trial, pattern, roots, c, d, log, trial_ports)
+            reason = _invert_one(trial, pattern, roots, c, d, log, trial_ports, v2)
         except Exception as exc:  # template bug: fail this op, keep going
             reason = f"{type(exc).__name__}: {exc}"
         if reason:
