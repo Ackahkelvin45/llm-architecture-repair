@@ -1,0 +1,1082 @@
+{
+  "exclusions": [
+    {
+      "sample_id": "claude-clean_architecture-L1-stated-003",
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-clean_architecture-L1-stated-004",
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-clean_architecture-L1-stated-005",
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-clean_architecture-L1-stated-006",
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-clean_architecture-L1-stated-008",
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-000",
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-001",
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-002",
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-003",
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-006",
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-008",
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-009",
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-010",
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-mvc-L1-stated-000",
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-mvc-L1-stated-001",
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-mvc-L1-stated-002",
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-mvc-L1-stated-003",
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-mvc-L1-stated-004",
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-mvc-L1-stated-005",
+      "issues": [
+        "main_app.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-mvc-L1-stated-006",
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-mvc-L1-stated-007",
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-mvc-L1-stated-009",
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-mvc-L1-stated-010",
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-mvc-L1-stated-012",
+      "issues": [
+        "main_app.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-mvc-L1-stated-013",
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-mvc-L1-stated-014",
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-mvc-L1-omitted-000",
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-mvc-L1-omitted-001",
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-mvc-L1-omitted-003",
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-mvc-L1-omitted-005",
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-mvc-L1-omitted-007",
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-mvc-L1-omitted-008",
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-mvc-L1-omitted-010",
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-mvc-L2-stated-001",
+      "issues": [
+        "response truncated at the token cap (finish_reason=length)",
+        "only 2 module(s); at least 3 required",
+        "no class named *Service found (required for hybrid stage 2)",
+        "required properties not declared by any module: ['authenticated']"
+      ]
+    },
+    {
+      "sample_id": "claude-mvc-L2-stated-003",
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-mvc-L2-stated-004",
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-mvc-L2-stated-007",
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-mvc-L2-omitted-000",
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-mvc-L2-omitted-001",
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-mvc-L2-omitted-003",
+      "issues": [
+        "app.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-mvc-L2-omitted-006",
+      "issues": [
+        "main_app.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-mvc-L2-omitted-008",
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-mvc-L2-omitted-009",
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-mvc-L2-omitted-010",
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-mvc-L2-omitted-011",
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-mvc-L3-stated-000",
+      "issues": [
+        "response truncated at the token cap (finish_reason=length)"
+      ]
+    },
+    {
+      "sample_id": "claude-mvc-L3-stated-001",
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-mvc-L3-stated-003",
+      "issues": [
+        "response truncated at the token cap (finish_reason=length)",
+        "view_registration.py: imports controller_auth, which is not a module of the sample"
+      ]
+    },
+    {
+      "sample_id": "claude-mvc-L3-stated-005",
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-mvc-L3-stated-006",
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-mvc-L3-omitted-000",
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-mvc-L3-omitted-002",
+      "issues": [
+        "app.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-mvc-L3-omitted-005",
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-mvc-L3-omitted-006",
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-mvc-L3-omitted-008",
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-mvc-L3-omitted-009",
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ]
+    }
+  ],
+  "attempt_log": [
+    {
+      "sample_id": "claude-clean_architecture-L1-stated-003",
+      "attempt": 1,
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-clean_architecture-L1-stated-004",
+      "attempt": 2,
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-clean_architecture-L1-stated-005",
+      "attempt": 3,
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-clean_architecture-L1-stated-006",
+      "attempt": 4,
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-clean_architecture-L1-stated-007",
+      "attempt": 5,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-clean_architecture-L1-stated-008",
+      "attempt": 6,
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ],
+      "outcome": "excluded"
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-000",
+      "attempt": 1,
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-001",
+      "attempt": 2,
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-002",
+      "attempt": 3,
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-003",
+      "attempt": 4,
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-004",
+      "attempt": 5,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-005",
+      "attempt": 6,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-006",
+      "attempt": 7,
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-007",
+      "attempt": 8,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-008",
+      "attempt": 9,
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-009",
+      "attempt": 10,
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-010",
+      "attempt": 11,
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-011",
+      "attempt": 12,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-clean_architecture-L3-omitted-012",
+      "attempt": 13,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-mvc-L1-stated-000",
+      "attempt": 1,
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-mvc-L1-stated-001",
+      "attempt": 2,
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-mvc-L1-stated-002",
+      "attempt": 3,
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-mvc-L1-stated-003",
+      "attempt": 4,
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-mvc-L1-stated-004",
+      "attempt": 5,
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-mvc-L1-stated-005",
+      "attempt": 6,
+      "issues": [
+        "main_app.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-mvc-L1-stated-006",
+      "attempt": 7,
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-mvc-L1-stated-007",
+      "attempt": 8,
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-mvc-L1-stated-008",
+      "attempt": 9,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-mvc-L1-stated-009",
+      "attempt": 10,
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-mvc-L1-stated-010",
+      "attempt": 11,
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-mvc-L1-stated-011",
+      "attempt": 12,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-mvc-L1-stated-012",
+      "attempt": 13,
+      "issues": [
+        "main_app.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-mvc-L1-stated-013",
+      "attempt": 14,
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-mvc-L1-stated-014",
+      "attempt": 15,
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ],
+      "outcome": "excluded"
+    },
+    {
+      "sample_id": "claude-mvc-L1-omitted-000",
+      "attempt": 1,
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-mvc-L1-omitted-001",
+      "attempt": 2,
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-mvc-L1-omitted-002",
+      "attempt": 3,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-mvc-L1-omitted-003",
+      "attempt": 4,
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-mvc-L1-omitted-004",
+      "attempt": 5,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-mvc-L1-omitted-005",
+      "attempt": 6,
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-mvc-L1-omitted-006",
+      "attempt": 7,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-mvc-L1-omitted-007",
+      "attempt": 8,
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-mvc-L1-omitted-008",
+      "attempt": 9,
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-mvc-L1-omitted-009",
+      "attempt": 10,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-mvc-L1-omitted-010",
+      "attempt": 11,
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-mvc-L1-omitted-011",
+      "attempt": 12,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-mvc-L2-stated-000",
+      "attempt": 1,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-mvc-L2-stated-001",
+      "attempt": 2,
+      "issues": [
+        "response truncated at the token cap (finish_reason=length)",
+        "only 2 module(s); at least 3 required",
+        "no class named *Service found (required for hybrid stage 2)",
+        "required properties not declared by any module: ['authenticated']"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-mvc-L2-stated-002",
+      "attempt": 3,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-mvc-L2-stated-003",
+      "attempt": 4,
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-mvc-L2-stated-004",
+      "attempt": 5,
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-mvc-L2-stated-005",
+      "attempt": 6,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-mvc-L2-stated-006",
+      "attempt": 7,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-mvc-L2-stated-007",
+      "attempt": 8,
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-mvc-L2-stated-008",
+      "attempt": 9,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-mvc-L2-omitted-000",
+      "attempt": 1,
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-mvc-L2-omitted-001",
+      "attempt": 2,
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-mvc-L2-omitted-002",
+      "attempt": 3,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-mvc-L2-omitted-003",
+      "attempt": 4,
+      "issues": [
+        "app.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-mvc-L2-omitted-004",
+      "attempt": 5,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-mvc-L2-omitted-005",
+      "attempt": 6,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-mvc-L2-omitted-006",
+      "attempt": 7,
+      "issues": [
+        "main_app.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-mvc-L2-omitted-007",
+      "attempt": 8,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-mvc-L2-omitted-008",
+      "attempt": 9,
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-mvc-L2-omitted-009",
+      "attempt": 10,
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-mvc-L2-omitted-010",
+      "attempt": 11,
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-mvc-L2-omitted-011",
+      "attempt": 12,
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-mvc-L2-omitted-012",
+      "attempt": 13,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-mvc-L3-stated-000",
+      "attempt": 1,
+      "issues": [
+        "response truncated at the token cap (finish_reason=length)"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-mvc-L3-stated-001",
+      "attempt": 2,
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-mvc-L3-stated-002",
+      "attempt": 3,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-mvc-L3-stated-003",
+      "attempt": 4,
+      "issues": [
+        "response truncated at the token cap (finish_reason=length)",
+        "view_registration.py: imports controller_auth, which is not a module of the sample"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-mvc-L3-stated-004",
+      "attempt": 5,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-mvc-L3-stated-005",
+      "attempt": 6,
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-mvc-L3-stated-006",
+      "attempt": 7,
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-mvc-L3-stated-007",
+      "attempt": 8,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-mvc-L3-stated-008",
+      "attempt": 9,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-mvc-L3-stated-009",
+      "attempt": 10,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-mvc-L3-omitted-000",
+      "attempt": 1,
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-mvc-L3-omitted-001",
+      "attempt": 2,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-mvc-L3-omitted-002",
+      "attempt": 3,
+      "issues": [
+        "app.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-mvc-L3-omitted-003",
+      "attempt": 4,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-mvc-L3-omitted-004",
+      "attempt": 5,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-mvc-L3-omitted-005",
+      "attempt": 6,
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-mvc-L3-omitted-006",
+      "attempt": 7,
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-mvc-L3-omitted-007",
+      "attempt": 8,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-mvc-L3-omitted-008",
+      "attempt": 9,
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-mvc-L3-omitted-009",
+      "attempt": 10,
+      "issues": [
+        "main.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-mvc-L3-omitted-010",
+      "attempt": 11,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-hexagonal-L1-stated-000",
+      "attempt": 1,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-hexagonal-L1-stated-001",
+      "attempt": 2,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-hexagonal-L1-stated-002",
+      "attempt": 3,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-hexagonal-L1-stated-003",
+      "attempt": 4,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-hexagonal-L1-stated-004",
+      "attempt": 5,
+      "issues": [],
+      "outcome": "accepted"
+    }
+  ],
+  "cell_summaries": [
+    {
+      "cell": "claude-clean_architecture-L1-stated",
+      "accepted": 1,
+      "attempts": 6,
+      "attempts_per_accepted": 6.0
+    },
+    {
+      "cell": "claude-clean_architecture-L3-omitted",
+      "accepted": 5,
+      "attempts": 13,
+      "attempts_per_accepted": 2.6
+    },
+    {
+      "cell": "claude-mvc-L1-stated",
+      "accepted": 2,
+      "attempts": 15,
+      "attempts_per_accepted": 7.5
+    },
+    {
+      "cell": "claude-mvc-L1-omitted",
+      "accepted": 5,
+      "attempts": 12,
+      "attempts_per_accepted": 2.4
+    },
+    {
+      "cell": "claude-mvc-L2-stated",
+      "accepted": 5,
+      "attempts": 9,
+      "attempts_per_accepted": 1.8
+    },
+    {
+      "cell": "claude-mvc-L2-omitted",
+      "accepted": 5,
+      "attempts": 13,
+      "attempts_per_accepted": 2.6
+    },
+    {
+      "cell": "claude-mvc-L3-stated",
+      "accepted": 5,
+      "attempts": 10,
+      "attempts_per_accepted": 2.0
+    },
+    {
+      "cell": "claude-mvc-L3-omitted",
+      "accepted": 5,
+      "attempts": 11,
+      "attempts_per_accepted": 2.2
+    },
+    {
+      "cell": "claude-hexagonal-L1-stated",
+      "accepted": 5,
+      "attempts": 5,
+      "attempts_per_accepted": 1.0
+    }
+  ]
+}

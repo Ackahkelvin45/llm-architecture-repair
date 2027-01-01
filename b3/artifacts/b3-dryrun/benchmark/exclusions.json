@@ -1,0 +1,96 @@
+{
+  "exclusions": [
+    {
+      "sample_id": "claude-clean_architecture-L1-omitted-000",
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ]
+    },
+    {
+      "sample_id": "claude-clean_architecture-L1-omitted-001",
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ]
+    }
+  ],
+  "attempt_log": [
+    {
+      "sample_id": "claude-clean_architecture-L1-stated-000",
+      "attempt": 1,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "claude-clean_architecture-L1-omitted-000",
+      "attempt": 1,
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-clean_architecture-L1-omitted-001",
+      "attempt": 2,
+      "issues": [
+        "composition_root.py: filename lacks role prefix"
+      ],
+      "outcome": "regenerated"
+    },
+    {
+      "sample_id": "claude-clean_architecture-L1-omitted-002",
+      "attempt": 3,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "deepseek-clean_architecture-L1-stated-000",
+      "attempt": 1,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "deepseek-clean_architecture-L1-stated-000",
+      "attempt": 1,
+      "issues": [],
+      "outcome": "accepted"
+    },
+    {
+      "sample_id": "deepseek-clean_architecture-L1-omitted-000",
+      "attempt": 1,
+      "issues": [],
+      "outcome": "accepted"
+    }
+  ],
+  "cell_summaries": [
+    {
+      "cell": "claude-clean_architecture-L1-stated",
+      "accepted": 1,
+      "attempts": 1,
+      "attempts_per_accepted": 1.0
+    },
+    {
+      "cell": "claude-clean_architecture-L1-omitted",
+      "accepted": 1,
+      "attempts": 3,
+      "attempts_per_accepted": 3.0
+    },
+    {
+      "cell": "deepseek-clean_architecture-L1-stated",
+      "accepted": 1,
+      "attempts": 1,
+      "attempts_per_accepted": 1.0
+    },
+    {
+      "cell": "deepseek-clean_architecture-L1-stated",
+      "accepted": 1,
+      "attempts": 1,
+      "attempts_per_accepted": 1.0
+    },
+    {
+      "cell": "deepseek-clean_architecture-L1-omitted",
+      "accepted": 1,
+      "attempts": 1,
+      "attempts_per_accepted": 1.0
+    }
+  ]
+}
