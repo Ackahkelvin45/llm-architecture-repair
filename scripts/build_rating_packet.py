@@ -4,7 +4,7 @@
 
 Pool: every program that BOTH the planner and solver_edge repaired under the common valid-repair
 definition (natural set + B3). 40 are drawn with a fixed seed. For each, the planner output is
-recomputed (deterministic) and the solver_edge output is its first valid repeat. Which side is A
+recomputed with the frozen v1 executor (the reported result; decided 2027-01-01) and the solver_edge output is its first valid repeat. Which side is A
 is a fixed-seed coin flip per item. The code is shown exactly as each method produced it.
 """
 import csv, difflib, json, random, shutil, sys
