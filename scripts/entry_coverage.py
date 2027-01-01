@@ -1,6 +1,7 @@
 """Viva Q5: what share of each program's function definitions does the entry point execute?
 
     .venv/bin/python scripts/entry_coverage.py   # $0 -> results/entry-coverage.md
+    .venv/bin/python scripts/entry_coverage.py --b3   # B3 replication -> b3/results/entry-coverage-b3.md
 """
 import ast, json, statistics, subprocess, sys, tempfile
 from pathlib import Path
@@ -40,10 +41,11 @@ def coverage(sources):
     return len(defs & seen) / len(defs) if defs else None
 
 lines = ["# Share of function and method definitions executed by the entry point (original programs)\n", "| set | programs | with entry point | median share | IQR | programs below 0.5 |", "|---|---|---|---|---|---|"]
-for name in ("natural", "seeded-v3-multi", "chain-live"):
+B3 = "--b3" in sys.argv
+for name in (("b3",) if B3 else ("natural", "seeded-v3-multi", "chain-live")):
     cov = [coverage(s.sources) for s in start_set(name)]
     c = sorted(x for x in cov if x is not None)
     q = statistics.quantiles(c, n=4)
     lines.append(f"| {name} | {len(cov)} | {len(c)} | {statistics.median(c):.2f} | {q[0]:.2f} to {q[2]:.2f} | {sum(x < 0.5 for x in c)} |")
-Path(__file__).resolve().parents[1].joinpath("results", "entry-coverage.md").write_text("\n".join(lines) + "\n")
+Path(__file__).resolve().parents[1].joinpath(*(("b3", "results", "entry-coverage-b3.md") if B3 else ("results", "entry-coverage.md"))).write_text("\n".join(lines) + "\n")
 print("\n".join(lines))

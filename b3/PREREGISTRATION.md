@@ -143,6 +143,7 @@ Fill in during the run. Each entry: date, what, why, commit, and whether it touc
 | 2027-01-01 | B3 generation `--ceiling` 7 → 8 | Dry run projected ≈ $6.55, above the $6.30 soft stop at ceiling 7 | this commit | No (budget) |
 | 2027-01-01 | Generation halted at $7.20 with 61 Claude-only programs, 17 violators | Budget guard at the pre-set $8 ceiling; no top-up (§2) | this commit | No |
 | 2027-01-01 | `b3` option in `scripts/run_planner_eval.py` and `scripts/score_rq4.py` (read/write under `b3/`; thesis infeasible table left out of the B3 summary) | Scorers only knew the thesis folders | this commit | No (harness paths only; scoring logic unchanged) |
+| 2027-01-01 | `--b3` switch in `scripts/guard_granularity.py` and `scripts/entry_coverage.py` | Secondary analyses only knew the thesis sets | this commit | No (harness paths only) |
 | | | | | |
 
 ## 10. Harness changes made before the freeze (2027-01-01)
@@ -211,3 +212,22 @@ oracle or fails a guard; (d) no refusals.
 
 Limits to report with it: 17 programs, Claude-generated only, no Hexagonal violators; greedy ties the planner on all 17,
 as on the natural set; oracle coverage for this set is not yet measured.
+
+## 14. Secondary analyses (2027-01-01)
+
+Guard granularity (`b3/results/guard-granularity-b3.md`). Programs credited by majority of repeats:
+
+| arm | checker only | + file survival | all guards | checker-credited but invalid | of those, missed by a file check |
+|---|---|---|---|---|---|
+| bare | 16 | 12 | 11 | 5 | 1 |
+| judge | 11 | 11 | 11 | 0 | 0 |
+| solver_rule | 17 | 15 | 13 | 4 | 2 |
+| solver_edge | 17 | 17 | 17 | 0 | 0 |
+
+On this set a file-survival check would catch most checker-credited invalid repairs (6 of 9); the fine-grained guards
+add 3 programs, all failing `roles_kept`. This is a smaller gap than on the multi-violation set (26–29 per arm) and
+must be reported as such.
+
+Oracle coverage (`b3/results/entry-coverage-b3.md`): all 17 programs have an entry point; the entry point executes a
+median 0.64 of function and method definitions (IQR 0.57–0.82), 1 program below 0.5. Comparable to the natural set
+(0.71), stronger than the multi-violation set (0.41).

@@ -1,6 +1,7 @@
 """How coarse can a preservation check be? LLM repairs scored under four acceptance rules.
 
     .venv/bin/python scripts/guard_granularity.py   # $0 -> results/guard-granularity.{md,json}
+    .venv/bin/python scripts/guard_granularity.py --b3   # B3 replication -> b3/results/guard-granularity-b3.{md,json}
 
 Acceptance rules, each on the final sources of an episode:
   checker  parsed, Z3-clean, labeller agrees (what a checker-stopped loop reports)
@@ -15,7 +16,7 @@ import ast, json, sys
 from collections import Counter, defaultdict
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from score_rq4 import RES, check, inventory, preservation, start_set, _records  # noqa: E402
+from score_rq4 import B3_RES, B3_RESULTS, RESULTS, RES, check, inventory, preservation, start_set, _records  # noqa: E402
 
 RULES = ["checker", "file", "class", "full"]
 SETS = [  # (label, start set, episode files, summary file with published validity)
@@ -23,6 +24,9 @@ SETS = [  # (label, start set, episode files, summary file with published validi
     ("multi", "seeded-v3-multi", ["repair-multi.jsonl", "repair-multi-guard.jsonl"], "rq4-summary-multi.json"),
     ("multi-renamed", "seeded-v3-multi-renamed", ["repair-multi-renamed.jsonl"], "rq4-summary-multi-renamed.json"),
 ]
+B3 = "--b3" in sys.argv  # reads and writes only under b3/
+if B3:
+    SETS, RES = [("b3", "b3", ["repair-b3.jsonl"], "rq4-summary-b3.json")], B3_RES
 
 
 def has_code(text: str) -> bool:
@@ -48,7 +52,7 @@ for label, set_name, files, summary in SETS:
     samples = {s.sample_id: s for s in start_set(set_name)}
     eps = defaultdict(list)
     for f in files:
-        for e in _records(f):
+        for e in _records(f, B3_RESULTS if B3 else RESULTS):
             if e.get("kind") == "repair_episode":
                 eps[(e["arm"], e["sample_id"])].append(e)
     published = {r["sample_id"]: r["methods"] for r in json.loads((RES / summary).read_text())["sets"][set_name]["rows"]}
@@ -83,6 +87,6 @@ for label, set_name, files, summary in SETS:
     md.append(f"\nGuards failed by episodes that pass the file check but not all guards: {dict(missed_by.most_common())}")
     js[label] = {"programs": n, "credited": {a: dict(progs[a]) for a in arms}, "episodes": {a: dict(ep_counts[a]) for a in arms},
                  "guards_failed_when_file_check_passes": dict(missed_by)}
-(RES / "guard-granularity.md").write_text("\n".join(md) + "\n")
-(RES / "guard-granularity.json").write_text(json.dumps(js, indent=2) + "\n")
+(RES / f"guard-granularity{'-b3' if B3 else ''}.md").write_text("\n".join(md) + "\n")
+(RES / f"guard-granularity{'-b3' if B3 else ''}.json").write_text(json.dumps(js, indent=2) + "\n")
 print("\n".join(md))
