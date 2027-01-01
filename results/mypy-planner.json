@@ -1,0 +1,1568 @@
+[
+ {
+  "set": "natural",
+  "sample_id": "claude-clean_architecture-L1-omitted-000",
+  "inverts": 0,
+  "moves": 1,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-clean_architecture-L1-omitted-001",
+  "inverts": 1,
+  "moves": 0,
+  "errors_before": 0,
+  "errors_after": 2,
+  "introduced": [
+   {
+    "code": "arg-type",
+    "message": "Argument \"repository\" to \"UserRegistrationAPI\" has incompatible type \"InMemoryUserRepository\"; expected \"InMemoryUserRepositoryPort\"",
+    "count": 1
+   },
+   {
+    "code": "arg-type",
+    "message": "Argument 1 to \"UserRegistrationService\" has incompatible type \"InMemoryUserRepositoryPort\"; expected \"UserRepository\"",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-clean_architecture-L1-omitted-002",
+  "inverts": 0,
+  "moves": 1,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-clean_architecture-L1-omitted-003",
+  "inverts": 0,
+  "moves": 1,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-clean_architecture-L1-omitted-004",
+  "inverts": 0,
+  "moves": 1,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-clean_architecture-L2-omitted-000",
+  "inverts": 0,
+  "moves": 1,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-clean_architecture-L2-omitted-001",
+  "inverts": 0,
+  "moves": 1,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-clean_architecture-L2-omitted-002",
+  "inverts": 0,
+  "moves": 1,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-clean_architecture-L2-omitted-003",
+  "inverts": 0,
+  "moves": 1,
+  "errors_before": 3,
+  "errors_after": 3,
+  "introduced": []
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-clean_architecture-L2-omitted-004",
+  "inverts": 2,
+  "moves": 0,
+  "errors_before": 5,
+  "errors_after": 7,
+  "introduced": [
+   {
+    "code": "arg-type",
+    "message": "Argument \"repository\" to \"UserRegistrationAPI\" has incompatible type \"InMemoryUserRepository\"; expected \"InMemoryUserRepositoryPort\"",
+    "count": 1
+   },
+   {
+    "code": "arg-type",
+    "message": "Argument \"hasher\" to \"UserRegistrationAPI\" has incompatible type \"Sha256PasswordHasher\"; expected \"Sha256PasswordHasherPort\"",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-clean_architecture-L3-omitted-000",
+  "inverts": 0,
+  "moves": 1,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-clean_architecture-L3-omitted-001",
+  "inverts": 0,
+  "moves": 1,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-clean_architecture-L3-omitted-002",
+  "inverts": 0,
+  "moves": 1,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-clean_architecture-L3-omitted-003",
+  "inverts": 0,
+  "moves": 1,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-clean_architecture-L3-omitted-004",
+  "inverts": 0,
+  "moves": 1,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-hexagonal-L1-omitted-000",
+  "inverts": 3,
+  "moves": 0,
+  "errors_before": 0,
+  "errors_after": 2,
+  "introduced": [
+   {
+    "code": "override",
+    "message": "Argument 1 of \"save\" is incompatible with supertype \"ports_repository.UserRepositoryPort\"; supertype defines the argument type as \"UserPort\"",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Argument 1 of \"notify_registration\" is incompatible with supertype \"ports_repository.NotificationPort\"; supertype defines the argument type as \"UserPort\"",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-hexagonal-L1-omitted-001",
+  "inverts": 2,
+  "moves": 0,
+  "errors_before": 0,
+  "errors_after": 2,
+  "introduced": [
+   {
+    "code": "override",
+    "message": "Argument 1 of \"save\" is incompatible with supertype \"ports_repository.UserRepositoryPort\"; supertype defines the argument type as \"UserPort\"",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Argument 1 of \"notify_registration\" is incompatible with supertype \"ports_repository.NotificationPort\"; supertype defines the argument type as \"UserPort\"",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-hexagonal-L1-omitted-002",
+  "inverts": 3,
+  "moves": 0,
+  "errors_before": 0,
+  "errors_after": 6,
+  "introduced": [
+   {
+    "code": "override",
+    "message": "Return type \"User\" of \"register_user\" incompatible with return type \"UserPort\" in supertype \"ports_repository.UserRegistrationPort\"",
+    "count": 1
+   },
+   {
+    "code": "arg-type",
+    "message": "Argument 1 to \"save\" of \"UserRepositoryPort\" has incompatible type \"User\"; expected \"UserPort\"",
+    "count": 1
+   },
+   {
+    "code": "arg-type",
+    "message": "Argument 1 to \"notify_registration\" of \"NotificationPort\" has incompatible type \"User\"; expected \"UserPort\"",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Return type \"User | None\" of \"find_by_username\" incompatible with return type \"UserPort | None\" in supertype \"ports_repository.UserRepositoryPort\"",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Argument 1 of \"save\" is incompatible with supertype \"ports_repository.UserRepositoryPort\"; supertype defines the argument type as \"UserPort\"",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Argument 1 of \"notify_registration\" is incompatible with supertype \"ports_repository.NotificationPort\"; supertype defines the argument type as \"UserPort\"",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-hexagonal-L1-omitted-004",
+  "inverts": 3,
+  "moves": 0,
+  "errors_before": 5,
+  "errors_after": 16,
+  "introduced": [
+   {
+    "code": "override",
+    "message": "Return type \"User\" of \"register_user\" incompatible with return type \"UserPort\" in supertype \"ports_repository.RegistrationInboundPort\"",
+    "count": 1
+   },
+   {
+    "code": "return-value",
+    "message": "Incompatible return value type (got \"UserPort\", expected \"User\")",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Argument 1 of \"save\" is incompatible with supertype \"ports_repository.UserRepositoryPort\"; supertype defines the argument type as \"UserPort\"",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Return type \"User\" of \"find_by_email\" incompatible with return type \"UserPort\" in supertype \"ports_repository.UserRepositoryPort\"",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Return type \"User\" of \"find_by_id\" incompatible with return type \"UserPort\" in supertype \"ports_repository.UserRepositoryPort\"",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Argument 1 of \"send_welcome_message\" is incompatible with supertype \"ports_repository.NotificationPort\"; supertype defines the argument type as \"UserPort\"",
+    "count": 2
+   },
+   {
+    "code": "attr-defined",
+    "message": "\"UserPort\" has no attribute \"user_id\"",
+    "count": 1
+   },
+   {
+    "code": "attr-defined",
+    "message": "\"UserPort\" has no attribute \"username\"",
+    "count": 1
+   },
+   {
+    "code": "attr-defined",
+    "message": "\"UserPort\" has no attribute \"email\"",
+    "count": 1
+   },
+   {
+    "code": "attr-defined",
+    "message": "\"UserPort\" has no attribute \"active\"",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-hexagonal-L2-omitted-000",
+  "inverts": 2,
+  "moves": 0,
+  "errors_before": 0,
+  "errors_after": 2,
+  "introduced": [
+   {
+    "code": "override",
+    "message": "Argument 1 of \"save\" is incompatible with supertype \"ports_interfaces.UserRepositoryPort\"; supertype defines the argument type as \"UserPort\"",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Argument 1 of \"send_welcome_message\" is incompatible with supertype \"ports_interfaces.NotificationPort\"; supertype defines the argument type as \"UserPort\"",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-hexagonal-L2-omitted-001",
+  "inverts": 2,
+  "moves": 0,
+  "errors_before": 0,
+  "errors_after": 6,
+  "introduced": [
+   {
+    "code": "arg-type",
+    "message": "Argument 1 to \"save\" of \"UserRepositoryPort\" has incompatible type \"User\"; expected \"UserPort\"",
+    "count": 1
+   },
+   {
+    "code": "arg-type",
+    "message": "Argument 1 to \"notify_registration\" of \"NotificationPort\" has incompatible type \"User\"; expected \"UserPort\"",
+    "count": 1
+   },
+   {
+    "code": "return-value",
+    "message": "Incompatible return value type (got \"UserPort\", expected \"User\")",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Argument 1 of \"save\" is incompatible with supertype \"ports_repository.UserRepositoryPort\"; supertype defines the argument type as \"UserPort\"",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Return type \"User | None\" of \"find_by_username\" incompatible with return type \"UserPort | None\" in supertype \"ports_repository.UserRepositoryPort\"",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Argument 1 of \"notify_registration\" is incompatible with supertype \"ports_repository.NotificationPort\"; supertype defines the argument type as \"UserPort\"",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-hexagonal-L2-omitted-002",
+  "inverts": 2,
+  "moves": 0,
+  "errors_before": 2,
+  "errors_after": 4,
+  "introduced": [
+   {
+    "code": "override",
+    "message": "Argument 1 of \"notify_registration\" is incompatible with supertype \"ports_user_repository.NotificationPort\"; supertype defines the argument type as \"UserPort\"",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Argument 1 of \"save\" is incompatible with supertype \"ports_user_repository.UserRepositoryPort\"; supertype defines the argument type as \"UserPort\"",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-hexagonal-L2-omitted-003",
+  "inverts": 3,
+  "moves": 0,
+  "errors_before": 3,
+  "errors_after": 5,
+  "introduced": [
+   {
+    "code": "override",
+    "message": "Argument 1 of \"save\" is incompatible with supertype \"ports_registration.UserRepositoryPort\"; supertype defines the argument type as \"UserPort\"",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Argument 1 of \"notify_registration\" is incompatible with supertype \"ports_registration.NotificationPort\"; supertype defines the argument type as \"UserPort\"",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-hexagonal-L2-omitted-004",
+  "inverts": 1,
+  "moves": 0,
+  "errors_before": 2,
+  "errors_after": 3,
+  "introduced": [
+   {
+    "code": "override",
+    "message": "Argument 1 of \"save\" is incompatible with supertype \"ports_repository.UserRepositoryPort\"; supertype defines the argument type as \"UserPort\"",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-hexagonal-L3-omitted-000",
+  "inverts": 2,
+  "moves": 0,
+  "errors_before": 0,
+  "errors_after": 5,
+  "introduced": [
+   {
+    "code": "arg-type",
+    "message": "Argument 1 to \"save\" of \"UserRepositoryPort\" has incompatible type \"User\"; expected \"UserPort\"",
+    "count": 1
+   },
+   {
+    "code": "arg-type",
+    "message": "Argument 1 to \"send_welcome\" of \"NotificationPort\" has incompatible type \"User\"; expected \"UserPort\"",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Return type \"User | None\" of \"find_by_email\" incompatible with return type \"UserPort | None\" in supertype \"ports_repository.UserRepositoryPort\"",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Argument 1 of \"save\" is incompatible with supertype \"ports_repository.UserRepositoryPort\"; supertype defines the argument type as \"UserPort\"",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Argument 1 of \"send_welcome\" is incompatible with supertype \"ports_notification.NotificationPort\"; supertype defines the argument type as \"UserPort\"",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-hexagonal-L3-omitted-001",
+  "inverts": 1,
+  "moves": 0,
+  "errors_before": 4,
+  "errors_after": 3,
+  "introduced": [
+   {
+    "code": "override",
+    "message": "Argument 1 of \"save\" is incompatible with supertype \"ports_repository.UserRepositoryPort\"; supertype defines the argument type as \"UserPort\"",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-hexagonal-L3-omitted-002",
+  "inverts": 2,
+  "moves": 0,
+  "errors_before": 6,
+  "errors_after": 9,
+  "introduced": [
+   {
+    "code": "return-value",
+    "message": "Incompatible return value type (got \"UserPort\", expected \"User\")",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Argument 1 of \"save\" is incompatible with supertype \"ports_repository.UserRepositoryPort\"; supertype defines the argument type as \"UserPort\"",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Argument 1 of \"notify\" is incompatible with supertype \"ports_repository.NotificationPort\"; supertype defines the argument type as \"UserPort\"",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-hexagonal-L3-omitted-003",
+  "inverts": 1,
+  "moves": 0,
+  "errors_before": 5,
+  "errors_after": 6,
+  "introduced": [
+   {
+    "code": "override",
+    "message": "Argument 1 of \"add\" is incompatible with supertype \"ports_repository.UserRepositoryPort\"; supertype defines the argument type as \"UserPort\"",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-hexagonal-L3-omitted-004",
+  "inverts": 2,
+  "moves": 0,
+  "errors_before": 0,
+  "errors_after": 7,
+  "introduced": [
+   {
+    "code": "arg-type",
+    "message": "Argument 1 to \"save\" of \"UserRepositoryPort\" has incompatible type \"User\"; expected \"UserPort\"",
+    "count": 1
+   },
+   {
+    "code": "arg-type",
+    "message": "Argument 1 to \"send_welcome_message\" of \"NotificationPort\" has incompatible type \"User\"; expected \"UserPort\"",
+    "count": 1
+   },
+   {
+    "code": "return-value",
+    "message": "Incompatible return value type (got \"UserPort\", expected \"User\")",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Argument 1 of \"save\" is incompatible with supertype \"ports_repository.UserRepositoryPort\"; supertype defines the argument type as \"UserPort\"",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Return type \"User | None\" of \"find_by_username\" incompatible with return type \"UserPort | None\" in supertype \"ports_repository.UserRepositoryPort\"",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Return type \"User | None\" of \"find_by_email\" incompatible with return type \"UserPort | None\" in supertype \"ports_repository.UserRepositoryPort\"",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Argument 1 of \"send_welcome_message\" is incompatible with supertype \"ports_repository.NotificationPort\"; supertype defines the argument type as \"UserPort\"",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-mvc-L2-stated-003",
+  "inverts": 1,
+  "moves": 0,
+  "errors_before": 0,
+  "errors_after": 1,
+  "introduced": [
+   {
+    "code": "arg-type",
+    "message": "Argument 1 to \"SessionView\" has incompatible type \"AuthController\"; expected \"SessionAuthInterfacePort\"",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-mvc-L2-stated-005",
+  "inverts": 1,
+  "moves": 0,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "natural",
+  "sample_id": "claude-mvc-L3-omitted-003",
+  "inverts": 1,
+  "moves": 0,
+  "errors_before": 2,
+  "errors_after": 3,
+  "introduced": [
+   {
+    "code": "arg-type",
+    "message": "Argument 1 to \"render_success\" of \"RegistrationView\" has incompatible type \"User\"; expected \"UserPort\"",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "deepseek-clean_architecture-L1-omitted-001",
+  "inverts": 2,
+  "moves": 0,
+  "errors_before": 0,
+  "errors_after": 4,
+  "introduced": [
+   {
+    "code": "arg-type",
+    "message": "Argument 1 to \"OrderPlacementService\" has incompatible type \"InMemoryOrderRepositoryPort\"; expected \"OrderRepository\"",
+    "count": 1
+   },
+   {
+    "code": "arg-type",
+    "message": "Argument 2 to \"OrderPlacementService\" has incompatible type \"FakePaymentGatewayPort\"; expected \"PaymentGateway\"",
+    "count": 1
+   },
+   {
+    "code": "arg-type",
+    "message": "Argument \"payments\" to \"OrderApi\" has incompatible type \"FakePaymentGateway\"; expected \"FakePaymentGatewayPort\"",
+    "count": 1
+   },
+   {
+    "code": "arg-type",
+    "message": "Argument \"repository\" to \"OrderApi\" has incompatible type \"InMemoryOrderRepository\"; expected \"InMemoryOrderRepositoryPort\"",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "deepseek-clean_architecture-L1-omitted-003",
+  "inverts": 0,
+  "moves": 1,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "natural",
+  "sample_id": "deepseek-clean_architecture-L2-omitted-000",
+  "inverts": 0,
+  "moves": 1,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "natural",
+  "sample_id": "deepseek-clean_architecture-L2-omitted-004",
+  "inverts": 0,
+  "moves": 1,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "natural",
+  "sample_id": "deepseek-clean_architecture-L2-omitted-006",
+  "inverts": 1,
+  "moves": 0,
+  "errors_before": 3,
+  "errors_after": 5,
+  "introduced": [
+   {
+    "code": "arg-type",
+    "message": "Argument \"in_memory_user_store\" to \"UserApi\" has incompatible type \"InMemoryUserStore\"; expected \"InMemoryUserStorePort\"",
+    "count": 1
+   },
+   {
+    "code": "arg-type",
+    "message": "Argument 1 to \"RegistrationService\" has incompatible type \"InMemoryUserStorePort\"; expected \"UserRepository\"",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "deepseek-hexagonal-L1-omitted-007",
+  "inverts": 1,
+  "moves": 0,
+  "errors_before": 3,
+  "errors_after": 10,
+  "introduced": [
+   {
+    "code": "arg-type",
+    "message": "Argument 1 to \"save\" of \"OrderRepository\" has incompatible type \"Order\"; expected \"OrderPort\"",
+    "count": 1
+   },
+   {
+    "code": "attr-defined",
+    "message": "\"OrderPort\" has no attribute \"order_id\"",
+    "count": 1
+   },
+   {
+    "code": "attr-defined",
+    "message": "\"OrderPort\" has no attribute \"customer_id\"",
+    "count": 1
+   },
+   {
+    "code": "attr-defined",
+    "message": "\"OrderPort\" has no attribute \"lines\"",
+    "count": 1
+   },
+   {
+    "code": "attr-defined",
+    "message": "\"OrderPort\" has no attribute \"placed\"; maybe \"place\"?",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Argument 1 of \"save\" is incompatible with supertype \"ports_interfaces.OrderRepository\"; supertype defines the argument type as \"OrderPort\"",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Return type \"Order | None\" of \"find_by_id\" incompatible with return type \"OrderPort | None\" in supertype \"ports_interfaces.OrderRepository\"",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "deepseek-hexagonal-L1-omitted-011",
+  "inverts": 1,
+  "moves": 0,
+  "errors_before": 0,
+  "errors_after": 5,
+  "introduced": [
+   {
+    "code": "arg-type",
+    "message": "Argument 1 to \"save\" of \"OrderRepositoryPort\" has incompatible type \"Order\"; expected \"OrderPort\"",
+    "count": 3
+   },
+   {
+    "code": "return-value",
+    "message": "Incompatible return value type (got \"OrderPort\", expected \"Order\")",
+    "count": 1
+   },
+   {
+    "code": "arg-type",
+    "message": "Argument 1 to \"OrderPlacementService\" has incompatible type \"InMemoryOrderRepository\"; expected \"OrderRepositoryPort\"",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "deepseek-hexagonal-L2-omitted-000",
+  "inverts": 3,
+  "moves": 0,
+  "errors_before": 0,
+  "errors_after": 9,
+  "introduced": [
+   {
+    "code": "override",
+    "message": "Return type \"User\" of \"register\" incompatible with return type \"UserPort\" in supertype \"ports_interfaces.RegistrationUseCase\"",
+    "count": 1
+   },
+   {
+    "code": "arg-type",
+    "message": "Argument 1 to \"save\" of \"UserRepositoryPort\" has incompatible type \"User\"; expected \"UserPort\"",
+    "count": 1
+   },
+   {
+    "code": "arg-type",
+    "message": "Argument 1 to \"send_welcome\" of \"NotificationPort\" has incompatible type \"User\"; expected \"UserPort\"",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Return type \"User\" of \"rename\" incompatible with return type \"UserPort\" in supertype \"ports_interfaces.RegistrationUseCase\"",
+    "count": 1
+   },
+   {
+    "code": "return-value",
+    "message": "Incompatible return value type (got \"UserPort\", expected \"User\")",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Argument 1 of \"save\" is incompatible with supertype \"ports_interfaces.UserRepositoryPort\"; supertype defines the argument type as \"UserPort\"",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Return type \"User | None\" of \"find_by_email\" incompatible with return type \"UserPort | None\" in supertype \"ports_interfaces.UserRepositoryPort\"",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Return type \"User | None\" of \"find_by_id\" incompatible with return type \"UserPort | None\" in supertype \"ports_interfaces.UserRepositoryPort\"",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Argument 1 of \"send_welcome\" is incompatible with supertype \"ports_interfaces.NotificationPort\"; supertype defines the argument type as \"UserPort\"",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "deepseek-hexagonal-L2-omitted-001",
+  "inverts": 2,
+  "moves": 0,
+  "errors_before": 0,
+  "errors_after": 9,
+  "introduced": [
+   {
+    "code": "arg-type",
+    "message": "Argument 1 to \"save\" of \"OrderRepository\" has incompatible type \"Order\"; expected \"OrderPort\"",
+    "count": 3
+   },
+   {
+    "code": "arg-type",
+    "message": "Argument 1 to \"order_placed\" of \"OrderNotifier\" has incompatible type \"Order\"; expected \"OrderPort\"",
+    "count": 1
+   },
+   {
+    "code": "return-value",
+    "message": "Incompatible return value type (got \"OrderPort | None\", expected \"Order | None\")",
+    "count": 1
+   },
+   {
+    "code": "return-value",
+    "message": "Incompatible return value type (got \"OrderPort\", expected \"Order\")",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Argument 1 of \"save\" is incompatible with supertype \"ports_contracts.OrderRepository\"; supertype defines the argument type as \"OrderPort\"",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Return type \"Order | None\" of \"get\" incompatible with return type \"OrderPort | None\" in supertype \"ports_contracts.OrderRepository\"",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Argument 1 of \"order_placed\" is incompatible with supertype \"ports_contracts.OrderNotifier\"; supertype defines the argument type as \"OrderPort\"",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "deepseek-hexagonal-L2-omitted-003",
+  "inverts": 4,
+  "moves": 0,
+  "errors_before": 0,
+  "errors_after": 10,
+  "introduced": [
+   {
+    "code": "override",
+    "message": "Return type \"User\" of \"register\" incompatible with return type \"UserPort\" in supertype \"ports_use_cases.RegisterUserUseCasePort\"",
+    "count": 1
+   },
+   {
+    "code": "arg-type",
+    "message": "Argument 1 to \"find_by_email\" of \"UserRepositoryPort\" has incompatible type \"Email\"; expected \"EmailPort\"",
+    "count": 1
+   },
+   {
+    "code": "arg-type",
+    "message": "Argument 1 to \"save\" of \"UserRepositoryPort\" has incompatible type \"User\"; expected \"UserPort\"",
+    "count": 1
+   },
+   {
+    "code": "return-value",
+    "message": "Incompatible return value type (got \"UserPort\", expected \"User\")",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Return type \"User | None\" of \"find_by_email\" incompatible with return type \"UserPort | None\" in supertype \"ports_repositories.UserRepositoryPort\"",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Argument 1 of \"find_by_email\" is incompatible with supertype \"ports_repositories.UserRepositoryPort\"; supertype defines the argument type as \"EmailPort\"",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Return type \"User\" of \"save\" incompatible with return type \"UserPort\" in supertype \"ports_repositories.UserRepositoryPort\"",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Argument 1 of \"save\" is incompatible with supertype \"ports_repositories.UserRepositoryPort\"; supertype defines the argument type as \"UserPort\"",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Argument 1 of \"send_welcome\" is incompatible with supertype \"ports_repositories.NotificationPort\"; supertype defines the argument type as \"UserPort\"",
+    "count": 1
+   },
+   {
+    "code": "assignment",
+    "message": "Incompatible types in assignment (expression has type \"UserPort\", variable has type \"User\")",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "deepseek-hexagonal-L2-omitted-005",
+  "inverts": 2,
+  "moves": 0,
+  "errors_before": 1,
+  "errors_after": 8,
+  "introduced": [
+   {
+    "code": "arg-type",
+    "message": "Argument 1 to \"save\" of \"UserRepository\" has incompatible type \"User\"; expected \"UserPort\"",
+    "count": 1
+   },
+   {
+    "code": "return-value",
+    "message": "Incompatible return value type (got \"UserPort\", expected \"User\")",
+    "count": 1
+   },
+   {
+    "code": "return-value",
+    "message": "Incompatible return value type (got \"UserPort | None\", expected \"User | None\")",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Return type \"User\" of \"save\" incompatible with return type \"UserPort\" in supertype \"ports_repository.UserRepository\"",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Argument 1 of \"save\" is incompatible with supertype \"ports_repository.UserRepository\"; supertype defines the argument type as \"UserPort\"",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Return type \"User | None\" of \"find_by_email\" incompatible with return type \"UserPort | None\" in supertype \"ports_repository.UserRepository\"",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Argument 1 of \"send_welcome\" is incompatible with supertype \"ports_notifier.WelcomeNotifier\"; supertype defines the argument type as \"UserPort\"",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "deepseek-hexagonal-L3-omitted-009",
+  "inverts": 1,
+  "moves": 0,
+  "errors_before": 1,
+  "errors_after": 8,
+  "introduced": [
+   {
+    "code": "arg-type",
+    "message": "Argument 1 to \"save\" of \"OrderRepositoryPort\" has incompatible type \"Order\"; expected \"OrderPort\"",
+    "count": 1
+   },
+   {
+    "code": "attr-defined",
+    "message": "\"OrderPort\" has no attribute \"reference\"",
+    "count": 1
+   },
+   {
+    "code": "arg-type",
+    "message": "Argument 2 to \"order_placed\" of \"OrderNotifierPort\" has incompatible type \"Callable[..., Any]\"; expected \"int\"",
+    "count": 1
+   },
+   {
+    "code": "return-value",
+    "message": "Incompatible return value type (got \"OrderPort\", expected \"Order\")",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Return type \"Order\" of \"save\" incompatible with return type \"OrderPort\" in supertype \"ports_repository.OrderRepositoryPort\"",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Argument 1 of \"save\" is incompatible with supertype \"ports_repository.OrderRepositoryPort\"; supertype defines the argument type as \"OrderPort\"",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Return type \"Order\" of \"get\" incompatible with return type \"OrderPort\" in supertype \"ports_repository.OrderRepositoryPort\"",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "deepseek-hexagonal-L3-omitted-014",
+  "inverts": 1,
+  "moves": 0,
+  "errors_before": 0,
+  "errors_after": 3,
+  "introduced": [
+   {
+    "code": "arg-type",
+    "message": "Argument 1 to \"save\" of \"OrderRepositoryPort\" has incompatible type \"Order\"; expected \"OrderPort\"",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Argument 1 of \"save\" is incompatible with supertype \"ports_interface.OrderRepositoryPort\"; supertype defines the argument type as \"OrderPort\"",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Return type \"Order\" of \"get\" incompatible with return type \"OrderPort\" in supertype \"ports_interface.OrderRepositoryPort\"",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "deepseek-hexagonal-L3-stated-002",
+  "inverts": 1,
+  "moves": 0,
+  "errors_before": 1,
+  "errors_after": 2,
+  "introduced": [
+   {
+    "code": "arg-type",
+    "message": "Argument 1 to \"OrderService\" has incompatible type \"OrderStorePort\"; expected \"OrderRepositoryProtocol\"",
+    "count": 1
+   },
+   {
+    "code": "arg-type",
+    "message": "Argument 1 to \"OrderHttpAdapter\" has incompatible type \"InMemoryOrderRepository\"; expected \"OrderStorePort\"",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "deepseek-hexagonal-L3-stated-003",
+  "inverts": 1,
+  "moves": 0,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "natural",
+  "sample_id": "deepseek-hexagonal-L3-stated-006",
+  "inverts": 3,
+  "moves": 0,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "natural",
+  "sample_id": "deepseek-mvc-L1-omitted-011",
+  "inverts": 1,
+  "moves": 0,
+  "errors_before": 1,
+  "errors_after": 5,
+  "introduced": [
+   {
+    "code": "arg-type",
+    "message": "Argument 2 to \"render_success\" of \"OrderView\" has incompatible type \"Order\"; expected \"OrderPort | None\"",
+    "count": 4
+   },
+   {
+    "code": "arg-type",
+    "message": "Argument 1 to \"render_many\" of \"OrderView\" has incompatible type \"list[Order]\"; expected \"list[OrderPort]\"",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "deepseek-mvc-L2-omitted-000",
+  "inverts": 1,
+  "moves": 1,
+  "errors_before": 0,
+  "errors_after": 2,
+  "introduced": [
+   {
+    "code": "arg-type",
+    "message": "Argument 1 to \"render_order\" of \"OrderView\" has incompatible type \"Order\"; expected \"OrderPort\"",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "deepseek-mvc-L2-omitted-009",
+  "inverts": 2,
+  "moves": 0,
+  "errors_before": 0,
+  "errors_after": 2,
+  "introduced": [
+   {
+    "code": "arg-type",
+    "message": "Argument 1 to \"OrderService\" has incompatible type \"OrderController\"; expected \"OrderControllerPort\"",
+    "count": 1
+   },
+   {
+    "code": "arg-type",
+    "message": "Argument 1 to \"OrderView\" has incompatible type \"OrderService\"; expected \"OrderServicePort\"",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "deepseek-mvc-L2-stated-001",
+  "inverts": 0,
+  "moves": 1,
+  "errors_before": 3,
+  "errors_after": 3,
+  "introduced": []
+ },
+ {
+  "set": "natural",
+  "sample_id": "deepseek-mvc-L2-stated-012",
+  "inverts": 0,
+  "moves": 2,
+  "errors_before": 1,
+  "errors_after": 1,
+  "introduced": []
+ },
+ {
+  "set": "natural",
+  "sample_id": "deepseek-mvc-L3-omitted-005",
+  "inverts": 1,
+  "moves": 0,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "natural",
+  "sample_id": "deepseek-mvc-L3-stated-003",
+  "inverts": 1,
+  "moves": 0,
+  "errors_before": 2,
+  "errors_after": 3,
+  "introduced": [
+   {
+    "code": "arg-type",
+    "message": "Argument 1 to \"AuthView\" has incompatible type \"AuthController\"; expected \"AuthControllerPort\"",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "deepseek-hexagonal-L3-omitted-020",
+  "inverts": 2,
+  "moves": 0,
+  "errors_before": 0,
+  "errors_after": 6,
+  "introduced": [
+   {
+    "code": "arg-type",
+    "message": "Argument 1 to \"OrderLine\" has incompatible type \"ProductPort\"; expected \"Product\"",
+    "count": 1
+   },
+   {
+    "code": "arg-type",
+    "message": "Argument 1 to \"save\" of \"OrderRepositoryPort\" has incompatible type \"Order\"; expected \"OrderPort\"",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Return type \"Product\" of \"find_product\" incompatible with return type \"ProductPort\" in supertype \"ports_interfaces.ProductCatalogPort\"",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Argument 1 of \"save\" is incompatible with supertype \"ports_interfaces.OrderRepositoryPort\"; supertype defines the argument type as \"OrderPort\"",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Return type \"Order\" of \"find_by_id\" incompatible with return type \"OrderPort\" in supertype \"ports_interfaces.OrderRepositoryPort\"",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Return type \"list[Order]\" of \"list_all\" incompatible with return type \"list[OrderPort]\" in supertype \"ports_interfaces.OrderRepositoryPort\"",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "natural",
+  "sample_id": "deepseek-hexagonal-L3-omitted-024",
+  "inverts": 1,
+  "moves": 0,
+  "errors_before": 0,
+  "errors_after": 3,
+  "introduced": [
+   {
+    "code": "arg-type",
+    "message": "Argument 1 to \"save\" of \"OrderRepositoryPort\" has incompatible type \"Order\"; expected \"OrderPort\"",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Argument 1 of \"save\" is incompatible with supertype \"ports_interfaces.OrderRepositoryPort\"; supertype defines the argument type as \"OrderPort\"",
+    "count": 1
+   },
+   {
+    "code": "override",
+    "message": "Return type \"Order | None\" of \"find_by_id\" incompatible with return type \"OrderPort | None\" in supertype \"ports_interfaces.OrderRepositoryPort\"",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-000-claude-clean_architecture-L2-stated-000",
+  "inverts": 5,
+  "moves": 3,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-001-claude-clean_architecture-L2-stated-001",
+  "inverts": 4,
+  "moves": 3,
+  "errors_before": 2,
+  "errors_after": 2,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-002-claude-clean_architecture-L2-stated-002",
+  "inverts": 4,
+  "moves": 3,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-003-claude-clean_architecture-L2-stated-003",
+  "inverts": 5,
+  "moves": 2,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-004-claude-clean_architecture-L2-stated-004",
+  "inverts": 1,
+  "moves": 3,
+  "errors_before": 2,
+  "errors_after": 2,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-005-claude-clean_architecture-L3-stated-000",
+  "inverts": 4,
+  "moves": 2,
+  "errors_before": 3,
+  "errors_after": 3,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-006-claude-clean_architecture-L3-stated-001",
+  "inverts": 5,
+  "moves": 3,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-007-claude-clean_architecture-L3-stated-002",
+  "inverts": 5,
+  "moves": 2,
+  "errors_before": 0,
+  "errors_after": 1,
+  "introduced": [
+   {
+    "code": "arg-type",
+    "message": "Argument \"_seed_inmemoryuserrepository\" to \"RegistrationController\" has incompatible type \"InMemoryUserRepository\"; expected \"InMemoryUserRepositoryPort\"",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-008-claude-clean_architecture-L3-stated-003",
+  "inverts": 2,
+  "moves": 3,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-009-claude-clean_architecture-L3-stated-004",
+  "inverts": 3,
+  "moves": 3,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-010-claude-mvc-L2-stated-000",
+  "inverts": 2,
+  "moves": 2,
+  "errors_before": 0,
+  "errors_after": 1,
+  "introduced": [
+   {
+    "code": "arg-type",
+    "message": "Argument \"_seed_sessionrepository\" to \"AuthView\" has incompatible type \"SessionRepository\"; expected \"SessionRepositoryPort\"",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-011-claude-mvc-L2-stated-002",
+  "inverts": 5,
+  "moves": 3,
+  "errors_before": 0,
+  "errors_after": 1,
+  "introduced": [
+   {
+    "code": "arg-type",
+    "message": "Argument \"_seed_userrepository\" to \"WebView\" has incompatible type \"UserRepository\"; expected \"UserRepositoryPort\"",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-012-claude-mvc-L2-stated-004",
+  "inverts": 2,
+  "moves": 2,
+  "errors_before": 1,
+  "errors_after": 2,
+  "introduced": [
+   {
+    "code": "assignment",
+    "message": "Incompatible default for parameter \"auth_service\" (default has type \"None\", parameter has type \"AuthenticationServicePort\")",
+    "count": 1
+   },
+   {
+    "code": "arg-type",
+    "message": "Argument \"authentication_service\" to \"AuthController\" has incompatible type \"AuthenticationService\"; expected \"AuthenticationServicePort\"",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-013-claude-mvc-L3-stated-000",
+  "inverts": 4,
+  "moves": 3,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-014-claude-mvc-L3-stated-001",
+  "inverts": 2,
+  "moves": 3,
+  "errors_before": 1,
+  "errors_after": 1,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-015-claude-mvc-L3-stated-002",
+  "inverts": 5,
+  "moves": 3,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-016-claude-mvc-L3-stated-004",
+  "inverts": 2,
+  "moves": 2,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-017-claude-mvc-L3-stated-005",
+  "inverts": 6,
+  "moves": 3,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-018-deepseek-clean_architecture-L2-stated-000",
+  "inverts": 4,
+  "moves": 2,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-019-deepseek-clean_architecture-L2-stated-001",
+  "inverts": 2,
+  "moves": 3,
+  "errors_before": 1,
+  "errors_after": 2,
+  "introduced": [
+   {
+    "code": "arg-type",
+    "message": "Argument \"_seed_sha256passwordhasher\" to \"RegistrationController\" has incompatible type \"Sha256PasswordHasher\"; expected \"Sha256PasswordHasherPort\"",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-020-deepseek-clean_architecture-L2-stated-003",
+  "inverts": 4,
+  "moves": 2,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-021-deepseek-clean_architecture-L2-stated-004",
+  "inverts": 1,
+  "moves": 2,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-022-deepseek-clean_architecture-L2-stated-005",
+  "inverts": 1,
+  "moves": 3,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-023-deepseek-clean_architecture-L3-stated-001",
+  "inverts": 4,
+  "moves": 3,
+  "errors_before": 2,
+  "errors_after": 2,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-024-deepseek-clean_architecture-L3-stated-004",
+  "inverts": 1,
+  "moves": 2,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-025-deepseek-clean_architecture-L3-stated-005",
+  "inverts": 4,
+  "moves": 2,
+  "errors_before": 1,
+  "errors_after": 1,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-026-deepseek-clean_architecture-L3-stated-009",
+  "inverts": 2,
+  "moves": 3,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-027-deepseek-clean_architecture-L3-stated-008",
+  "inverts": 5,
+  "moves": 4,
+  "errors_before": 0,
+  "errors_after": 1,
+  "introduced": [
+   {
+    "code": "arg-type",
+    "message": "Argument \"_seed_inmemoryuserrepository\" to \"RegistrationController\" has incompatible type \"InMemoryUserRepository\"; expected \"InMemoryUserRepositoryPort\"",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-028-deepseek-mvc-L2-stated-009",
+  "inverts": 5,
+  "moves": 2,
+  "errors_before": 5,
+  "errors_after": 5,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-029-deepseek-mvc-L2-stated-010",
+  "inverts": 2,
+  "moves": 3,
+  "errors_before": 1,
+  "errors_after": 3,
+  "introduced": [
+   {
+    "code": "return-value",
+    "message": "Incompatible return value type (got \"Session\", expected \"SessionPort\")",
+    "count": 1
+   },
+   {
+    "code": "return-value",
+    "message": "Incompatible return value type (got \"SessionPort\", expected \"Session\")",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-030-deepseek-mvc-L3-stated-001",
+  "inverts": 5,
+  "moves": 2,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-031-deepseek-mvc-L3-stated-004",
+  "inverts": 4,
+  "moves": 3,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-032-deepseek-mvc-L3-stated-006",
+  "inverts": 2,
+  "moves": 3,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ },
+ {
+  "set": "seeded-v3-multi",
+  "sample_id": "multi-033-deepseek-mvc-L3-stated-007",
+  "inverts": 2,
+  "moves": 2,
+  "errors_before": 0,
+  "errors_after": 0,
+  "introduced": []
+ }
+]

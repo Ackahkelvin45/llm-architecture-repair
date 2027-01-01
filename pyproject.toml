@@ -13,6 +13,7 @@ dependencies = [
 [project.optional-dependencies]
 dev = [
     "pytest>=8.0",
+    "mypy==2.5.0",  # scripts/mypy_planner.py; pinned so the error counts reproduce
 ]
 thesis = [
     "python-docx==1.2.0",  # chapter scripts and scripts/assemble_thesis.py

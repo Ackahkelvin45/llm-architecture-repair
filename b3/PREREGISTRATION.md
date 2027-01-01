@@ -231,3 +231,10 @@ must be reported as such.
 Oracle coverage (`b3/results/entry-coverage-b3.md`): all 17 programs have an entry point; the entry point executes a
 median 0.64 of function and method definitions (IQR 0.57–0.82), 1 program below 0.5. Comparable to the natural set
 (0.71), stronger than the multi-violation set (0.41).
+
+## 15. Additional analysis: mypy on planner outputs (2027-01-01, not pre-registered)
+
+`scripts/mypy_planner.py --b3` → `b3/results/mypy-planner-b3.md`. 17 planner repairs: 13 add no mypy error. 4 of the
+7 programs with an INVERT add one `arg-type` error each: the generated Protocol declares members as writable
+attributes (`login: Callable[..., Any]`), which a method cannot satisfy. Runtime behaviour is unaffected (oracle same
+on 17/17). Thesis sets: `results/mypy-planner.md`.
