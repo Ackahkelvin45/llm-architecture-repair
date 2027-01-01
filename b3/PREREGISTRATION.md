@@ -141,6 +141,7 @@ Fill in during the run. Each entry: date, what, why, commit, and whether it touc
 | 2027-01-01 | `PROJECT_CEILING_USD` 16 → 26 in `scripts/run_repair.py`; B3 generation `--ceiling 7` | B3 budget (~$9) exceeded the $0.99 left | this commit | No (budget constant in the runner) |
 | 2027-01-01 | `b3-dryrun` set in `scripts/run_repair.py` (reads `b3/artifacts/b3-dryrun`, logs to `b3/`) | Dry run needs its own discarded set | this commit | No (harness) |
 | 2027-01-01 | B3 generation `--ceiling` 7 → 8 | Dry run projected ≈ $6.55, above the $6.30 soft stop at ceiling 7 | this commit | No (budget) |
+| 2027-01-01 | Generation halted at $7.20 with 61 Claude-only programs, 17 violators | Budget guard at the pre-set $8 ceiling; no top-up (§2) | this commit | No |
 | | | | | |
 
 ## 10. Harness changes made before the freeze (2027-01-01)
@@ -166,3 +167,19 @@ Fill in during the run. Each entry: date, what, why, commit, and whether it touc
   taken from the original natural run: $2.92 for 696 episodes, ≈ $0.0042 per episode.
 - **Consequence:** with `--ceiling 7` the soft stop is at $6.30, below the projection, so generation would
   probably halt before 180 programs. The generation ceiling must be decided before the full run.
+
+## 12. Generation outcome (2027-01-01)
+
+- Run `b3-gen`: halted **by the budget guard** at $7.20 (soft limit of the $8 ceiling), cleanly between samples.
+  An earlier interruption by an OpenRouter credit error (HTTP 402) at $3.08 was resumed with the same command;
+  no program was regenerated or replaced.
+- Spend: **$7.20**, all Claude Sonnet 5 (159 calls). DeepSeek made no calls: the run fills Claude's cells first.
+- Accepted programs: **61**, all Claude: Clean Architecture 29, MVC 27, Hexagonal 5 (Level 1 only).
+  Labeller vs checker: 244/244 agreements.
+- Start set (violators under the composition-root reading): **17** programs: Clean Architecture 10, MVC 7,
+  Hexagonal 0.
+- Consequences, stated before any repair result is seen:
+  - The set is **Claude-only**; the generator × level table of §5.2 has no DeepSeek row.
+  - With n = 17 the Wilson interval is wide: criterion (a) can only trigger if the planner repairs
+    14 or fewer of 17 (upper bound then below 0.966).
+  - No Hexagonal violators: the replication covers two of the three patterns.
