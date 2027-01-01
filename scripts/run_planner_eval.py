@@ -109,8 +109,8 @@ def main() -> None:
     ap.add_argument("--limit", type=int)
     ap.add_argument("--out")
     args = ap.parse_args()
-    if args.set == "natural":
-        samples = violating_samples(load_samples(BENCH))
+    if args.set in ("natural", "b3"):  # b3 = held-out replication, benchmark under b3/
+        samples = violating_samples(load_samples(BENCH if args.set == "natural" else ROOT / "b3" / "artifacts" / "b3-gen" / "benchmark"))
         seeds = {}
     else:
         d = Path(args.dir) if args.dir else (SEEDED if args.set == "seeded" else ROOT / "artifacts" / args.set)
@@ -127,7 +127,7 @@ def main() -> None:
               f"orc={row.get('oracle', {}).get('same')} greedy={row['greedy']['cost']}/{row['greedy']['valid']}", flush=True)
     out = Path(args.out or ROOT / "results" / f"planner-eval-{args.set}.json")
     out.write_text(json.dumps(rows, indent=1, default=str))
-    summarise(rows, args.set != "natural")
+    summarise(rows, args.set not in ("natural", "b3"))
 
 
 if __name__ == "__main__":

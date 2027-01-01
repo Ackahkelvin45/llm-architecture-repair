@@ -142,6 +142,7 @@ Fill in during the run. Each entry: date, what, why, commit, and whether it touc
 | 2027-01-01 | `b3-dryrun` set in `scripts/run_repair.py` (reads `b3/artifacts/b3-dryrun`, logs to `b3/`) | Dry run needs its own discarded set | this commit | No (harness) |
 | 2027-01-01 | B3 generation `--ceiling` 7 → 8 | Dry run projected ≈ $6.55, above the $6.30 soft stop at ceiling 7 | this commit | No (budget) |
 | 2027-01-01 | Generation halted at $7.20 with 61 Claude-only programs, 17 violators | Budget guard at the pre-set $8 ceiling; no top-up (§2) | this commit | No |
+| 2027-01-01 | `b3` option in `scripts/run_planner_eval.py` and `scripts/score_rq4.py` (read/write under `b3/`; thesis infeasible table left out of the B3 summary) | Scorers only knew the thesis folders | this commit | No (harness paths only; scoring logic unchanged) |
 | | | | | |
 
 ## 10. Harness changes made before the freeze (2027-01-01)
@@ -183,3 +184,30 @@ Fill in during the run. Each entry: date, what, why, commit, and whether it touc
   - With n = 17 the Wilson interval is wide: criterion (a) can only trigger if the planner repairs
     14 or fewer of 17 (upper bound then below 0.966).
   - No Hexagonal violators: the replication covers two of the three patterns.
+
+## 13. Repair outcome (2027-01-01)
+
+- LLM arms: run `repair-b3`, 17 programs × 4 arms × 3 repeats = 204 episodes, DeepSeek repairer, **$0.82**. All 3 repeats complete.
+- Planner: `planner-eval-b3.json`, $0. Scored with `score_rq4.py --run b3=repair-b3 --out rq4-summary-b3` → `b3/results/rq4-summary-b3.{md,json}`.
+
+| method | valid (majority) | oracle same / differs |
+|---|---|---|
+| planner | 17/17 (Wilson 95% 0.816–1.000) | 17 / 0 |
+| greedy (first, best, worst order) | 17/17 | 17 / 0 (first order) |
+| bare | 11/17 | |
+| judge | 11/17 | |
+| solver_rule | 13/17 | |
+| solver_edge | 17/17 | |
+
+Planner refusals: 0. McNemar planner vs arm (Holm): bare 0.125, judge 0.125, solver_rule 0.25, solver_edge 1.0.
+Cochran's Q = 20.44, p = 0.0004. Planner edits are smaller than every arm's (median 23 lines vs 64–84, Wilcoxon p < 0.001).
+
+Checker-passing but invalid (programs where the checker passes in most repeats but the majority repair is not valid):
+bare 5, solver_rule 4, judge 0, solver_edge 0. Failed guards are mostly `roles_kept`.
+
+**§6 criteria: none triggered, so the in-sample result replicates.**
+(a) the interval 0.816–1.000 contains 0.966; (b) planner vs solver_edge p = 1.0; (c) no planner output differs on the
+oracle or fails a guard; (d) no refusals.
+
+Limits to report with it: 17 programs, Claude-generated only, no Hexagonal violators; greedy ties the planner on all 17,
+as on the natural set; oracle coverage for this set is not yet measured.

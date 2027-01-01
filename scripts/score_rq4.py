@@ -32,9 +32,10 @@ from repair.greedy import greedy_repair  # noqa: E402
 from repair.loop import ARMS, check, inventory, preservation  # noqa: E402
 from repair.oracle import differential_run  # noqa: E402
 from repair.planner import plan_sample  # noqa: E402
-from run_repair import _records, start_set  # noqa: E402
+from run_repair import B3_RESULTS, RESULTS, _records, start_set  # noqa: E402
 
 RES = ROOT / "results"
+B3_RES = ROOT / "b3" / "results"  # b3 reads and writes only under b3/ (pre-registration §8)
 SETS = {"natural": "repair-natural", "seeded-v2": "repair-seeded-v2", "seeded-v3-multi": "repair-multi", "seeded-v3-multi-renamed": "repair-multi-renamed"}
 DET = ["planner", "planner+fallback", "greedy-first"]
 METHODS = DET + ["greedy-best", "greedy-worst"] + list(ARMS)
@@ -64,7 +65,7 @@ def oracle(sample, sources) -> str:
 def score_set(name: str, fallback: dict, evals: dict) -> list[dict]:
     rows = []
     episodes = defaultdict(list)
-    for r in _records(f"{SETS[name]}.jsonl"):
+    for r in _records(f"{SETS[name]}.jsonl", B3_RESULTS if name == "b3" else RESULTS):
         if r.get("kind") == "repair_episode":
             episodes[(r["sample_id"], r["arm"])].append(r)
     # score only COMPLETE repeats, so every instance x arm has the same count
@@ -259,8 +260,9 @@ def md_table(summary: dict) -> str:
         for k, v in st["edit_footprint_lines"].items():
             lines.append(f"- footprint lines vs {k}: n={v['n']}, medians {v['planner_median']} vs {v['arm_median']}, Wilcoxon p={v['wilcoxon_p']:.3g}, A12={v['A12_planner_vs_arm']:.2f} CI {tuple(round(c, 2) for c in v['A12_ci'])}")
         lines.append("")
-    inf = summary["infeasible"]
-    lines += ["## infeasible mutants (LLM arms, 1 repeat)\n", "| arm | n | checker said valid | valid repair | guards failed | mean rounds |", "|---|---|---|---|---|---|"]
+    inf = summary.get("infeasible", {"by_arm": {}})
+    if inf["by_arm"]:
+        lines += ["## infeasible mutants (LLM arms, 1 repeat)\n", "| arm | n | checker said valid | valid repair | guards failed | mean rounds |", "|---|---|---|---|---|---|"]
     for arm, a in inf["by_arm"].items():
         lines.append(f"| {arm} | {a['n']} | {a['z3_valid']} | {a['valid_repair']} | {a['guards_failed']} | {a['mean_rounds']} |")
     return "\n".join(lines) + "\n"
@@ -282,19 +284,21 @@ def main() -> None:
                                         "failed_ops": sum(len(r["failed_ops"]) for r in fallback.values()),
                                         "valid_repairs": sum(r["valid_repair"] for r in fallback.values())}}
     for name in SETS:
-        evals = {r["sample_id"]: r for r in json.loads((RES / f"planner-eval-{name}.json").read_text())}
+        evals = {r["sample_id"]: r for r in json.loads(((B3_RES if name == "b3" else RES) / f"planner-eval-{name}.json").read_text())}
         rows = score_set(name, fallback, evals)
         blk = {"n": len(rows), "repeats_scored": rows[0]["repeats_scored"] if rows else 0,
                "aggregate": aggregate(rows), "statistics": statistics_block(rows)}
-        if name == "natural":
+        if name in ("natural", "b3"):
             blk["by_pattern_level"] = by_group(rows, lambda r: (r["pattern"], r["level"]))
         else:
             blk["by_operator_shape"] = by_group(rows, lambda r: (r["seed"]["operator"], r["seed"].get("shape")))
         blk["rows"] = rows
         summary["sets"][name] = blk
-    summary["infeasible"] = infeasible_block()
-    (RES / f"{args.out}.json").write_text(json.dumps(summary, indent=1, default=str))
-    (RES / f"{args.out}.md").write_text(md_table(summary))
+    if "b3" not in SETS:  # thesis-only table; keep it out of the B3 summary
+        summary["infeasible"] = infeasible_block()
+    out = B3_RES if "b3" in SETS else RES
+    (out / f"{args.out}.json").write_text(json.dumps(summary, indent=1, default=str))
+    (out / f"{args.out}.md").write_text(md_table(summary))
     print(md_table(summary))
 
 
