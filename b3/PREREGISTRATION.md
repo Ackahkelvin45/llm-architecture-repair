@@ -4,7 +4,7 @@
 **Status:** APPROVED by the supervisor (recorded 2027-01-01). It comes into force when the freeze commit below is
 recorded and tagged. No generation call may be made before that.
 **Approved by supervisor:** yes, 2027-01-01 (add name and the written approval, e.g. the email, to this folder)
-**Freeze commit / tag:** `b3-freeze` → __________________ (full hash)
+**Freeze commit / tag:** `b3-freeze` → `1939dedf1efa4aafe4a904401019a32f5c0dc061` (branch `paper`, 2027-01-01)
 
 This file follows the six-point pre-registration in `docs/gap-review/05-supervisor-ruling.md` §3, and adds what
 the ruling left open. Everything in it is reported whatever the outcome.
