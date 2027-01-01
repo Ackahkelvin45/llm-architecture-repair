@@ -139,6 +139,7 @@ Fill in during the run. Each entry: date, what, why, commit, and whether it touc
 | Date | Change | Reason | Commit | Frozen component? |
 |---|---|---|---|---|
 | 2027-01-01 | `PROJECT_CEILING_USD` 16 → 26 in `scripts/run_repair.py`; B3 generation `--ceiling 7` | B3 budget (~$9) exceeded the $0.99 left | this commit | No (budget constant in the runner) |
+| 2027-01-01 | `b3-dryrun` set in `scripts/run_repair.py` (reads `b3/artifacts/b3-dryrun`, logs to `b3/`) | Dry run needs its own discarded set | this commit | No (harness) |
 | | | | | |
 
 ## 10. Harness changes made before the freeze (2027-01-01)
@@ -149,3 +150,18 @@ Fill in during the run. Each entry: date, what, why, commit, and whether it touc
   `b3/results/raw/`. B3 run ids must start with `repair-b3`. The budget ledger (`spent_so_far`) now sums both
   `results/raw/` and `b3/results/raw/`, so the $16 project cap covers B3. Other sets are unchanged.
 - Not yet done (needed before scoring, not before generation): point the scoring scripts at the `b3/` tree.
+
+## 11. Dry run outcome (2027-01-01)
+
+- Command: `run_benchmark.py --pilot --no-robustness --generate-only --seed 1 --run-id b3-dryrun
+  --artifacts b3/artifacts --results b3/results/raw --ceiling 1`. 4 programs (Clean Architecture, Level 1,
+  both generators, both prompt conditions), kept in `b3/artifacts/b3-dryrun/` and **discarded**: not part of B3.
+- Generation and intake worked; labeller vs checker 16/16 agreements; **no judging calls** (confirmed).
+- Spend **$0.263** (Claude $0.258 for 4 calls, DeepSeek $0.005). This is generation spend and is not in the repair
+  ledger.
+- Claude cost per call is **$0.0645**, against $0.0442 in the 2026-09 run (×1.46). Projected full generation:
+  95 Claude calls → **≈ $6.55** in total.
+- 0 of the 4 programs violate a rule (all Level 1), so the repair stage could not be exercised. Repair cost is
+  taken from the original natural run: $2.92 for 696 episodes, ≈ $0.0042 per episode.
+- **Consequence:** with `--ceiling 7` the soft stop is at $6.30, below the projection, so generation would
+  probably halt before 180 programs. The generation ceiling must be decided before the full run.

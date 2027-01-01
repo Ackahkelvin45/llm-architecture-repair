@@ -52,6 +52,8 @@ def start_set(name: str):
         return violating_samples(load_samples(BENCH))
     if name == "b3":
         return violating_samples(load_samples(B3_BENCH))
+    if name == "b3-dryrun":  # discarded pilot programs, never part of the B3 set
+        return violating_samples(load_samples(B3 / "artifacts" / "b3-dryrun" / "benchmark"))
     if name == "chain-live":
         return load_samples(ROOT / "artifacts" / "seeded-chain-live")
     if name in ("seeded-v3-multi", "seeded-v3-multi-renamed"):
@@ -96,7 +98,7 @@ def main() -> None:
     ap.add_argument("--repeats", type=int, default=3)
     ap.add_argument("--arms", nargs="+", default=list(ARMS), choices=ARMS + EXTRA_ARMS)
     ap.add_argument("--mock", action="store_true")
-    ap.add_argument("--set", default="natural", choices=["natural", "seeded-v2", "infeasible", "chain-live", "seeded-v3-multi", "seeded-v3-multi-renamed", "b3"])
+    ap.add_argument("--set", default="natural", choices=["natural", "seeded-v2", "infeasible", "chain-live", "seeded-v3-multi", "seeded-v3-multi-renamed", "b3", "b3-dryrun"])
     ap.add_argument("--ceiling", type=float, help="cap THIS run below the project remainder, so runs may proceed in parallel")
     ap.add_argument("--repairer", default="deepseek", choices=["deepseek", "haiku"], help="haiku = Claude Haiku 4.5 via OpenRouter (second model family)")
     args = ap.parse_args()
@@ -106,8 +108,8 @@ def main() -> None:
     samples = start_set(args.set)
     if args.limit:
         samples = samples[: args.limit]
-    out = B3_RESULTS if args.set == "b3" else RESULTS
-    if args.set == "b3" and not args.run_id.startswith("repair-b3"):
+    out = B3_RESULTS if args.set.startswith("b3") else RESULTS
+    if args.set.startswith("b3") and not args.run_id.startswith("repair-b3"):
         ap.error("B3 run ids must start with 'repair-b3'")
     logger = RunLogger(args.run_id, out)
     done = {
