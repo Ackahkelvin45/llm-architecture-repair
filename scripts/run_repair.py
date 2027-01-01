@@ -44,7 +44,7 @@ SEEDED = ROOT / "artifacts" / "seeded-v2"
 B3 = ROOT / "b3"
 B3_BENCH = B3 / "artifacts" / "b3-gen" / "benchmark"
 B3_RESULTS = B3 / "results" / "raw"
-PROJECT_CEILING_USD = 16.0  # raised from 10.0 on 2026-11-06 for the multi-violation LLM runs (Kelvin self-funded, stage 1 ≈ $2, stage 2 ≈ $4)
+PROJECT_CEILING_USD = 26.0  # raised from 10.0 on 2026-11-06 for the multi-violation LLM runs (Kelvin self-funded, stage 1 ≈ $2, stage 2 ≈ $4); raised from 16.0 on 2027-01-01 for B3 (repair ≈ $3; generation capped separately by run_benchmark --ceiling 7)
 
 
 def start_set(name: str):

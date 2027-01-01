@@ -53,7 +53,7 @@ record the change as a deviation (§9).
   - Generators: Claude Sonnet 5 (`anthropic/claude-sonnet-5`) and DeepSeek (`deepseek-flash`).
   - Cells: 3 patterns × 3 levels × 2 prompt conditions, 5 samples per cell, giving 180 programs.
   - Command: `scripts/run_benchmark.py --samples-per-cell 5 --no-robustness --generate-only --seed 1
-    --run-id b3-gen --artifacts b3/artifacts --results b3/results/raw`. Seed 0 was used for the original set.
+    --run-id b3-gen --artifacts b3/artifacts --results b3/results/raw --ceiling 7`. Seed 0 was used for the original set.
   - Intake and retry policy unchanged.
 - **Start set:** the programs that violate their rules under the composition-root reading. This is the same
   definition as the 58, via `violating_samples()`. Its size N is whatever the generation yields. There is no
@@ -112,7 +112,9 @@ and its interval.
    program and confirms that no judging runs. The dry-run programs are **discarded** and are not part of the new
    set, and this is stated in the report.
 4. Confirm the budget: the project ledger has $0.99 left of the $16 cap (checked 2027-01-01). The dry-run estimate for generation alone
-   is $5.96 (Claude Sonnet $5.65, DeepSeek $0.31); repair on ~58 programs cost ~$2.90 last time, so B3 needs ~$9. If the dry run projects more than
+   is $5.96 (Claude Sonnet $5.65, DeepSeek $0.31); repair on ~58 programs cost ~$2.90 last time, so B3 needs ~$9.
+   **Resolved 2027-01-01:** project cap raised to $26 ($10.99 left for repair); generation runs with `--ceiling 7`.
+   Worst-case total project spend: $15.01 + $7 + repair, within $26. If the dry run projects more than
    that, get a raised cap in writing first, or apply the §3 fallback.
 5. Full generation, then planner + LLM arms, then scoring. No inspection of individual new-set programs before
    scoring is complete, apart from crash debugging of harness code (logged in §9).
@@ -136,6 +138,7 @@ Fill in during the run. Each entry: date, what, why, commit, and whether it touc
 
 | Date | Change | Reason | Commit | Frozen component? |
 |---|---|---|---|---|
+| 2027-01-01 | `PROJECT_CEILING_USD` 16 → 26 in `scripts/run_repair.py`; B3 generation `--ceiling 7` | B3 budget (~$9) exceeded the $0.99 left | this commit | No (budget constant in the runner) |
 | | | | | |
 
 ## 10. Harness changes made before the freeze (2027-01-01)
