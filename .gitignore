@@ -39,3 +39,8 @@ scripts/make_figure_4_1.py
 
 # B3 replication: raw logs stay local, like results/raw/
 b3/results/raw/
+
+# Rating study: packet and answer key stay local (rebuilt by scripts/build_rating_packet.py, seed 2027)
+rating/packet/
+rating/KEY.json
+rating/*.zip
