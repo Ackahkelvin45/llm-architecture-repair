@@ -1,0 +1,263 @@
+{
+  "natural": {
+    "programs": 58,
+    "credited": {
+      "bare": {
+        "full": 46,
+        "class": 57,
+        "checker": 58,
+        "file": 51,
+        "file_not_full": 9,
+        "full_not_file": 4
+      },
+      "judge": {
+        "full": 48,
+        "class": 55,
+        "checker": 55,
+        "file": 50,
+        "file_not_full": 5,
+        "full_not_file": 3
+      },
+      "solver_rule": {
+        "full": 51,
+        "class": 57,
+        "checker": 57,
+        "file": 54,
+        "file_not_full": 6,
+        "full_not_file": 3
+      },
+      "solver_edge": {
+        "full": 55,
+        "class": 58,
+        "checker": 58,
+        "file": 52,
+        "file_not_full": 1,
+        "full_not_file": 4
+      }
+    },
+    "episodes": {
+      "bare": {
+        "checker": 165,
+        "file": 138,
+        "class": 163,
+        "full": 132,
+        "episodes": 174,
+        "file_not_full": 17,
+        "class_not_full": 31,
+        "full_not_file": 11
+      },
+      "judge": {
+        "checker": 166,
+        "file": 144,
+        "class": 165,
+        "full": 144,
+        "episodes": 174,
+        "file_not_full": 13,
+        "class_not_full": 21,
+        "full_not_file": 13
+      },
+      "solver_rule": {
+        "checker": 172,
+        "file": 153,
+        "class": 171,
+        "full": 145,
+        "episodes": 174,
+        "class_not_full": 26,
+        "file_not_full": 17,
+        "full_not_file": 9
+      },
+      "solver_edge": {
+        "checker": 173,
+        "file": 153,
+        "class": 172,
+        "full": 156,
+        "episodes": 174,
+        "file_not_full": 9,
+        "class_not_full": 16,
+        "full_not_file": 12
+      }
+    },
+    "guards_failed_when_file_check_passes": {
+      "roles_kept": 30,
+      "methods_kept": 3,
+      "imports_ok": 8,
+      "no_new_stubs": 19
+    }
+  },
+  "multi": {
+    "programs": 34,
+    "credited": {
+      "bare": {
+        "full": 5,
+        "class": 34,
+        "checker": 34,
+        "file": 31,
+        "file_not_full": 26
+      },
+      "judge": {
+        "class": 34,
+        "checker": 34,
+        "file": 32,
+        "file_not_full": 28,
+        "full": 4
+      },
+      "solver_rule": {
+        "class": 34,
+        "checker": 34,
+        "file": 34,
+        "file_not_full": 29,
+        "full": 5
+      },
+      "solver_edge": {
+        "class": 33,
+        "checker": 34,
+        "file": 34,
+        "file_not_full": 28,
+        "full": 6
+      },
+      "solver_guard": {
+        "full": 30,
+        "class": 34,
+        "checker": 34,
+        "file": 34,
+        "file_not_full": 4
+      }
+    },
+    "episodes": {
+      "bare": {
+        "checker": 99,
+        "file": 89,
+        "class": 97,
+        "full": 18,
+        "episodes": 102,
+        "file_not_full": 71,
+        "class_not_full": 79
+      },
+      "judge": {
+        "checker": 102,
+        "file": 89,
+        "class": 100,
+        "file_not_full": 74,
+        "class_not_full": 84,
+        "episodes": 102,
+        "full": 16,
+        "full_not_file": 1
+      },
+      "solver_rule": {
+        "checker": 102,
+        "file": 94,
+        "class": 96,
+        "full": 23,
+        "episodes": 102,
+        "file_not_full": 71,
+        "class_not_full": 73
+      },
+      "solver_edge": {
+        "checker": 102,
+        "file": 95,
+        "class": 97,
+        "file_not_full": 69,
+        "class_not_full": 71,
+        "episodes": 102,
+        "full": 26
+      },
+      "solver_guard": {
+        "episodes": 102,
+        "checker": 98,
+        "file": 90,
+        "class": 98,
+        "full": 86,
+        "file_not_full": 9,
+        "class_not_full": 12,
+        "full_not_file": 5
+      }
+    },
+    "guards_failed_when_file_check_passes": {
+      "methods_kept": 256,
+      "roles_kept": 275,
+      "no_root_laundering": 32,
+      "imports_ok": 1,
+      "no_new_stubs": 7,
+      "classes_kept": 2
+    }
+  },
+  "multi-renamed": {
+    "programs": 34,
+    "credited": {
+      "bare": {
+        "class": 34,
+        "checker": 34,
+        "file": 32,
+        "file_not_full": 29,
+        "full": 3
+      },
+      "judge": {
+        "class": 34,
+        "checker": 34,
+        "file": 34,
+        "file_not_full": 31,
+        "full": 3
+      },
+      "solver_rule": {
+        "class": 34,
+        "checker": 34,
+        "file": 33,
+        "file_not_full": 29,
+        "full": 4
+      },
+      "solver_edge": {
+        "class": 34,
+        "checker": 34,
+        "file": 33,
+        "file_not_full": 30,
+        "full": 3
+      }
+    },
+    "episodes": {
+      "bare": {
+        "checker": 99,
+        "file": 89,
+        "class": 95,
+        "file_not_full": 72,
+        "class_not_full": 78,
+        "episodes": 102,
+        "full": 17
+      },
+      "judge": {
+        "checker": 101,
+        "file": 98,
+        "class": 100,
+        "full": 15,
+        "episodes": 102,
+        "file_not_full": 83,
+        "class_not_full": 85
+      },
+      "solver_rule": {
+        "checker": 102,
+        "file": 97,
+        "class": 101,
+        "file_not_full": 77,
+        "class_not_full": 81,
+        "episodes": 102,
+        "full": 20
+      },
+      "solver_edge": {
+        "checker": 100,
+        "file": 93,
+        "class": 98,
+        "file_not_full": 71,
+        "class_not_full": 76,
+        "episodes": 102,
+        "full": 22
+      }
+    },
+    "guards_failed_when_file_check_passes": {
+      "methods_kept": 254,
+      "roles_kept": 296,
+      "no_root_laundering": 34,
+      "no_new_stubs": 4,
+      "imports_ok": 2,
+      "classes_kept": 1
+    }
+  }
+}

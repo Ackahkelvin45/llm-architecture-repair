@@ -492,6 +492,8 @@ def main() -> int:
                         help="minimum seconds between OpenRouter calls per model "
                              "(new accounts are capped at 20 requests/minute)")
     parser.add_argument("--no-robustness", action="store_true")
+    parser.add_argument("--generate-only", action="store_true",
+                        help="stop after generation and the $0 differential test: no judging spend (B3 replication)")
     parser.add_argument("--judge", choices=("haiku", "luna"), default="haiku",
                         help="which model judges (N-Raw, N-Graph, Hybrid stage 2). "
                              "'luna' is the post-hoc sensitivity judge; the "
@@ -515,6 +517,11 @@ def main() -> int:
         # nothing is generated; the plan's generation calls do not apply
         for key in list(plan["calls"]):
             if key[1] == "generation":
+                plan["calls"][key] = 0
+    if args.generate_only:
+        # only generation is paid for; judging and robustness stages are skipped
+        for key in list(plan["calls"]):
+            if key[1] != "generation":
                 plan["calls"][key] = 0
     specs = dict(lc.MODEL_SPECS)
     profile = dict(TOKEN_PROFILE)
@@ -623,13 +630,16 @@ def main() -> int:
         print(f"  {diff.n_agreements}/{diff.n_comparisons} agreements, "
               f"{diff.n_disagreements} disagreements")
 
-        print("Stage 3: guardrail evaluation")
-        results, graphs = stage_evaluate(
-            clients, logger, samples, done, judge_max_tokens=judge_max_tokens
-        )
-
         robustness_analysis = None
-        if robustness_pattern:
+        if args.generate_only:
+            print("Stages 3-4: SKIPPED (--generate-only)")
+            results = []
+        else:
+            print("Stage 3: guardrail evaluation")
+            results, graphs = stage_evaluate(
+                clients, logger, samples, done, judge_max_tokens=judge_max_tokens
+            )
+        if robustness_pattern and not args.generate_only:
             print("Stage 4: robustness check")
             _, robustness_analysis = stage_robustness(
                 clients, logger, samples, graphs, robustness_pattern, args.seed,

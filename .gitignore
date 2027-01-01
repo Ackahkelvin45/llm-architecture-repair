@@ -36,3 +36,6 @@ artifacts/run-20260913-013916/
 results/demo/
 scripts/make_figure_3_1.py
 scripts/make_figure_4_1.py
+
+# B3 replication: raw logs stay local, like results/raw/
+b3/results/raw/

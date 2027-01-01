@@ -40,12 +40,18 @@ ROOT = Path(__file__).resolve().parents[1]
 BENCH = ROOT / "artifacts" / "run-20260913-015029" / "benchmark"
 RESULTS = ROOT / "results" / "raw"
 SEEDED = ROOT / "artifacts" / "seeded-v2"
+# B3 held-out replication lives in its own tree so the thesis results stay untouched
+B3 = ROOT / "b3"
+B3_BENCH = B3 / "artifacts" / "b3-gen" / "benchmark"
+B3_RESULTS = B3 / "results" / "raw"
 PROJECT_CEILING_USD = 16.0  # raised from 10.0 on 2026-11-06 for the multi-violation LLM runs (Kelvin self-funded, stage 1 ≈ $2, stage 2 ≈ $4)
 
 
 def start_set(name: str):
     if name == "natural":
         return violating_samples(load_samples(BENCH))
+    if name == "b3":
+        return violating_samples(load_samples(B3_BENCH))
     if name == "chain-live":
         return load_samples(ROOT / "artifacts" / "seeded-chain-live")
     if name in ("seeded-v3-multi", "seeded-v3-multi-renamed"):
@@ -61,15 +67,17 @@ def pilot_cost_per_episode() -> float:
     return spent / n if n else 0.01
 
 
-def _records(pattern: str):
-    for path in sorted(RESULTS.glob(pattern)):
+def _records(pattern: str, root: Path = RESULTS):
+    for path in sorted(root.glob(pattern)):
         for line in path.read_text(encoding="utf-8").splitlines():
             if line.strip():
                 yield json.loads(line)
 
 
 def spent_so_far() -> float:
-    return sum(r["guard"]["spent_usd"] for r in _records("repair-*.jsonl") if r.get("kind") == "run_summary" and not r.get("mock"))
+    # one project ledger across the thesis runs and the B3 tree
+    return sum(r["guard"]["spent_usd"] for root in (RESULTS, B3_RESULTS) for r in _records("repair-*.jsonl", root)
+               if r.get("kind") == "run_summary" and not r.get("mock"))
 
 
 def mock_clients():
@@ -88,7 +96,7 @@ def main() -> None:
     ap.add_argument("--repeats", type=int, default=3)
     ap.add_argument("--arms", nargs="+", default=list(ARMS), choices=ARMS + EXTRA_ARMS)
     ap.add_argument("--mock", action="store_true")
-    ap.add_argument("--set", default="natural", choices=["natural", "seeded-v2", "infeasible", "chain-live", "seeded-v3-multi", "seeded-v3-multi-renamed"])
+    ap.add_argument("--set", default="natural", choices=["natural", "seeded-v2", "infeasible", "chain-live", "seeded-v3-multi", "seeded-v3-multi-renamed", "b3"])
     ap.add_argument("--ceiling", type=float, help="cap THIS run below the project remainder, so runs may proceed in parallel")
     ap.add_argument("--repairer", default="deepseek", choices=["deepseek", "haiku"], help="haiku = Claude Haiku 4.5 via OpenRouter (second model family)")
     args = ap.parse_args()
@@ -98,10 +106,13 @@ def main() -> None:
     samples = start_set(args.set)
     if args.limit:
         samples = samples[: args.limit]
-    logger = RunLogger(args.run_id, RESULTS)
+    out = B3_RESULTS if args.set == "b3" else RESULTS
+    if args.set == "b3" and not args.run_id.startswith("repair-b3"):
+        ap.error("B3 run ids must start with 'repair-b3'")
+    logger = RunLogger(args.run_id, out)
     done = {
         (r["sample_id"], r["arm"], r["repeat"])
-        for r in _records(f"{args.run_id}.jsonl") if r.get("kind") == "repair_episode"
+        for r in _records(f"{args.run_id}.jsonl", out) if r.get("kind") == "repair_episode"
     }
 
     remaining = PROJECT_CEILING_USD - (0.0 if args.mock else spent_so_far())
